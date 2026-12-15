@@ -1,36 +1,13 @@
 (function () {
   'use strict';
 
-  const sheetUrl =
-    'https://docs.google.com/spreadsheets/d/1nr8EWtSU3Y50oK7oeKvwIZ1tHBUMmOhiSjtFYYufSYI/gviz/tq';
+  // Public links only (GitHub, homepage, LinkedIn, blog), from the HotBoard snapshot.
+  const snapshotUrl = '/imsi/data/hotboard/people-links.json';
 
   const validUrl = value => {
     const url = String(value || '').trim();
     return /^https?:\/\//i.test(url) ? url : '';
   };
-
-  function parseGoogleVisualization(text) {
-    const start = text.indexOf('{');
-    const end = text.lastIndexOf('}');
-    if (start < 0 || end < start) throw new Error('Invalid Google Sheets response');
-    const payload = JSON.parse(text.slice(start, end + 1));
-    if (payload.status && payload.status !== 'ok') {
-      throw new Error('Google Sheets query failed');
-    }
-    const table = payload.table || {};
-    const headers = (table.cols || []).map((column, index) =>
-      String(column.label || `Column_${index}`).trim()
-    );
-    return (table.rows || []).map(row => {
-      const result = {};
-      const cells = row.c || [];
-      headers.forEach((header, index) => {
-        const cell = cells[index];
-        result[header] = cell && cell.v != null ? cell.v : '';
-      });
-      return result;
-    });
-  }
 
   function socialItem(url, label, iconClass) {
     const item = document.createElement('li');
@@ -77,14 +54,9 @@
     const name = document.querySelector('#profile .portrait-title h2');
     if (!name) return;
     try {
-      const query = new URLSearchParams({
-        tqx: `out:json;reqId:${Date.now()}`,
-        sheet: 'DB_People',
-        headers: '1'
-      });
-      const response = await fetch(`${sheetUrl}?${query}`, {cache: 'no-store'});
+      const response = await fetch(snapshotUrl);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const rows = parseGoogleVisualization(await response.text());
+      const rows = await response.json();
       const profileName = name.textContent.trim().toLowerCase();
       const person = rows.find(row =>
         String(row.Name_EN_FULL || '').trim().toLowerCase() === profileName

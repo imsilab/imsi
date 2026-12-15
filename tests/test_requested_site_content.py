@@ -45,7 +45,7 @@ class RequestedSiteContentTests(unittest.TestCase):
 
         records = json.loads((ROOT / "data" / "news-local.json").read_text(encoding="utf-8"))
         by_id = {row["News_ID"]: row for row in records}
-        self.assertEqual({"NEWS_005", "NEWS_006", "NEWS_007", "NEWS_008", "NEWS_009"}, set(by_id))
+        self.assertEqual({"NEWS_005", "NEWS_006", "NEWS_007", "NEWS_008", "NEWS_009", "NEWS_010"}, set(by_id))
         self.assertEqual("2026-09-28", by_id["NEWS_005"]["Date"])
         self.assertEqual("2026-10-01", by_id["NEWS_006"]["Date"])
         self.assertIn("NeurIPS 2026", by_id["NEWS_005"]["Title"])
@@ -209,6 +209,7 @@ class RequestedSiteContentTests(unittest.TestCase):
                 "Anna Jung",
                 "Minjun Yoo",
                 "Giseong Hwang",
+                "Seongbin Park",
             ],
             names,
         )

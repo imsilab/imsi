@@ -1,15 +1,38 @@
-const sheetId = '1nr8EWtSU3Y50oK7oeKvwIZ1tHBUMmOhiSjtFYYufSYI';
-const baseUrl = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?tqx=out:json`;
+/*
+ * Data source: static snapshots in /imsi/data/hotboard/<TABLE>.json.
+ * They are generated from the HotBoard DB by scripts/sync_hotboard.py and
+ * served from the same origin, so pages render without any third-party call.
+ * Only publications get a small live overlay from HotBoard (see below).
+ */
+const SNAPSHOT_BASE = '/imsi/data/hotboard/';
+const HOTBOARD = {
+    url: 'https://wkmbimmrkmeavmzpbmrx.supabase.co',
+    // Publishable (client-side) key; HotBoard only exposes data marked public.
+    key: 'sb_publishable_vUQajB2j_IuE8qsZ4h8x5Q_Axbzc_uK',
+    lab: 'imsi',
+    timeoutMs: 1500,
+    cacheMs: 10 * 60 * 1000
+};
+const snapshotRequests = new Map();
+
+function loadSnapshot(sheetName) {
+    if (!snapshotRequests.has(sheetName)) {
+        snapshotRequests.set(sheetName, fetch(`${SNAPSHOT_BASE}${encodeURIComponent(sheetName)}.json`)
+            .then(response => {
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                return response.json();
+            }));
+    }
+    return snapshotRequests.get(sheetName);
+}
 
 /**
- * Generic function to fetch and parse Google Sheet data
- * @param {string} sheetName - The name of the tab in the spreadsheet
+ * Load one table snapshot and return rows keyed by column label and Column_<i>.
+ * @param {string} sheetName - Table name, e.g. WEB_Publications
  */
 async function fetchSheetData(sheetName) {
     try {
-        const response = await fetch(`${baseUrl}&sheet=${sheetName}`);
-        const text = await response.text();
-        const json = JSON.parse(text.substring(text.indexOf('{'), text.lastIndexOf('}') + 1));
+        const json = await loadSnapshot(sheetName);
 
         const table = json.table || {};
         const cols = table.cols || [];
@@ -140,18 +163,96 @@ async function getPeople() {
     return normalizePeopleRows(await fetchSheetData('WEB_People'));
 }
 
+const titleKey = value => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+
+/**
+ * Publications marked public in HotBoard. One small RPC, cached per tab
+ * session; any failure or timeout just keeps the snapshot as is.
+ */
+async function fetchHotboardPublications() {
+    const cacheKey = `hotboard-pubs:${HOTBOARD.lab}`;
+    try {
+        const saved = JSON.parse(sessionStorage.getItem(cacheKey) || 'null');
+        if (saved && Date.now() - saved.at < HOTBOARD.cacheMs) return saved.rows;
+    } catch (error) { /* storage unavailable */ }
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), HOTBOARD.timeoutMs);
+    try {
+        const response = await fetch(`${HOTBOARD.url}/rest/v1/rpc/lab_public_publications`, {
+            method: 'POST',
+            headers: {
+                apikey: HOTBOARD.key,
+                Authorization: `Bearer ${HOTBOARD.key}`,
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({lab_slug: HOTBOARD.lab}),
+            signal: controller.signal
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const rows = await response.json();
+        try {
+            sessionStorage.setItem(cacheKey, JSON.stringify({at: Date.now(), rows}));
+        } catch (error) { /* storage unavailable */ }
+        return Array.isArray(rows) ? rows : [];
+    } catch (error) {
+        return [];
+    } finally {
+        clearTimeout(timer);
+    }
+}
+
+function mergeHotboardPublications(base, live) {
+    if (!live.length) return base;
+    const byTitle = new Map(base.map(publication => [titleKey(publication.title), publication]));
+    const fill = (target, field, value) => {
+        if (value && !target[field]) target[field] = String(value);
+    };
+    live.forEach(item => {
+        if (!item || !item.title || item.status === 'submitted' || item.status === 'under_review') return;
+        const key = titleKey(item.title);
+        let target = byTitle.get(key);
+        if (!target) {
+            target = {
+                id: `HB_${item.id || key.slice(0, 12)}`,
+                year: String(item.year || ''),
+                title: item.title,
+                venue: item.venue || '',
+                authors: item.authors || (item.authors_list || []).map(author => author.name).join(', '),
+                notes: item.presentation || '',
+                remarks: '',
+                raw: item
+            };
+            base.push(target);
+            byTitle.set(key, target);
+        }
+        fill(target, 'arxivUrl', item.arxiv);
+        fill(target, 'codeUrl', item.code);
+        fill(target, 'projectUrl', item.project);
+        fill(target, 'paperUrl', item.paper || item.doi && `https://doi.org/${item.doi}`);
+        fill(target, 'gdriveUrl', item.pdf);
+        fill(target, 'venueUrl', item.venue_url);
+        fill(target, 'presentationVideoUrl', item.video);
+    });
+    return base;
+}
+
 let publicationsPromise;
 async function getPublications() {
     if (!publicationsPromise) {
-        publicationsPromise = fetchSheetData('WEB_Publications').then(rows => {
+        const livePromise = typeof fetch === 'function' && typeof AbortController === 'function'
+            ? fetchHotboardPublications()
+            : Promise.resolve([]);
+        publicationsPromise = fetchSheetData('WEB_Publications').then(async rows => {
             const Publications = globalThis.IMSI?.Publications;
             if (!Publications) {
                 throw new Error('Publication data adapter is unavailable');
             }
-            return rows
+            const base = rows
                 .map(row => Publications.normalize(row))
                 .filter(publication => publication.title)
                 .filter(publication => Publications.isLabPublication(publication));
+            return mergeHotboardPublications(base, await livePromise);
         });
     }
     return await publicationsPromise;
