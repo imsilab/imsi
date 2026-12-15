@@ -6,7 +6,8 @@ on the database. This script pulls the publications IMSI Lab marks public in
 HotBoard and folds them into data/hotboard/WEB_Publications.json:
 
 * a paper already in the snapshot (matched by title) gets any missing links;
-* a published paper that is not in the snapshot is appended with a new Pub_ID;
+* a published or accepted paper that is not in the snapshot is appended with a new Pub_ID
+  (in-preparation and under-review papers only fill links of rows already listed);
 * nothing is ever deleted, and existing text is never overwritten.
 
 Only the public RPC `lab_public_publications` is used, with the publishable
@@ -25,6 +26,7 @@ HOTBOARD_URL = os.environ.get("HOTBOARD_URL", "https://wkmbimmrkmeavmzpbmrx.supa
 HOTBOARD_KEY = os.environ.get("HOTBOARD_KEY", "sb_publishable_vUQajB2j_IuE8qsZ4h8x5Q_Axbzc_uK")
 LAB_SLUG = os.environ.get("HOTBOARD_LAB", "imsi")
 SNAPSHOT = os.environ.get("SNAPSHOT_PATH", "data/hotboard/WEB_Publications.json")
+IGNORE = os.environ.get("IGNORE_PATH", "data/hotboard/sync-ignore.json")
 
 LINK_FIELDS = {
     "arxiv": "arXiv_Link",
@@ -35,11 +37,25 @@ LINK_FIELDS = {
     "venue_url": "Venue_Link",
     "video": "Presentation_Video",
 }
-SKIP_STATUS = {"submitted", "under_review", "draft", "rejected", "withdrawn"}
+NEW_ROW_STATUS = {"published", "accepted"}  # only these may add a new paper
 
 
 def title_key(value):
     return re.sub(r"[^a-z0-9]+", "", str(value or "").lower())
+
+
+def find_row(by_title, title):
+    """Exact normalized match, else one title contained in the other
+    (handles prefixes such as "RIET: <full title>")."""
+    key = title_key(title)
+    if key in by_title:
+        return by_title[key]
+    if len(key) < 25:
+        return None
+    for other, row in by_title.items():
+        if len(other) >= 25 and (key in other or other in key):
+            return row
+    return None
 
 
 def fetch_publications():
@@ -80,12 +96,19 @@ def main():
                if (m := re.match(r"PUB_(\d+)$", str(cell(row, "Pub_ID") or "")))]
     next_number = max(numbers, default=0) + 1
 
+    try:
+        ignore = json.load(open(IGNORE, encoding="utf-8"))
+    except FileNotFoundError:
+        ignore = {}
+
     live = fetch_publications()
     filled = added = 0
     for item in live:
-        if not item.get("title") or item.get("status") in SKIP_STATUS:
+        if not item.get("title"):
             continue
-        row = by_title.get(title_key(item["title"]))
+        row = find_row(by_title, item["title"])
+        if row is None and item.get("status") not in NEW_ROW_STATUS:
+            continue
         if row is None:
             authors = item.get("authors") or ", ".join(a["name"] for a in item.get("authors_list") or [])
             venue = item.get("venue") or ""
@@ -102,13 +125,21 @@ def main():
             by_title[title_key(item["title"])] = row
             next_number += 1
             added += 1
+        skipped = set(ignore.get(str(cell(row, "Pub_ID")), []))
         for source, field in LINK_FIELDS.items():
             value = item.get(source)
             if source == "paper" and not value and item.get("doi"):
                 value = f"https://doi.org/{item['doi']}"
-            if value and not cell(row, field):
-                set_cell(row, field, value)
-                filled += 1
+            if not value or field in skipped or cell(row, field):
+                continue
+            # Do not repeat a URL the row already shows under another label.
+            existing = {str(cell(row, f) or "").split("?")[0].rstrip("/") for f in LINK_FIELDS.values()}
+            if value.split("?")[0].rstrip("/") in existing:
+                continue
+            if field == "Paper_Link" and (cell(row, "arXiv_Link") or cell(row, "GDrive_Link")):
+                continue
+            set_cell(row, field, value)
+            filled += 1
 
     with open(SNAPSHOT, "w", encoding="utf-8") as handle:
         json.dump(snapshot, handle, ensure_ascii=False, separators=(",", ":"))

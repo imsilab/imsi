@@ -1,0 +1,5 @@
+{
+  "_note": "Links HotBoard has wrong for a paper; the sync never copies these fields for these Pub_IDs. Remove an entry once HotBoard is fixed.",
+  "PUB_033": ["Code"],
+  "PUB_034": ["Code"]
+}

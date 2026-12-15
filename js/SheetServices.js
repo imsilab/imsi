@@ -209,9 +209,20 @@ function mergeHotboardPublications(base, live) {
         if (value && !target[field]) target[field] = String(value);
     };
     live.forEach(item => {
-        if (!item || !item.title || item.status === 'submitted' || item.status === 'under_review') return;
+        if (!item || !item.title) return;
         const key = titleKey(item.title);
         let target = byTitle.get(key);
+        if (!target && key.length >= 25) {
+            // Tolerate prefixes such as "RIET: <full title>".
+            for (const [other, publication] of byTitle) {
+                if (other.length >= 25 && (other.includes(key) || key.includes(other))) {
+                    target = publication;
+                    break;
+                }
+            }
+        }
+        // Only published or accepted papers may appear as new entries.
+        if (!target && item.status !== 'published' && item.status !== 'accepted') return;
         if (!target) {
             target = {
                 id: `HB_${item.id || key.slice(0, 12)}`,
@@ -226,6 +237,7 @@ function mergeHotboardPublications(base, live) {
             base.push(target);
             byTitle.set(key, target);
         }
+        if (target.raw !== item) return;  // existing rows: links are curated by the daily sync
         fill(target, 'arxivUrl', item.arxiv);
         fill(target, 'codeUrl', item.code);
         fill(target, 'projectUrl', item.project);
