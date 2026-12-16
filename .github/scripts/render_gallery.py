@@ -70,8 +70,14 @@ def event_html(ev):
         cap = p.get("caption_en") or ev.get("title_en")
         if p.get("caption_ko"):
             cap = f"{cap} · {p['caption_ko']}"
+        # fancybox renders data-caption as HTML: escape the text, then allow one https link
+        cap_html = e(cap)
+        url = p.get("link_url") or ""
+        if url.startswith("https://"):
+            label = p.get("link_label") or "Link"
+            cap_html += f' · <a href="{e(url)}" target="_blank" rel="noopener">{e(label)}</a>'
         return (f'<a class="{cls}" href="{e(p["image_path"])}" data-fancybox="{group}" '
-                f'data-caption="{e(cap)}">{inner}</a>')
+                f'data-caption="{e(cap_html)}">{inner}</a>')
 
     order = [cover] + [p for p in photos if p is not cover]
     thumbs = []
