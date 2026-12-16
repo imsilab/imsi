@@ -26,14 +26,17 @@ jobs:
       - name: Pull public gallery from HotBoard and re-render the page
         run: python .github/scripts/sync_gallery.py
 
+      - name: Pull public team roster from HotBoard and re-render the Teams page
+        run: python .github/scripts/sync_roster.py
+
       - name: Commit and push when changed
         run: |
-          if git diff --quiet -- data/hotboard images/gallery/index.html; then
+          if git diff --quiet -- data/hotboard images/gallery/index.html alumni/index.html; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/hotboard images/gallery/index.html
+          git add data/hotboard images/gallery/index.html alumni/index.html
           git commit -m "chore: sync HotBoard snapshot"
           git push

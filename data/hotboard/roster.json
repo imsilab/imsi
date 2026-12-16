@@ -1,0 +1,3273 @@
+{
+ "lab": "imsi",
+ "source": "HotBoard roster_people (public fields only)",
+ "exported_on": "2026-12-16",
+ "teams": [
+  {
+   "key": "SUDAL",
+   "name": "Team SUDAL",
+   "icon": "🚀",
+   "url": "https://team-sudal.tistory.com/",
+   "cover": "",
+   "active": true
+  },
+  {
+   "key": "PNI",
+   "name": "Team PNI",
+   "icon": "🧠",
+   "url": "https://team-pni.tistory.com/",
+   "cover": "/imsi/static/gallery/2026/2026-07-team-pni/01.webp",
+   "active": true
+  },
+  {
+   "key": "MultiModal",
+   "name": "Team MultiModal",
+   "icon": "🤖",
+   "url": "",
+   "cover": "",
+   "active": false
+  },
+  {
+   "key": "CEUS",
+   "name": "Team CEUS",
+   "icon": "🔬",
+   "url": "",
+   "cover": "",
+   "active": false
+  },
+  {
+   "key": "fMRI",
+   "name": "Team fMRI",
+   "icon": "🧠",
+   "url": "",
+   "cover": "",
+   "active": false
+  },
+  {
+   "key": "HAEDAL",
+   "name": "Team HAEDAL",
+   "icon": "🌟",
+   "url": "https://app.notion.com/p/2c462eaca12e8038b8c3ef75b6dbcaf8?v=2c462eaca12e80228fa6000c06762e09",
+   "cover": "",
+   "active": true
+  },
+  {
+   "key": "BDOT",
+   "name": "Team BDOT",
+   "icon": "🔮",
+   "url": "https://team-bdot.tistory.com/",
+   "cover": "/imsi/static/gallery/2026/2026-08-bdot-yului-5000/01.webp",
+   "active": true
+  },
+  {
+   "key": "RUPPELL",
+   "name": "Team RUPPELL",
+   "icon": "🦊",
+   "url": "https://app.notion.com/p/346bcc7f687d83d09bcd81284f16b931",
+   "cover": "",
+   "active": false
+  },
+  {
+   "key": "SANDL",
+   "name": "Team SANDL",
+   "icon": "🏔️",
+   "url": "https://app.notion.com/p/9535037866fc83dfb1b8011b94f361cb?v=7c75037866fc820ea9e408b061ef6f05",
+   "cover": "",
+   "active": true
+  },
+  {
+   "key": "CINEFLOW",
+   "name": "Team CINEFLOW",
+   "icon": "🩻",
+   "url": "https://app.notion.com/p/CineFlow-386eb72e8cbb80d79c50f0b554977909",
+   "cover": "",
+   "active": true
+  },
+  {
+   "key": "BIZ",
+   "name": "Team BIZ",
+   "icon": "",
+   "url": "",
+   "cover": "",
+   "active": false
+  }
+ ],
+ "people": [
+  {
+   "id": "2d142bcc",
+   "name_en": "Nam-Joon Kim",
+   "name_ko": "김남준",
+   "position": "pi",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/njoonkim",
+   "teams": [],
+   "photos": [
+    "/imsi/authors/investigators/nam-joon-kim/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/investigators/nam-joon-kim/"
+  },
+  {
+   "id": "f2bce007",
+   "name_en": "Yunho Choe",
+   "name_ko": "최윤호",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2025-06-01",
+   "org": "Seoul National University",
+   "github": "https://github.com/choe-git",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "48278508",
+   "name_en": "Seongbin Park",
+   "name_ko": "박성빈",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2025-09-01",
+   "org": "Seoul National University",
+   "github": "https://github.com/sbpark325",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [
+    "/imsi/authors/undergraduate_interns/seongbin-park/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/undergraduate_interns/seongbin-park/"
+  },
+  {
+   "id": "98a04921",
+   "name_en": "Yeji Lee",
+   "name_ko": "이예지",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-01-01",
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "62a614e0",
+   "name_en": "Seoyeon Han",
+   "name_ko": "한서연",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-02-01",
+   "org": "Seoul National University",
+   "github": "https://github.com/stella-syeon",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "9c6ace10",
+   "name_en": "Jinyong Jun",
+   "name_ko": "전진용",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-03-12",
+   "org": "Seoul National University",
+   "github": "https://github.com/junjinyong",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "133a9984",
+   "name_en": "Minhyuk Kang",
+   "name_ko": "강민혁",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-05-01",
+   "org": "",
+   "github": "https://github.com/minhyuk0419",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "baf32aeb",
+   "name_en": "Giseong Hwang",
+   "name_ko": "황기성",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-07-06",
+   "org": "Soonchunhyang University",
+   "github": "https://github.com/GSH313",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "leader",
+     "current": true
+    }
+   ],
+   "photos": [
+    "/imsi/authors/undergraduate_interns/giseong-hwang/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/undergraduate_interns/giseong-hwang/"
+  },
+  {
+   "id": "82f8452a",
+   "name_en": "Jwhwang Hwang",
+   "name_ko": "황정원",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-11-01",
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "74b0ee34",
+   "name_en": "Jongwon Park",
+   "name_ko": "박종원",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-11-01",
+   "org": "Seoul National University",
+   "github": "https://github.com/iwonder307",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "555e58e1",
+   "name_en": "Sieun Kim",
+   "name_ko": "김시은",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-12-01",
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f6a756ae",
+   "name_en": "",
+   "name_ko": "차우석",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-12-01",
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "fc7e7d77",
+   "name_en": "Jieun Jung",
+   "name_ko": "정지은",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-12-01",
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "b7144bbd",
+   "name_en": "Junsu Lim",
+   "name_ko": "임준수",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Sangmyung University",
+   "github": "https://github.com/jsulim",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [
+    "/imsi/authors/visitors/junsu-lim/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/visitors/junsu-lim/"
+  },
+  {
+   "id": "cef7e759",
+   "name_en": "Jaehyun Chang",
+   "name_ko": "창재현",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/CHANGJAEHYUN-engineering",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ece4d2fd",
+   "name_en": "Dohyun Kweon",
+   "name_ko": "권도현",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Kyung Hee University",
+   "github": "https://github.com/riverblue72",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": true
+    },
+    {
+     "team": "CINEFLOW",
+     "role": "leader",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "62599cdd",
+   "name_en": "Minjae Park",
+   "name_ko": "박민재",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "2e4e4bc8",
+   "name_en": "Jina Lee",
+   "name_ko": "이진아",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/Binary-Ah",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "d7a05a76",
+   "name_en": "Kwangmin Jung",
+   "name_ko": "정광민",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/pariloparilo",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "08235517",
+   "name_en": "Sunghoon Lee",
+   "name_ko": "이성훈",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "3e9baf60",
+   "name_en": "Minchan Kim",
+   "name_ko": "김민찬",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/Finecool95",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "5a0d3ddf",
+   "name_en": "Minju Kim",
+   "name_ko": "김민주",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/mindapida",
+   "teams": [
+    {
+     "team": "RUPPELL",
+     "role": "co_leader",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "295089c6",
+   "name_en": "Sungha Park",
+   "name_ko": "박성하",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/loisha7812",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f6b1d84c",
+   "name_en": "Jiwon Yang",
+   "name_ko": "양지원",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/jwyang29",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "77136bc5",
+   "name_en": "Sumin Lee",
+   "name_ko": "이수민",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/cirtuare",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "df65775f",
+   "name_en": "SeoHyeon Ji",
+   "name_ko": "지서현",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/jiashley",
+   "teams": [
+    {
+     "team": "RUPPELL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f20d93b8",
+   "name_en": "Wonhyuk Kim",
+   "name_ko": "김원혁",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Soongsil University",
+   "github": "https://github.com/whkim4338",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "68038738",
+   "name_en": "Juyeon Yoo",
+   "name_ko": "유주연",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/juyeon0428",
+   "teams": [
+    {
+     "team": "RUPPELL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "8f72ef7c",
+   "name_en": "Hyomin Kang",
+   "name_ko": "강효민",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chungnam National University",
+   "github": "https://github.com/hyominkkang",
+   "teams": [
+    {
+     "team": "BIZ",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "b9d3c3ec",
+   "name_en": "Hyunsu Go",
+   "name_ko": "고현수",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/gohyunsu",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [
+    "/imsi/authors/undergraduate_interns/hyunsu-go/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/undergraduate_interns/hyunsu-go/"
+  },
+  {
+   "id": "3dcfd866",
+   "name_en": "Yehee Kim",
+   "name_ko": "김예희",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/yhjh2003",
+   "teams": [
+    {
+     "team": "RUPPELL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "9055671f",
+   "name_en": "Subeen Lee",
+   "name_ko": "이수빈",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/5584sb",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "d0c5b99f",
+   "name_en": "Donghoon Han",
+   "name_ko": "한동훈",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/leukinii",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "d32d1e48",
+   "name_en": "Soyul Leem",
+   "name_ko": "임소율",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "https://github.com/soyul7942",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "217f6a84",
+   "name_en": "NayeonKim",
+   "name_ko": "김나연",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "6c64f370",
+   "name_en": "",
+   "name_ko": "김동현",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/luciok1203",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "0ba69352",
+   "name_en": "",
+   "name_ko": "김도현",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f9f0d649",
+   "name_en": "Chahnwoo Park",
+   "name_ko": "박찬우",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/Chahnwoo",
+   "teams": [],
+   "photos": [
+    "/imsi/authors/visitors/chahnwoo-park/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/visitors/chahnwoo-park/"
+  },
+  {
+   "id": "140266a5",
+   "name_en": "Haram Park",
+   "name_ko": "박하람",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/haram2775-code",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "b247a33e",
+   "name_en": "",
+   "name_ko": "정재훈",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "b708627a",
+   "name_en": "Jinoh Jeong",
+   "name_ko": "정진오",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/bitlu7-code",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f8d504b0",
+   "name_en": "",
+   "name_ko": "소서진",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "030810dd",
+   "name_en": "Dong Hyeon Seo",
+   "name_ko": "서동현",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Soongsil University",
+   "github": "https://github.com/DEVORJAK",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "leader",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "390ba234",
+   "name_en": "Taekgyu Lee",
+   "name_ko": "이택규",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Soongsil University",
+   "github": "https://github.com/TaekGyu0801",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ed8f1d4b",
+   "name_en": "Minkyung Cha",
+   "name_ko": "차민경",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    },
+    {
+     "team": "fMRI",
+     "role": "leader",
+     "current": false
+    }
+   ],
+   "photos": [
+    "/imsi/authors/student_researchers/minkyung-cha/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/student_researchers/minkyung-cha/"
+  },
+  {
+   "id": "1d7c421f",
+   "name_en": "Joo Young Bae",
+   "name_ko": "배주영",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [
+    "/imsi/authors/undergraduate_interns/jooyoung-bae/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/undergraduate_interns/jooyoung-bae/"
+  },
+  {
+   "id": "e1bc37f2",
+   "name_en": "Eunseob Choi",
+   "name_ko": "최은섭",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Gwangju Institute of Science and Technology",
+   "github": "https://github.com/eunseobchoi",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [
+    "/imsi/authors/undergraduate_interns/eunseob-choi/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/undergraduate_interns/eunseob-choi/"
+  },
+  {
+   "id": "d2952a55",
+   "name_en": "Sumin Jang",
+   "name_ko": "장수민",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/jsm0612",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "4679edbe",
+   "name_en": "Yujin Cho",
+   "name_ko": "조유진",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/Joeyoojin",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "78631d0d",
+   "name_en": "Suemin Yang",
+   "name_ko": "양수민",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/yangsuemin",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "38c1b0f6",
+   "name_en": "Insung Hwang",
+   "name_ko": "황인성",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/HwangInsung0608",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f1dc4934",
+   "name_en": "Seoyoon Koo",
+   "name_ko": "구서윤",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/emmask0073",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "2ca7f860",
+   "name_en": "Yului Jeong",
+   "name_ko": "정율의",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/yuluijeong",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": true
+    },
+    {
+     "team": "BDOT",
+     "role": "leader",
+     "current": true
+    }
+   ],
+   "photos": [
+    "/imsi/authors/undergraduate_interns/yului-jeong/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/undergraduate_interns/yului-jeong/"
+  },
+  {
+   "id": "c34586f7",
+   "name_en": "Anna Jung",
+   "name_ko": "정안나",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/annajung227",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [
+    "/imsi/authors/undergraduate_interns/anna-jung/avatar.webp",
+    "/imsi/authors/undergraduate_interns/anna-jung/old_avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/undergraduate_interns/anna-jung/"
+  },
+  {
+   "id": "b5e15b10",
+   "name_en": "Yoonseon Jung",
+   "name_ko": "정윤선",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/JenJ",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "d9cf383e",
+   "name_en": "Suah Park",
+   "name_ko": "박수아",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/suah-park",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "3d6fe302",
+   "name_en": "Youngseo Kim",
+   "name_ko": "김영서",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/caydenKim",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "34a1e0b5",
+   "name_en": "Yoojin So",
+   "name_ko": "소유진",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/lisaso2005",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "5e17b3a4",
+   "name_en": "Taeyun Kim",
+   "name_ko": "김태윤",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/auntymike",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "7a40bc15",
+   "name_en": "Hyunwoo Song",
+   "name_ko": "송현우",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/hwSong11",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f71e5ad7",
+   "name_en": "",
+   "name_ko": "김성아",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "1930321b",
+   "name_en": "Yunjin Seo",
+   "name_ko": "서윤진",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/tjdbswls1456",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "379ea86d",
+   "name_en": "Yoonsu Kim",
+   "name_ko": "김윤수",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/yoonsu05",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "8cb996f1",
+   "name_en": "Jungwoo Suh",
+   "name_ko": "서정우",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/glaubeleo-ruth",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "a0225114",
+   "name_en": "Daeun Lee",
+   "name_ko": "이다은",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/daeunleeee",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "e1e1b8c6",
+   "name_en": "",
+   "name_ko": "박동호",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/DonghoPark1234",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "157a47fc",
+   "name_en": "Seunghyuk Choi",
+   "name_ko": "최승혁",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/TIG423",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "51b30a34",
+   "name_en": "MinJae Jo",
+   "name_ko": "조민재",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/whalswo53",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "77c65582",
+   "name_en": "Yeonghyeon Park",
+   "name_ko": "박영현",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Kyungpook National University",
+   "github": "https://github.com/ololol125",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "fa124790",
+   "name_en": "Heegun Yoon",
+   "name_ko": "윤희건",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "31d66dcf",
+   "name_en": "Junhan Kim",
+   "name_ko": "김준한",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Kyungpook National University",
+   "github": "https://github.com/JunHan-K",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "5fb8a6cb",
+   "name_en": "Tien",
+   "name_ko": "",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/TienNoob",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "7e1ae2ac",
+   "name_en": "Haneul Kim",
+   "name_ko": "김하늘",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "https://github.com/kimhaneul050126",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "8014e7ae",
+   "name_en": "Suyeon Park",
+   "name_ko": "박수연",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Duksung Women's University",
+   "github": "https://github.com/su-yeon1202",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "7f175ef9",
+   "name_en": "Minjeong Kim",
+   "name_ko": "김민정",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Sookmyung Womens University",
+   "github": "https://github.com/LuciaKKim",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "8e4d1ea2",
+   "name_en": "",
+   "name_ko": "박연수",
+   "position": "undergrad_intern",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/peter0528",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "2b95302f",
+   "name_en": "ShiYoon Kim",
+   "name_ko": "김시윤",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/gimsiyun24",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "aeb9df51",
+   "name_en": "Minjun Yoo",
+   "name_ko": "유민준",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [
+    "/imsi/authors/undergraduate_interns/minjun-yoo/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/undergraduate_interns/minjun-yoo/"
+  },
+  {
+   "id": "7377c224",
+   "name_en": "",
+   "name_ko": "임채민",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "be3c9315",
+   "name_en": "",
+   "name_ko": "장서현",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "dd4b4c2c",
+   "name_en": "",
+   "name_ko": "이승주",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "9993285c",
+   "name_en": "Youngung Han",
+   "name_ko": "한영웅",
+   "position": "researcher",
+   "status": "active",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/youngunghan",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "leader",
+     "current": true
+    },
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    },
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [
+    "/imsi/authors/research_assistants/youngung-han/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/research_assistants/youngung-han/"
+  },
+  {
+   "id": "909cfb87",
+   "name_en": "Kyeonghun Kim",
+   "name_ko": "김경훈",
+   "position": "researcher",
+   "status": "active",
+   "joined_on": null,
+   "org": "OUTTA",
+   "github": "https://github.com/khkim1729",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    },
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    },
+    {
+     "team": "SUDAL",
+     "role": "leader",
+     "current": true
+    }
+   ],
+   "photos": [
+    "/imsi/authors/research_assistants/kyeonghun-kim/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/research_assistants/kyeonghun-kim/"
+  },
+  {
+   "id": "4406bf3f",
+   "name_en": "Taegyun Kim",
+   "name_ko": "김태균",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/tlibrak12",
+   "teams": [
+    {
+     "team": "RUPPELL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "e77ff583",
+   "name_en": "",
+   "name_ko": "황징아이",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/judy0711",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "e266a98f",
+   "name_en": "",
+   "name_ko": "박성훈",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "3b331a3f",
+   "name_en": "",
+   "name_ko": "백승준",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "d73c15d8",
+   "name_en": "Sungjun Choi",
+   "name_ko": "최성준",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/snusj",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "0269c6b7",
+   "name_en": "Minseong Kim",
+   "name_ko": "김민성",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "50513ace",
+   "name_en": "Sehyun Kim",
+   "name_ko": "김세현",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Soongsil University",
+   "github": "https://github.com/kkshyun",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "a02c5c41",
+   "name_en": "Jaeyeol Lim",
+   "name_ko": "임재열",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "CEUS",
+     "role": "leader",
+     "current": false
+    }
+   ],
+   "photos": [
+    "/imsi/authors/student_researchers/jaeyeol-lim/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/student_researchers/jaeyeol-lim/"
+  },
+  {
+   "id": "e52b0aac",
+   "name_en": "Jeongmin Shin",
+   "name_ko": "신정민",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "1651e66c",
+   "name_en": "Junbeom Lee",
+   "name_ko": "이준범",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "https://github.com/JunBE0M",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [
+    "/imsi/authors/undergraduate_interns/junbeom-lee/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/undergraduate_interns/junbeom-lee/"
+  },
+  {
+   "id": "b5b064b7",
+   "name_en": "Minji Kim",
+   "name_ko": "김민지",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/minji0925",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "31124524",
+   "name_en": "Seojeong Woo",
+   "name_ko": "우서정",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Handong Global University",
+   "github": "https://github.com/SoejeongWoo",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "e2631bb8",
+   "name_en": "Dayeon Go",
+   "name_ko": "고다연",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/dyKo1215",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "6a598f24",
+   "name_en": "Seohyoung Park",
+   "name_ko": "박서형",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Ewha Womans University",
+   "github": "https://github.com/seohyoung03",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ff9b0dac",
+   "name_en": "Taejin Kim",
+   "name_ko": "김태진",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "d67feead",
+   "name_en": "",
+   "name_ko": "김가은",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ed866ee3",
+   "name_en": "Sumin Jo",
+   "name_ko": "조수민",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/sygoyameow",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "7513b341",
+   "name_en": "SooYeon Choi",
+   "name_ko": "최수연",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "CINEFLOW",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "086e59ef",
+   "name_en": "",
+   "name_ko": "최예원",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "b791a589",
+   "name_en": "",
+   "name_ko": "이소현",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "9511a474",
+   "name_en": "",
+   "name_ko": "김무성",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "0fe271b1",
+   "name_en": "",
+   "name_ko": "김정운",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/staream",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ad7fdea9",
+   "name_en": "Bonyoung Koo",
+   "name_ko": "구본영",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/forwisdomndmightishis",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "a3737b6a",
+   "name_en": "YeonJu Jean",
+   "name_ko": "전연주",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Ewha Womans University",
+   "github": "https://github.com/ahxlzjt",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "b5ad928d",
+   "name_en": "Jeongbin Park",
+   "name_ko": "박정빈",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "0730679c",
+   "name_en": "Wongyeong Lee",
+   "name_ko": "이원경",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "https://github.com/sunshine0832",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "b2be936a",
+   "name_en": "Seongheon Choi",
+   "name_ko": "최성헌",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/choish327",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "co_leader",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "3e7eed84",
+   "name_en": "Sangwon Lee",
+   "name_ko": "이상원",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "8ba02dc2",
+   "name_en": "Hyunji Lee",
+   "name_ko": "이현지",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "MultiModal",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "8523e739",
+   "name_en": "Jihyun Bang",
+   "name_ko": "방지현",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/bjh18055",
+   "teams": [
+    {
+     "team": "fMRI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "fd8977b7",
+   "name_en": "Jaewon Jung",
+   "name_ko": "정재원",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "fMRI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "8e083e5d",
+   "name_en": "Hyeonseok Jung",
+   "name_ko": "정현석",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "https://github.com/whilethis00",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ec7f4584",
+   "name_en": "Dongha Ham",
+   "name_ko": "함동하",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "CEUS",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "4e3b47d1",
+   "name_en": "Jieon Kim",
+   "name_ko": "김지언",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/jieon7613",
+   "teams": [
+    {
+     "team": "HAEDAL",
+     "role": "leader",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "12d583dd",
+   "name_en": "Jiyoon Han",
+   "name_ko": "한지윤",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/JiyooonHan",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "1719ac81",
+   "name_en": "MinJu Kwon",
+   "name_ko": "권민주",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "https://github.com/MinJuKwon",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f614fefc",
+   "name_en": "",
+   "name_ko": "강다영",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/rkdekdud",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "c5f2779b",
+   "name_en": "Gyeongmin Kim",
+   "name_ko": "김경민",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "https://github.com/kimgm0710",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "1effbe49",
+   "name_en": "Eunwoo Choi",
+   "name_ko": "최은우",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "64fc941c",
+   "name_en": "",
+   "name_ko": "윤나영",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "4eec9037",
+   "name_en": "KyungSeok Yuh",
+   "name_ko": "유경석",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Dankook University",
+   "github": "https://github.com/Theta489",
+   "teams": [
+    {
+     "team": "RUPPELL",
+     "role": "member",
+     "current": false
+    },
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "fba33213",
+   "name_en": "Jaehyeok Bae",
+   "name_ko": "배재혁",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Stanford University",
+   "github": "",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [
+    "/imsi/authors/alumni/jaehyeok-bae/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/alumni/jaehyeok-bae/"
+  },
+  {
+   "id": "d993956c",
+   "name_en": "Jihye Min",
+   "name_ko": "민지혜",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Samsung Seoul Hospital",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "749382b7",
+   "name_en": "Chaeyoung Lee",
+   "name_ko": "이채영",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "9e401e35",
+   "name_en": "Yeon-Jae Lee",
+   "name_ko": "이연재",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Soongsil University",
+   "github": "https://github.com/Leeyj1005",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "88a43b1d",
+   "name_en": "SuYeon Lim",
+   "name_ko": "임수연",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Sookmyung Women's University",
+   "github": "https://github.com/Su-YeonLIM",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "30fb99b6",
+   "name_en": "Seoyoung Ju",
+   "name_ko": "주서영",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Korea University",
+   "github": "https://github.com/standyoung",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "leader",
+     "current": false
+    }
+   ],
+   "photos": [
+    "/imsi/authors/alumni/seoyoung-ju/avatar.webp",
+    "/imsi/authors/alumni/seoyoung-ju/old_avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/alumni/seoyoung-ju/"
+  },
+  {
+   "id": "1db67286",
+   "name_en": "",
+   "name_ko": "고다연",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "54bcc31d",
+   "name_en": "Seoyoung Do",
+   "name_ko": "도서영",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "8b0a27cb",
+   "name_en": "Dongwon Lee",
+   "name_ko": "이동원",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "c78c36ef",
+   "name_en": "Hyunseo Moon",
+   "name_ko": "문현서",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "aabeee49",
+   "name_en": "Hyunho Shin",
+   "name_ko": "신현호",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "9f2c8616",
+   "name_en": "Jongbin Lim",
+   "name_ko": "임종빈",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "a29225da",
+   "name_en": "",
+   "name_ko": "이종혁",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "2b547bf2",
+   "name_en": "Jina Jeong",
+   "name_ko": "정지나",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/jina1104-cmd",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "9da7ea46",
+   "name_en": "",
+   "name_ko": "정윤서",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f2062afc",
+   "name_en": "Seonghun Park",
+   "name_ko": "박성훈",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "c8a073ef",
+   "name_en": "Junghyeok Park",
+   "name_ko": "",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "6502090e",
+   "name_en": "Jiyeon Lee",
+   "name_ko": "이지연",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "https://github.com/yeani12",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "157f0bb6",
+   "name_en": "Jungin Park",
+   "name_ko": "박정인",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "d74cda02",
+   "name_en": "Yoonkyoung Chun",
+   "name_ko": "",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "04787646",
+   "name_en": "Woohyeon Park",
+   "name_ko": "",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "f4177e36",
+   "name_en": "Hyungjun Kim",
+   "name_ko": "",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "649433b8",
+   "name_en": "Dayoon Lee",
+   "name_ko": "",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "7dbe60b7",
+   "name_en": "",
+   "name_ko": "정유진",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/Yujin-J",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ed5ba89d",
+   "name_en": "Seojun Lee",
+   "name_ko": "이서준",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "d03cefb9",
+   "name_en": "Jaehyung Park",
+   "name_ko": "박재형",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/damifiance",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "311098a8",
+   "name_en": "",
+   "name_ko": "강민채",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/chaeeeek",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "0714cbcd",
+   "name_en": "Seunggon Yoo",
+   "name_ko": "유승곤",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/ysg142857",
+   "teams": [
+    {
+     "team": "fMRI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "8c1443c8",
+   "name_en": "Soo Yong Kim",
+   "name_ko": "김수용",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/ksyint",
+   "teams": [
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [
+    "/imsi/authors/student_researchers/sooyong-kim/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/student_researchers/sooyong-kim/"
+  },
+  {
+   "id": "2ce0716a",
+   "name_en": "Hwang hayoon",
+   "name_ko": "황하윤",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "https://github.com/hayon0116",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "31a1ddc7",
+   "name_en": "Kyeongheon Kim",
+   "name_ko": "김경헌",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "6ac37a5f",
+   "name_en": "",
+   "name_ko": "박중혁",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "eb7bd576",
+   "name_en": "Seolui Lee",
+   "name_ko": "이설의",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul Samsung Hospital",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "40c3d127",
+   "name_en": "Junga Kim",
+   "name_ko": "김정아",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/junga11",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "bb2fd0da",
+   "name_en": "Myeongbin So",
+   "name_ko": "소명빈",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Sookmyung Women's University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "180b0a6f",
+   "name_en": "Taehoon Lee",
+   "name_ko": "이태훈",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ba18df5b",
+   "name_en": "Induk Um",
+   "name_ko": "엄인덕",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Chung-Ang University",
+   "github": "",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "4874a2f7",
+   "name_en": "Sangwon Lee",
+   "name_ko": "이상원",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "",
+   "teams": [
+    {
+     "team": "RUPPELL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "83db023f",
+   "name_en": "Seokjun Choi",
+   "name_ko": "최석준",
+   "position": "alumni",
+   "status": "alumni",
+   "joined_on": null,
+   "org": "Seoul National University",
+   "github": "https://github.com/csj9243",
+   "teams": [
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "5ccce21f",
+   "name_en": "Ken Liao",
+   "name_ko": "",
+   "position": "advisor",
+   "status": "active",
+   "joined_on": null,
+   "org": "NVIDIA AI Technology Center, Taipei, Taiwan",
+   "github": "",
+   "teams": [],
+   "photos": [
+    "/imsi/authors/advisors/ken-liao/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/advisors/ken-liao/"
+  },
+  {
+   "id": "c3ec17a1",
+   "name_en": "",
+   "name_ko": "박수정",
+   "position": "advisor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "a2a22d7e",
+   "name_en": "",
+   "name_ko": "정영희",
+   "position": "advisor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ec084ad2",
+   "name_en": "Woo Kyoung Jeong",
+   "name_ko": "정우경",
+   "position": "advisor",
+   "status": "active",
+   "joined_on": null,
+   "org": "Samsung Medical Center",
+   "github": "",
+   "teams": [],
+   "photos": [
+    "/imsi/authors/advisors/woo-kyoung-jeong/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/advisors/woo-kyoung-jeong/"
+  },
+  {
+   "id": "fbd57f79",
+   "name_en": "",
+   "name_ko": "도재영",
+   "position": "advisor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ff6b76af",
+   "name_en": "",
+   "name_ko": "남유진",
+   "position": "advisor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "69223bc0",
+   "name_en": "",
+   "name_ko": "신재승",
+   "position": "advisor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "ff4e9109",
+   "name_en": "Pa Hong",
+   "name_ko": "홍파",
+   "position": "advisor",
+   "status": "active",
+   "joined_on": null,
+   "org": "Samsung Changwon Hospital",
+   "github": "",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    },
+    {
+     "team": "SANDL",
+     "role": "member",
+     "current": false
+    },
+    {
+     "team": "BIZ",
+     "role": "member",
+     "current": false
+    },
+    {
+     "team": "SUDAL",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [
+    "/imsi/authors/advisors/pa-hong/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/advisors/pa-hong/"
+  },
+  {
+   "id": "af079ee5",
+   "name_en": "Won Jae Lee",
+   "name_ko": "이원재",
+   "position": "advisor",
+   "status": "active",
+   "joined_on": null,
+   "org": "Samsung Changwon Hospital",
+   "github": "",
+   "teams": [],
+   "photos": [
+    "/imsi/authors/advisors/won-jae-lee/avatar.webp"
+   ],
+   "profile_url": "/imsi/authors/advisors/won-jae-lee/"
+  },
+  {
+   "id": "a8393fde",
+   "name_en": "",
+   "name_ko": "이승섭",
+   "position": "visitor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "90b1b697",
+   "name_en": "Jiwoo Jeong",
+   "name_ko": "정지우",
+   "position": "visitor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "767766bb",
+   "name_en": "Seungwon Park",
+   "name_ko": "박승원",
+   "position": "visitor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/Algorythmsz",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "47a59523",
+   "name_en": "Minjeong Kang",
+   "name_ko": "강민정",
+   "position": "visitor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/minjeon99",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "a6a99c7e",
+   "name_en": "",
+   "name_ko": "전진우",
+   "position": "visitor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "98abcd6c",
+   "name_en": "Jaehun Chung",
+   "name_ko": "정재훈",
+   "position": "visitor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/Bearcinluv",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "9f04d7e9",
+   "name_en": "Jieun Kim",
+   "name_ko": "김지은",
+   "position": "visitor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "34c87261",
+   "name_en": "Junhyeong Park",
+   "name_ko": "박준형",
+   "position": "visitor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "",
+   "teams": [
+    {
+     "team": "PNI",
+     "role": "member",
+     "current": false
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
+   "id": "054bfaee",
+   "name_en": "Hyomin Kim",
+   "name_ko": "김효민",
+   "position": "visitor",
+   "status": "active",
+   "joined_on": null,
+   "org": "",
+   "github": "https://github.com/Kim-Hyomin",
+   "teams": [],
+   "photos": [],
+   "profile_url": ""
+  }
+ ]
+}

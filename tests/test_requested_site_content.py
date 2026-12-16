@@ -8,6 +8,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+
+def webp_size(path):
+    """Width and height of a WebP file, read with Pillow."""
+    from PIL import Image
+    with Image.open(path) as image:
+        assert image.format == "WEBP", image.format
+        return image.size
+
 class RequestedSiteContentTests(unittest.TestCase):
     def test_publication_pages_load_shared_adapter_before_sheet_service(self):
         for path in ROOT.rglob("*.html"):
@@ -237,14 +245,9 @@ class RequestedSiteContentTests(unittest.TestCase):
             self.assertIn(text, profile)
         self.assertRegex(profile, r"\bshe\b")
 
-        portrait = ROOT / "authors" / "undergraduate_interns" / "yului-jeong" / "avatar.png"
-        with portrait.open("rb") as image:
-            self.assertEqual(b"\x89PNG\r\n\x1a\n", image.read(8))
-            length = struct.unpack(">I", image.read(4))[0]
-            self.assertEqual(13, length)
-            self.assertEqual(b"IHDR", image.read(4))
-            width, height = struct.unpack(">II", image.read(8))
-        self.assertEqual((512, 512), (width, height))
+        portrait = ROOT / "authors" / "undergraduate_interns" / "yului-jeong" / "avatar.webp"
+        self.assertEqual((512, 512), webp_size(portrait))
+        self.assertLess(portrait.stat().st_size, 80_000)
 
     def test_minjun_profile_has_canonical_route_projects_and_verified_media(self):
         profile_path = ROOT / "authors" / "undergraduate_interns" / "minjun-yoo" / "index.html"
@@ -274,9 +277,8 @@ class RequestedSiteContentTests(unittest.TestCase):
             mapping["Minjun Yoo"],
         )
 
-        portrait = ROOT / "authors" / "undergraduate_interns" / "minjun-yoo" / "avatar.png"
-        with portrait.open("rb") as image:
-            self.assertEqual(b"\x89PNG\r\n\x1a\n", image.read(8))
+        portrait = ROOT / "authors" / "undergraduate_interns" / "minjun-yoo" / "avatar.webp"
+        self.assertEqual(b"WEBP", portrait.read_bytes()[8:12])
 
     def test_research_profiles_have_highlights_orcid_and_service_sections(self):
         eunseob = (ROOT / "authors" / "undergraduate_interns" / "eunseob-choi" / "index.html").read_text(encoding="utf-8")
