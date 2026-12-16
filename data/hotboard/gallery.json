@@ -3,54 +3,6 @@
  "source": "curation",
  "events": [
   {
-   "slug": "2026-12-neurips-sydney",
-   "title_ko": "NeurIPS 2026 (시드니)",
-   "title_en": "NeurIPS 2026, Sydney",
-   "date_start": "2026-12-10",
-   "date_end": "2026-12-10",
-   "location_ko": "호주 시드니",
-   "location_en": "Sydney, Australia",
-   "category": "conference",
-   "tags": [
-    "NeurIPS",
-    "poster",
-    "CoFailMed",
-    "ReuScope"
-   ],
-   "summary_ko": "NeurIPS 2026에서 CoFailMed·ReuScope 2편을 발표했습니다.",
-   "summary_en": "Presented CoFailMed and ReuScope at NeurIPS 2026.",
-   "attendees": [],
-   "photos": [
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/01.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/01_t.webp",
-     "width": 1600,
-     "height": 901,
-     "caption_ko": "CoFailMed 포스터",
-     "caption_en": "CoFailMed poster",
-     "is_highlight": true
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/02.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/02_t.webp",
-     "width": 1600,
-     "height": 901,
-     "caption_ko": "포스터 세션",
-     "caption_en": "Poster session",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/03.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/03_t.webp",
-     "width": 1600,
-     "height": 1200,
-     "caption_ko": "NeurIPS 단체사진",
-     "caption_en": "Team at NeurIPS",
-     "is_highlight": false
-    }
-   ]
-  },
-  {
    "slug": "2026-12-sydney-office-tour",
    "title_ko": "시드니 오피스 투어 (Canva·Cisco·Atlassian)",
    "title_en": "Sydney Office Tour: Canva, Cisco & Atlassian",
@@ -167,6 +119,92 @@
      "height": 1600,
      "caption_ko": "Atlassian 스티커",
      "caption_en": "Atlassian stickers",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-neurips-sydney",
+   "title_ko": "NeurIPS 2026 (시드니)",
+   "title_en": "NeurIPS 2026, Sydney",
+   "date_start": "2026-12-07",
+   "date_end": "2026-12-10",
+   "location_ko": "호주 시드니",
+   "location_en": "Sydney, Australia",
+   "category": "conference",
+   "tags": [
+    "NeurIPS",
+    "poster",
+    "CoFailMed",
+    "ReuScope",
+    "SNU LAAL",
+    "SNU BI Lab"
+   ],
+   "summary_ko": "NeurIPS 2026에서 CoFailMed·ReuScope 2편을 발표하고, 서울대 AI대학원 LAAL·의대 BI Lab 연구자들과 교류했습니다.",
+   "summary_en": "Presented CoFailMed and ReuScope at NeurIPS 2026 and met researchers from SNU's LAAL and BI Lab.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/01_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "CoFailMed 포스터",
+     "caption_en": "CoFailMed poster",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/02_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "CoFailMed 포스터 앞에서 공동저자 최은섭·김경훈·김남준",
+     "caption_en": "CoFailMed co-authors Eunseob Choi, Kyeonghun Kim and Nam-Joon Kim at the poster",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/03_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "포스터 세션",
+     "caption_en": "Poster session",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/04_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "NeurIPS 2026 시드니 포토월",
+     "caption_en": "At the NeurIPS 2026 Sydney photo wall",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/05_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "학회장 근처 맥도날드에서 점심 (12/7 월)",
+     "caption_en": "Lunch at McDonald's near ICC Sydney (Mon, Dec 7)",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/06_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "서울대 AI대학원 김태섭 교수님 연구실(LAAL) 박경민·염제원님과 (12/7 월, ICC 2층)",
+     "caption_en": "With Kyungmin Park and Jewon Yeom of Prof. Taesup Kim's LAAL lab, SNU Graduate School of AI (Mon, Dec 7, ICC level 2)",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/07_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "서울대 의대 이동헌 교수님 연구실(BI Lab) 박주영 연구원과 (12/8 화, ICC 2층 Gallery)",
+     "caption_en": "With Juyoung Park, researcher at Prof. Dongheon Lee's BI Lab, SNU College of Medicine (Tue, Dec 8, ICC level 2 Gallery)",
      "is_highlight": false
     }
    ]
@@ -889,10 +927,11 @@
     "NVIDIA",
     "Google",
     "poster",
-    "office tour"
+    "office tour",
+    "NASA"
    ],
-   "summary_ko": "GTC 2026에서 포스터를 발표하고 NVIDIA·Salesforce·Google Cloud 미팅을 가졌습니다.",
-   "summary_en": "GTC 2026 poster presentations, plus meetings at NVIDIA, Salesforce and Google Cloud.",
+   "summary_ko": "GTC 2026에서 포스터를 발표하고 NVIDIA·Salesforce·Google Cloud 미팅과 NASA 연구센터 방문을 가졌습니다.",
+   "summary_en": "GTC 2026 poster presentations, meetings at NVIDIA, Salesforce and Google Cloud, and a visit to a NASA research center.",
    "attendees": [],
    "photos": [
     {
@@ -974,6 +1013,15 @@
      "height": 1600,
      "caption_ko": "",
      "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/10.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/10_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "캘리포니아 NASA 연구센터 방문",
+     "caption_en": "Visiting a NASA research center in California",
      "is_highlight": false
     }
    ]
