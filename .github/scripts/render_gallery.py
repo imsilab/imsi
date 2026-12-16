@@ -70,12 +70,17 @@ def event_html(ev):
         cap = p.get("caption_en") or ev.get("title_en")
         if p.get("caption_ko"):
             cap = f"{cap} · {p['caption_ko']}"
-        # fancybox renders data-caption as HTML: escape the text, then allow one https link
+        # fancybox renders data-caption as HTML: escape the text, then add https/mailto links
         cap_html = e(cap)
-        url = p.get("link_url") or ""
-        if url.startswith("https://"):
-            label = p.get("link_label") or "Link"
-            cap_html += f' · <a href="{e(url)}" target="_blank" rel="noopener">{e(label)}</a>'
+        links = list(p.get("links") or [])
+        if p.get("link_url"):
+            links.insert(0, {"url": p["link_url"], "label": p.get("link_label") or "Link"})
+        for ln in links:  # only https pages and mailto addresses
+            url = ln.get("url") or ""
+            if url.startswith("https://"):
+                cap_html += f' · <a href="{e(url)}" target="_blank" rel="noopener">{e(ln.get("label") or "Link")}</a>'
+            elif url.startswith("mailto:") and '"' not in url:
+                cap_html += f' · <a href="{e(url)}">{e(ln.get("label") or url[7:])}</a>'
         return (f'<a class="{cls}" href="{e(p["image_path"])}" data-fancybox="{group}" '
                 f'data-caption="{e(cap_html)}">{inner}</a>')
 

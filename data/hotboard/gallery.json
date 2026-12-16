@@ -974,7 +974,7 @@
     "campus tour",
     "GTC"
    ],
-   "summary_ko": "GTC 2026 직후 이틀간 다녀온 실리콘밸리 투어입니다. 3/16(월)에는 Minji Lee 님(현 OpenAI Foundation)을 만나고 Google, NASA Ames, Salesforce, UC Berkeley를 방문했습니다. 3/17(화)에는 Uber, Microsoft, NVIDIA 산호세 본사, Stanford를 방문했습니다.",
+   "summary_ko": "GTC 2026 직후 이틀간 다녀온 실리콘밸리 투어입니다. 3/16(월)에는 Minji Lee(이민지) 님(현 OpenAI Foundation)을 만나고 Google, NASA Ames, Salesforce, UC Berkeley를 방문했습니다. 3/17(화)에는 Uber, Microsoft, NVIDIA 산호세 본사, Stanford를 방문했습니다.",
    "summary_en": "A two-day Silicon Valley tour right after GTC 2026. On Mar 16 we met Minji Lee (now at the OpenAI Foundation) and visited Google, NASA Ames, Salesforce and UC Berkeley. On Mar 17 we visited Uber, Microsoft, NVIDIA headquarters in San Jose and Stanford.",
    "attendees": [],
    "photos": [
@@ -983,9 +983,19 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/01_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "3/16(월) 오전 · Menlo Park Saint Frank Coffee에서 Minji Lee 님(현 OpenAI Foundation)과 만남",
-     "caption_en": "Mar 16, morning · Meeting Minji Lee (now at the OpenAI Foundation) at Saint Frank Coffee, Menlo Park",
-     "is_highlight": false
+     "caption_ko": "3/16(월) 오전 · Menlo Park Saint Frank Coffee에서 Minji Lee(이민지) 님(현 OpenAI Foundation)과 커리어 멘토링",
+     "caption_en": "Mar 16, morning · Career mentoring with Minji Lee (now at the OpenAI Foundation) at Saint Frank Coffee, Menlo Park",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/minjlee/",
+       "label": "LinkedIn"
+      },
+      {
+       "url": "mailto:mjlee0113@gmail.com",
+       "label": "mjlee0113@gmail.com"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/02.webp",
@@ -1001,9 +1011,19 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/03_t.webp",
      "width": 1200,
      "height": 1600,
-     "caption_ko": "3/16(월) · Google MP1 사옥 앞 단체사진 (박미영 님 안내)",
-     "caption_en": "Mar 16 · Group photo outside Google MP1, Sunnyvale (hosted by Miyoung Park)",
-     "is_highlight": false
+     "caption_ko": "3/16(월) · Google MP1 사옥 앞 단체사진 (박미영 님 · Director of Data Science, Google Cloud 안내)",
+     "caption_en": "Mar 16 · Group photo outside Google MP1, Sunnyvale, hosted by Meeyoung Park, Director of Data Science, Google Cloud",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/meeyoung-park-11bbb15/",
+       "label": "LinkedIn"
+      },
+      {
+       "url": "mailto:meeyoung@google.com",
+       "label": "meeyoung@google.com"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/04.webp",
@@ -1037,18 +1057,42 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/07_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "3/16(월) · NASA Ames 연구센터 방문 (정성찬 님 안내)",
-     "caption_en": "Mar 16 · Visiting NASA Ames Research Center (hosted by Seongchan Jeong)",
-     "is_highlight": false
+     "caption_ko": "3/16(월) · NASA Ames 연구센터 방문 (정성찬 님 · NASA Fellow 안내)",
+     "caption_en": "Mar 16 · Visiting NASA Ames Research Center, hosted by Sungchan Jeong, NASA Fellow",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/sungchan-jeong-165462210/",
+       "label": "LinkedIn"
+      },
+      {
+       "url": "mailto:sungchan.jeong@nasa.gov",
+       "label": "sungchan.jeong@nasa.gov"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/08.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/08_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "3/16(월) · Salesforce 본사 투어 — 로비 단체사진",
-     "caption_en": "Mar 16 · Salesforce headquarters tour: group photo in the lobby",
-     "is_highlight": false
+     "caption_ko": "3/16(월) · Salesforce 본사 투어 — 로비 단체사진 (홍석준 님 · Software Engineer, Janet Lee 님 · Partnerships Director 안내)",
+     "caption_en": "Mar 16 · Salesforce headquarters tour: group photo in the lobby, hosted by Seok Jun Hong (Software Engineer) and Janet Lee (Partnerships Director)",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/seok-jun-hong/",
+       "label": "LinkedIn (Seok Jun Hong)"
+      },
+      {
+       "url": "mailto:junhongswe@gmail.com",
+       "label": "junhongswe@gmail.com"
+      },
+      {
+       "url": "https://www.linkedin.com/in/janetjlee/",
+       "label": "LinkedIn (Janet Lee)"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/09.webp",
@@ -1064,36 +1108,68 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/10_t.webp",
      "width": 1360,
      "height": 1020,
-     "caption_ko": "3/16(월) 저녁 무렵 · UC Berkeley 캠퍼스 투어 (Sather Gate) (Samuel Guo 님 안내)",
-     "caption_en": "Mar 16, late afternoon · UC Berkeley campus tour at Sather Gate (hosted by Samuel Guo)",
-     "is_highlight": false
+     "caption_ko": "3/16(월) · UC Berkeley 캠퍼스 투어, Sather Gate (Samuel (Fuen) Guo 님 · Undergraduate Student Instructor 안내)",
+     "caption_en": "Mar 16 · UC Berkeley campus tour at Sather Gate, guided by Samuel (Fuen) Guo, Undergraduate Student Instructor",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/samuel-guo-186755247/",
+       "label": "LinkedIn"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/11.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/11_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "3/17(화) 오전 · Uber 본사(Mission Bay) 투어 (Joon Ro 님 안내)",
-     "caption_en": "Mar 17, morning · Uber headquarters tour, Mission Bay (hosted by Joon Ro)",
-     "is_highlight": false
+     "caption_ko": "3/17(화) 오전 · Uber 본사(Mission Bay) 투어 (노준영 님 · Joon Ro 안내)",
+     "caption_en": "Mar 17, morning · Uber headquarters tour in Mission Bay, hosted by Joon Ro",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/joonro/",
+       "label": "LinkedIn"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/12.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/12_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "3/17(화) · Microsoft 오피스 투어 (Hansel Yang 님 안내)",
-     "caption_en": "Mar 17 · Microsoft office tour (hosted by Hansel Yang)",
-     "is_highlight": false
+     "caption_ko": "3/17(화) · Microsoft Mountain View 오피스 투어 (양한슬 님 · Hansel Yang, Senior Software Engineer 안내)",
+     "caption_en": "Mar 17 · Microsoft office tour in Mountain View, hosted by Hansel Yang, Senior Software Engineer",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/hansel-yang-6b8962107/",
+       "label": "LinkedIn"
+      },
+      {
+       "url": "mailto:hanselyang123@gmail.com",
+       "label": "hanselyang123@gmail.com"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/13.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/13_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "3/17(화) 점심 · NVIDIA 산호세 본사 방문 — 로비 단체사진 (Charles Cheung 박사님 안내)",
-     "caption_en": "Mar 17, midday · Visiting NVIDIA headquarters in San Jose: group photo in the lobby (hosted by Dr. Charles Cheung)",
-     "is_highlight": true
+     "caption_ko": "3/17(화) 점심 · NVIDIA 산호세 본사 방문 — 로비 단체사진 (Ka-Chun (Charles) Cheung 박사님 · NVAITC Deputy Director 안내)",
+     "caption_en": "Mar 17, midday · Visiting NVIDIA headquarters in San Jose: group photo in the lobby, hosted by Dr. Ka-Chun (Charles) Cheung, Deputy Director, NVAITC",
+     "is_highlight": true,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/ka-chun-cheung-ph-d-40b12446",
+       "label": "LinkedIn (Ka-Chun Cheung)"
+      },
+      {
+       "url": "mailto:chcheung@nvidia.com",
+       "label": "chcheung@nvidia.com"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/14.webp",
@@ -1127,9 +1203,23 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/17_t.webp",
      "width": 1600,
      "height": 901,
-     "caption_ko": "NVIDIA AI Technology Center(NVAITC) Simon See 박사님·Charles Cheung 박사님 명함",
-     "caption_en": "Business cards from Dr. Simon See and Dr. Charles Cheung, NVIDIA AI Technology Center (NVAITC)",
-     "is_highlight": false
+     "caption_ko": "NVIDIA AI Technology Center(NVAITC) Simon See 박사님 · Ka-Chun (Charles) Cheung 박사님 명함",
+     "caption_en": "Business cards from Dr. Simon See and Dr. Ka-Chun (Charles) Cheung, NVIDIA AI Technology Center (NVAITC)",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/simonsee/",
+       "label": "LinkedIn (Simon See)"
+      },
+      {
+       "url": "https://www.linkedin.com/in/ka-chun-cheung-ph-d-40b12446",
+       "label": "LinkedIn (Ka-Chun Cheung)"
+      },
+      {
+       "url": "mailto:chcheung@nvidia.com",
+       "label": "chcheung@nvidia.com"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/18.webp",
@@ -1154,18 +1244,38 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/20_t.webp",
      "width": 1600,
      "height": 901,
-     "caption_ko": "3/17(화) 오후 · Stanford 캠퍼스 투어 (Memorial Church)",
-     "caption_en": "Mar 17, afternoon · Stanford campus tour at Memorial Church",
-     "is_highlight": false
+     "caption_ko": "3/17(화) 오후 · Stanford 캠퍼스 투어, Memorial Church (배재혁 님 · Stanford EE 박사과정 안내)",
+     "caption_en": "Mar 17, afternoon · Stanford campus tour at Memorial Church, guided by Jaehyeok Bae, Ph.D. student in Electrical Engineering",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/jaehyeok-bae-57b866218/",
+       "label": "LinkedIn"
+      },
+      {
+       "url": "mailto:jhbar110@stanford.edu",
+       "label": "jhbar110@stanford.edu"
+      }
+     ]
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/21.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/21_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "3/17(화) 저녁 · Microsoft 김동현 님과 Gott's에서 저녁",
-     "caption_en": "Mar 17, evening · Dinner at Gott's with Donghyun Kim of Microsoft",
-     "is_highlight": false
+     "caption_ko": "3/17(화) 저녁 · Microsoft 김동현 님(Senior Software Engineer)과 Palo Alto Gott's에서 저녁",
+     "caption_en": "Mar 17, evening · Dinner at Gott's, Palo Alto, with Donghyun Kim, Senior Software Engineer at Microsoft",
+     "is_highlight": false,
+     "links": [
+      {
+       "url": "https://www.linkedin.com/in/kim273b836/",
+       "label": "LinkedIn"
+      },
+      {
+       "url": "mailto:totheast2@gmail.com",
+       "label": "totheast2@gmail.com"
+      }
+     ]
     }
    ]
   },
