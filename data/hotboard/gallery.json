@@ -252,8 +252,8 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/03_t.webp",
      "width": 1200,
      "height": 1600,
-     "caption_ko": "",
-     "caption_en": "",
+     "caption_ko": "정율의 연구원의 SPARC 포스터 발표",
+     "caption_en": "Yului Jeong presenting the SPARC poster",
      "is_highlight": false
     },
     {
@@ -281,6 +281,24 @@
      "height": 1200,
      "caption_ko": "",
      "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/07_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "곤지암 리조트 로비 크리스마스트리 앞 단체사진",
+     "caption_en": "Group photo by the Christmas tree in the Konjiam Resort lobby",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/08.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/08_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "셔틀버스 앞 단체 셀카",
+     "caption_en": "Group selfie by the resort shuttle bus",
      "is_highlight": false
     }
    ]
