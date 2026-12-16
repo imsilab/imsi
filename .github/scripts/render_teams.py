@@ -215,6 +215,9 @@ STYLE = '''<style id="tm-style">
     .tm-details[open] summary { margin-bottom:.7rem; }
     .tm-team-link { display:inline-block; margin-top:.6rem; font-size:.85rem; }
     .tm-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(130px,1fr)); gap:.9rem .6rem; }
+    .tm-details .tm-grid { grid-template-columns:repeat(auto-fill,minmax(88px,1fr)); gap:.7rem .3rem; }
+    .tm-details .tm-ph-md { width:60px; height:60px; font-size:1.1rem; }
+    .tm-details .tm-name { font-size:.8rem; }
     .tm-role { margin:2.2rem 0; }
     .tm-role h3 { font-size:1.25rem; border-bottom:2px solid #eef1f7; padding-bottom:.4rem; margin-bottom:1rem; }
     .tm-role h3 span, .tm-note { color:#889; font-size:.85rem; font-weight:400; }
