@@ -300,6 +300,24 @@
      "caption_ko": "셔틀버스 앞 단체 셀카",
      "caption_en": "Group selfie by the resort shuttle bus",
      "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/09.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/09_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "전망대 계단에서 단체 셀카",
+     "caption_en": "Group selfie on the lookout stairs",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/10.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/10_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "소나무 정원 산책",
+     "caption_en": "A walk through the pine garden",
+     "is_highlight": false
     }
    ]
   },
