@@ -957,8 +957,8 @@
    "title_en": "Silicon Valley Office & Campus Tour",
    "date_start": "2026-03-16",
    "date_end": "2026-03-17",
-   "location_ko": "미국 실리콘밸리·샌프란시스코",
-   "location_en": "Silicon Valley & San Francisco, USA",
+   "location_ko": "미국 실리콘밸리·샌프란시스코 베이 에어리어",
+   "location_en": "Silicon Valley & San Francisco Bay Area, USA",
    "category": "office_tour",
    "tags": [
     "NVIDIA",
@@ -974,8 +974,8 @@
     "campus tour",
     "GTC"
    ],
-   "summary_ko": "GTC 2026 기간에 NVIDIA 산호세, Google, Salesforce, Uber, Microsoft를 방문하고 Minji Lee 님(현 OpenAI Foundation)을 만났으며, Stanford·UC Berkeley 캠퍼스와 NASA 연구센터를 둘러봤습니다.",
-   "summary_en": "During GTC 2026 we visited NVIDIA San Jose, Google, Salesforce, Uber and Microsoft, met Minji Lee (now at the OpenAI Foundation), and toured Stanford, UC Berkeley and a NASA research center.",
+   "summary_ko": "GTC 2026 직후 이틀간 다녀온 실리콘밸리 투어입니다. 3/16(월)에는 Minji Lee 님(현 OpenAI Foundation)을 만나고 Google, NASA Ames, Salesforce, UC Berkeley를 방문했습니다. 3/17(화)에는 Uber, Microsoft, NVIDIA 산호세 본사, Stanford를 방문했습니다.",
+   "summary_en": "A two-day Silicon Valley tour right after GTC 2026. On Mar 16 we met Minji Lee (now at the OpenAI Foundation) and visited Google, NASA Ames, Salesforce and UC Berkeley. On Mar 17 we visited Uber, Microsoft, NVIDIA headquarters in San Jose and Stanford.",
    "attendees": [],
    "photos": [
     {
@@ -983,26 +983,26 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/01_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "NVIDIA 산호세 본사 로비 단체사진",
-     "caption_en": "Group photo in the NVIDIA San Jose lobby",
-     "is_highlight": true
+     "caption_ko": "3/16(월) 오전 · Menlo Park Saint Frank Coffee에서 Minji Lee 님(현 OpenAI Foundation)과 만남",
+     "caption_en": "Mar 16, morning · Meeting Minji Lee (now at the OpenAI Foundation) at Saint Frank Coffee, Menlo Park",
+     "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/02.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/02_t.webp",
-     "width": 1600,
-     "height": 901,
-     "caption_ko": "NVIDIA AI Technology Center의 Simon See 박사님·Charles Cheung 박사님 명함",
-     "caption_en": "Business cards from Dr. Simon See and Dr. Charles Cheung, NVIDIA AI Technology Center",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "3/16(월) · Google Sunnyvale 방문자 출입증",
+     "caption_en": "Mar 16 · Guest badges for Google Sunnyvale",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/03.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/03_t.webp",
-     "width": 1600,
-     "height": 901,
-     "caption_ko": "NVIDIA에서 점심",
-     "caption_en": "Lunch at NVIDIA",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "3/16(월) · Google MP1 사옥 앞 단체사진",
+     "caption_en": "Mar 16 · Group photo outside Google MP1, Sunnyvale",
      "is_highlight": false
     },
     {
@@ -1010,17 +1010,17 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/04_t.webp",
      "width": 1600,
      "height": 901,
-     "caption_ko": "NVIDIA 회의실 미팅",
-     "caption_en": "Meeting at NVIDIA",
+     "caption_ko": "3/16(월) · Google Cloud 사옥 앞",
+     "caption_en": "Mar 16 · Outside the Google Cloud building",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/05.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/05_t.webp",
      "width": 1600,
-     "height": 901,
-     "caption_ko": "NVIDIA 회의실 미팅 (2)",
-     "caption_en": "Meeting at NVIDIA, continued",
+     "height": 1200,
+     "caption_ko": "3/16(월) · Google 캠퍼스 바람개비 조형물",
+     "caption_en": "Mar 16 · Pinwheels on the Google campus",
      "is_highlight": false
     },
     {
@@ -1028,53 +1028,53 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/06_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "NVIDIA 라운지에서 가위바위보",
-     "caption_en": "Rock-paper-scissors in the NVIDIA lounge",
+     "caption_ko": "3/16(월) 오후 · NASA Ames 연구센터로 가는 길",
+     "caption_en": "Mar 16, afternoon · On the way to NASA Ames Research Center",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/07.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/07_t.webp",
-     "width": 901,
-     "height": 1600,
-     "caption_ko": "NVIDIA 로고 앞에서",
-     "caption_en": "By the NVIDIA logo",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "3/16(월) · NASA Ames 연구센터 방문",
+     "caption_en": "Mar 16 · Visiting NASA Ames Research Center",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/08.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/08_t.webp",
-     "width": 1200,
-     "height": 1600,
-     "caption_ko": "Google 방문자 출입증",
-     "caption_en": "Google guest badges",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "3/16(월) · Salesforce 본사 투어 — 로비 단체사진",
+     "caption_en": "Mar 16 · Salesforce headquarters tour: group photo in the lobby",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/09.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/09_t.webp",
      "width": 1600,
-     "height": 901,
-     "caption_ko": "Google Cloud 사옥 앞",
-     "caption_en": "Outside Google Cloud",
+     "height": 1200,
+     "caption_ko": "3/16(월) · Salesforce 타워 꼭대기 층에서",
+     "caption_en": "Mar 16 · On the top floor of Salesforce Tower",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/10.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/10_t.webp",
-     "width": 1600,
-     "height": 1200,
-     "caption_ko": "Google 바람개비 조형물 앞",
-     "caption_en": "By the Google pinwheels",
+     "width": 1360,
+     "height": 1020,
+     "caption_ko": "3/16(월) 저녁 무렵 · UC Berkeley 캠퍼스 투어 (Sather Gate)",
+     "caption_en": "Mar 16, late afternoon · UC Berkeley campus tour at Sather Gate",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/11.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/11_t.webp",
-     "width": 1200,
-     "height": 1600,
-     "caption_ko": "Google MP1 사옥 앞",
-     "caption_en": "Outside Google MP1",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "3/17(화) 오전 · Uber 본사(Mission Bay) 투어",
+     "caption_en": "Mar 17, morning · Uber headquarters tour, Mission Bay",
      "is_highlight": false
     },
     {
@@ -1082,8 +1082,8 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/12_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "Salesforce 로비 단체사진",
-     "caption_en": "Group photo in the Salesforce lobby",
+     "caption_ko": "3/17(화) · Microsoft 오피스 투어",
+     "caption_en": "Mar 17 · Microsoft office tour",
      "is_highlight": false
     },
     {
@@ -1091,71 +1091,71 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/13_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "Salesforce 타워 꼭대기 층에서",
-     "caption_en": "On the top floor of Salesforce Tower",
-     "is_highlight": false
+     "caption_ko": "3/17(화) 점심 · NVIDIA 산호세 본사 방문 — 로비 단체사진",
+     "caption_en": "Mar 17, midday · Visiting NVIDIA headquarters in San Jose: group photo in the lobby",
+     "is_highlight": true
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/14.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/14_t.webp",
      "width": 1600,
-     "height": 1200,
-     "caption_ko": "Minji Lee 님(현 OpenAI Foundation)과 커피",
-     "caption_en": "Coffee with Minji Lee, now at the OpenAI Foundation",
+     "height": 901,
+     "caption_ko": "3/17(화) · NVIDIA 본사 회의실에서 연구 발표",
+     "caption_en": "Mar 17 · Presenting our research in an NVIDIA meeting room",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/15.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/15_t.webp",
      "width": 1600,
-     "height": 1200,
-     "caption_ko": "Uber Mission Bay 오피스",
-     "caption_en": "Uber's Mission Bay office",
+     "height": 901,
+     "caption_ko": "3/17(화) · NVIDIA 본사 미팅",
+     "caption_en": "Mar 17 · Meeting at NVIDIA",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/16.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/16_t.webp",
      "width": 1600,
-     "height": 1200,
-     "caption_ko": "Microsoft 캠퍼스 앞 셀카",
-     "caption_en": "Selfie at the Microsoft campus",
+     "height": 901,
+     "caption_ko": "3/17(화) · NVIDIA에서 점심",
+     "caption_en": "Mar 17 · Lunch at NVIDIA",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/17.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/17_t.webp",
      "width": 1600,
-     "height": 1200,
-     "caption_ko": "Microsoft 김동현 님과 Gott's에서 저녁",
-     "caption_en": "Dinner at Gott's with Donghyun Kim of Microsoft",
+     "height": 901,
+     "caption_ko": "NVIDIA AI Technology Center(NVAITC) Simon See 박사님·Charles Cheung 박사님 명함",
+     "caption_en": "Business cards from Dr. Simon See and Dr. Charles Cheung, NVIDIA AI Technology Center (NVAITC)",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/18.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/18_t.webp",
      "width": 1600,
-     "height": 901,
-     "caption_ko": "Stanford 메모리얼 처치 앞",
-     "caption_en": "At Stanford Memorial Church",
+     "height": 1200,
+     "caption_ko": "3/17(화) · NVIDIA 라운지에서 가위바위보",
+     "caption_en": "Mar 17 · Rock-paper-scissors in the NVIDIA lounge",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/19.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/19_t.webp",
-     "width": 1360,
-     "height": 1020,
-     "caption_ko": "UC Berkeley 새더 게이트 앞",
-     "caption_en": "At Sather Gate, UC Berkeley",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "3/17(화) · NVIDIA 로고 앞에서",
+     "caption_en": "Mar 17 · By the NVIDIA logo",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/20.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/20_t.webp",
      "width": 1600,
-     "height": 1200,
-     "caption_ko": "NASA 연구센터로 가는 밴 안에서",
-     "caption_en": "In the van on the way to NASA",
+     "height": 901,
+     "caption_ko": "3/17(화) 오후 · Stanford 캠퍼스 투어 (Memorial Church)",
+     "caption_en": "Mar 17, afternoon · Stanford campus tour at Memorial Church",
      "is_highlight": false
     },
     {
@@ -1163,8 +1163,8 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-03-silicon-valley-tour/21_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "NASA 연구센터 방문",
-     "caption_en": "Visiting a NASA research center",
+     "caption_ko": "3/17(화) 저녁 · Microsoft 김동현 님과 Gott's에서 저녁",
+     "caption_en": "Mar 17, evening · Dinner at Gott's with Donghyun Kim of Microsoft",
      "is_highlight": false
     }
    ]
