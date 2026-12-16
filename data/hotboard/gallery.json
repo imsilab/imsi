@@ -1065,133 +1065,11 @@
    ]
   },
   {
-   "slug": "2026-01-singapore-visit",
-   "title_ko": "싱가포르 오피스 투어 (Google·NVIDIA)",
-   "title_en": "Singapore Office Tour: Google & NVIDIA",
-   "date_start": "2026-01-23",
-   "date_end": "2026-01-23",
-   "location_ko": "싱가포르",
-   "location_en": "Singapore",
-   "category": "office_tour",
-   "tags": [
-    "Google",
-    "Google Cloud",
-    "YouTube",
-    "NVIDIA",
-    "office tour",
-    "AAAI"
-   ],
-   "summary_ko": "AAAI-26 기간인 1월 23일(금) Google Singapore와 NVIDIA Singapore 오피스를 방문했습니다.",
-   "summary_en": "Visited the Google Singapore and NVIDIA Singapore offices on Fri, Jan 23, during AAAI-26.",
-   "attendees": [],
-   "photos": [
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/01.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/01_t.webp",
-     "width": 1372,
-     "height": 840,
-     "caption_ko": "Google Singapore 로비 단체사진",
-     "caption_en": "Group photo in the Google Singapore lobby",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/02.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/02_t.webp",
-     "width": 1200,
-     "height": 1600,
-     "caption_ko": "Google 오피스로 가는 길",
-     "caption_en": "On the way to the Google office",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/03.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/03_t.webp",
-     "width": 1200,
-     "height": 1600,
-     "caption_ko": "Google Cloud의 IMSI Lab 환영 화면",
-     "caption_en": "Google Cloud's welcome screen for IMSI Lab",
-     "is_highlight": true
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/04.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/04_t.webp",
-     "width": 1600,
-     "height": 1200,
-     "caption_ko": "Pixel 쇼케이스 둘러보기",
-     "caption_en": "Visiting the Pixel Showcase",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/05.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/05_t.webp",
-     "width": 1600,
-     "height": 1200,
-     "caption_ko": "오피스 투어 설명",
-     "caption_en": "Office tour briefing",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/06.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/06_t.webp",
-     "width": 1600,
-     "height": 1200,
-     "caption_ko": "YouTube 공간에서",
-     "caption_en": "At the YouTube space",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/07.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/07_t.webp",
-     "width": 1200,
-     "height": 1600,
-     "caption_ko": "Google 계단에서 단체사진",
-     "caption_en": "Group photo on the Google stairs",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/08.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/08_t.webp",
-     "width": 1600,
-     "height": 1200,
-     "caption_ko": "Google Singapore 사옥 앞",
-     "caption_en": "Outside the Google Singapore building",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/09.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/09_t.webp",
-     "width": 1600,
-     "height": 901,
-     "caption_ko": "Google 로고 앞에서",
-     "caption_en": "By the Google logo",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/10.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/10_t.webp",
-     "width": 1280,
-     "height": 960,
-     "caption_ko": "NVIDIA Singapore",
-     "caption_en": "NVIDIA Singapore",
-     "is_highlight": false
-    },
-    {
-     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/11.webp",
-     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/11_t.webp",
-     "width": 1200,
-     "height": 1600,
-     "caption_ko": "저녁 식사",
-     "caption_en": "Dinner",
-     "is_highlight": false
-    }
-   ]
-  },
-  {
    "slug": "2026-01-aaai26-singapore",
    "title_ko": "AAAI-26 (싱가포르)",
    "title_en": "AAAI-26, Singapore",
-   "date_start": "2026-01-23",
-   "date_end": "2026-01-25",
+   "date_start": "2026-01-24",
+   "date_end": "2026-01-29",
    "location_ko": "싱가포르",
    "location_en": "Singapore",
    "category": "conference",
@@ -1304,6 +1182,147 @@
      "height": 1600,
      "caption_ko": "난양공대(NTU) The Hive 앞에서",
      "caption_en": "At The Hive, Nanyang Technological University",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-01-singapore-visit",
+   "title_ko": "싱가포르 오피스 투어 (Google·NVIDIA)",
+   "title_en": "Singapore Office Tour: Google & NVIDIA",
+   "date_start": "2026-01-23",
+   "date_end": "2026-01-23",
+   "location_ko": "싱가포르",
+   "location_en": "Singapore",
+   "category": "office_tour",
+   "tags": [
+    "Google",
+    "Google Cloud",
+    "YouTube",
+    "NVIDIA",
+    "Jeff Adie",
+    "office tour",
+    "AAAI"
+   ],
+   "summary_ko": "AAAI-26 직전인 1월 23일(금) Google Singapore와 NVIDIA Singapore 오피스를 방문하고, NVIDIA Singapore의 Jeff Adie 님과 미팅 후 저녁을 함께했습니다.",
+   "summary_en": "On Fri, Jan 23, just before AAAI-26, visited the Google Singapore and NVIDIA Singapore offices, then met and had dinner with Jeff Adie of NVIDIA Singapore.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/01_t.webp",
+     "width": 1372,
+     "height": 840,
+     "caption_ko": "Google Singapore 로비 단체사진",
+     "caption_en": "Group photo in the Google Singapore lobby",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/02_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "Google 오피스로 가는 길",
+     "caption_en": "On the way to the Google office",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/03_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "Google Cloud의 IMSI Lab 환영 화면",
+     "caption_en": "Google Cloud's welcome screen for IMSI Lab",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/04_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "Pixel 쇼케이스 둘러보기",
+     "caption_en": "Visiting the Pixel Showcase",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/05_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "오피스 투어 설명",
+     "caption_en": "Office tour briefing",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/06_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "YouTube 공간에서",
+     "caption_en": "At the YouTube space",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/07_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "Google 계단에서 단체사진",
+     "caption_en": "Group photo on the Google stairs",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/08.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/08_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "Google Singapore 사옥 앞",
+     "caption_en": "Outside the Google Singapore building",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/09.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/09_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "Google 로고 앞에서",
+     "caption_en": "By the Google logo",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/10.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/10_t.webp",
+     "width": 1280,
+     "height": 960,
+     "caption_ko": "NVIDIA Singapore 로비에서 Jeff Adie 님과 단체사진",
+     "caption_en": "Group photo with Jeff Adie in the NVIDIA Singapore lobby",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/11.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/11_t.webp",
+     "width": 1280,
+     "height": 960,
+     "caption_ko": "NVIDIA Singapore에서 Jeff Adie 님과 미팅",
+     "caption_en": "Meeting with Jeff Adie at NVIDIA Singapore",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/12.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/12_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "NVIDIA Singapore 회의실에서",
+     "caption_en": "In a meeting room at NVIDIA Singapore",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/13.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/13_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "Jeff Adie 님과 중식당에서 저녁",
+     "caption_en": "Dinner with Jeff Adie at a Chinese restaurant",
      "is_highlight": false
     }
    ]
