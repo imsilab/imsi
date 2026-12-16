@@ -1066,38 +1066,41 @@
   },
   {
    "slug": "2026-01-singapore-visit",
-   "title_ko": "싱가포르 방문 (NVIDIA·Google)",
-   "title_en": "Singapore Visit (NVIDIA & Google)",
+   "title_ko": "싱가포르 오피스 투어 (Google·NVIDIA)",
+   "title_en": "Singapore Office Tour: Google & NVIDIA",
    "date_start": "2026-01-23",
-   "date_end": "2026-01-25",
+   "date_end": "2026-01-23",
    "location_ko": "싱가포르",
    "location_en": "Singapore",
    "category": "office_tour",
    "tags": [
-    "NVIDIA",
     "Google",
-    "office tour"
+    "Google Cloud",
+    "YouTube",
+    "NVIDIA",
+    "office tour",
+    "AAAI"
    ],
-   "summary_ko": "NVIDIA Singapore와 Google Singapore를 방문해 연구·산업 현장을 둘러봤습니다.",
-   "summary_en": "Research collaboration and academic exchange in Singapore, including NVIDIA Singapore.",
+   "summary_ko": "AAAI-26 기간인 1월 23일(금) Google Singapore와 NVIDIA Singapore 오피스를 방문했습니다.",
+   "summary_en": "Visited the Google Singapore and NVIDIA Singapore offices on Fri, Jan 23, during AAAI-26.",
    "attendees": [],
    "photos": [
     {
      "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/01.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/01_t.webp",
-     "width": 1280,
-     "height": 960,
-     "caption_ko": "NVIDIA Singapore",
-     "caption_en": "NVIDIA Singapore",
-     "is_highlight": true
+     "width": 1372,
+     "height": 840,
+     "caption_ko": "Google Singapore 로비 단체사진",
+     "caption_en": "Group photo in the Google Singapore lobby",
+     "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/02.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/02_t.webp",
-     "width": 1600,
-     "height": 1200,
-     "caption_ko": "",
-     "caption_en": "",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "Google 오피스로 가는 길",
+     "caption_en": "On the way to the Google office",
      "is_highlight": false
     },
     {
@@ -1105,8 +1108,202 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/03_t.webp",
      "width": 1200,
      "height": 1600,
-     "caption_ko": "",
-     "caption_en": "",
+     "caption_ko": "Google Cloud의 IMSI Lab 환영 화면",
+     "caption_en": "Google Cloud's welcome screen for IMSI Lab",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/04_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "Pixel 쇼케이스 둘러보기",
+     "caption_en": "Visiting the Pixel Showcase",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/05_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "오피스 투어 설명",
+     "caption_en": "Office tour briefing",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/06_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "YouTube 공간에서",
+     "caption_en": "At the YouTube space",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/07_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "Google 계단에서 단체사진",
+     "caption_en": "Group photo on the Google stairs",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/08.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/08_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "Google Singapore 사옥 앞",
+     "caption_en": "Outside the Google Singapore building",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/09.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/09_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "Google 로고 앞에서",
+     "caption_en": "By the Google logo",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/10.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/10_t.webp",
+     "width": 1280,
+     "height": 960,
+     "caption_ko": "NVIDIA Singapore",
+     "caption_en": "NVIDIA Singapore",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/11.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/11_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "저녁 식사",
+     "caption_en": "Dinner",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-01-aaai26-singapore",
+   "title_ko": "AAAI-26 (싱가포르)",
+   "title_en": "AAAI-26, Singapore",
+   "date_start": "2026-01-23",
+   "date_end": "2026-01-25",
+   "location_ko": "싱가포르",
+   "location_en": "Singapore",
+   "category": "conference",
+   "tags": [
+    "AAAI",
+    "AAAI-26",
+    "W3PHIAI",
+    "NeoNet",
+    "workshop",
+    "Singapore"
+   ],
+   "summary_ko": "AAAI-26에 참석해 W3PHIAI 워크숍에서 NeoNet을 구두 발표하고, 싱가포르 곳곳을 함께 둘러봤습니다.",
+   "summary_en": "Attended AAAI-26, gave an oral talk on NeoNet at the W3PHIAI workshop, and explored Singapore together.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/01_t.webp",
+     "width": 1280,
+     "height": 960,
+     "caption_ko": "AAAI-26 워크숍 포스터 세션",
+     "caption_en": "AAAI-26 workshop poster session",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/02_t.webp",
+     "width": 1280,
+     "height": 961,
+     "caption_ko": "AAAI-26 포토월 단체사진",
+     "caption_en": "Team photo at the AAAI-26 photo wall",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/03_t.webp",
+     "width": 960,
+     "height": 1280,
+     "caption_ko": "가든스 바이 더 베이 슈퍼트리",
+     "caption_en": "At the Supertrees, Gardens by the Bay",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/04_t.webp",
+     "width": 1280,
+     "height": 961,
+     "caption_ko": "마리나 베이 샌즈 앞 호랑이 조형물과 셀카",
+     "caption_en": "Selfie with the tiger sculpture by Marina Bay Sands",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/05_t.webp",
+     "width": 960,
+     "height": 1280,
+     "caption_ko": "마리나 베이 야경",
+     "caption_en": "Marina Bay at night",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/06_t.webp",
+     "width": 960,
+     "height": 1280,
+     "caption_ko": "헬릭스 브리지 야경 단체사진",
+     "caption_en": "Group photo on the Helix Bridge at night",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/07_t.webp",
+     "width": 960,
+     "height": 1280,
+     "caption_ko": "싱가포르 플라이어 안에서",
+     "caption_en": "Inside the Singapore Flyer",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/08.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/08_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "마리나 베이 샌즈를 손바닥 위에",
+     "caption_en": "Holding Marina Bay Sands in one hand",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/09.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/09_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "마리나 베이 샌즈를 손바닥 위에 (2)",
+     "caption_en": "Holding Marina Bay Sands in one hand, take two",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/10.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/10_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "라우파삿 사테 거리에서 저녁",
+     "caption_en": "Dinner at Lau Pa Sat Satay Street",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/11.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-aaai26-singapore/11_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "난양공대(NTU) The Hive 앞에서",
+     "caption_en": "At The Hive, Nanyang Technological University",
      "is_highlight": false
     }
    ]
