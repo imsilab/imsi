@@ -304,10 +304,6 @@ async function getNews() {
     return await newsPromise;
 }
 
-async function getGallery() {
-    return await fetchSheetData('WEB_Gallery');
-}
-
 async function getTeams() {
     return await fetchSheetData('DB_Teams');
 }

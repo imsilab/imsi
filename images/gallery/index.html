@@ -24,54 +24,58 @@
 
   <link rel="stylesheet" href="/imsi/css/academic.css">
   <style>
-    .gallery-card-meta,
-    .gallery-photo-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem 0.8rem;
-      color: #666;
-      font-size: 0.84rem;
-      margin-bottom: 0.55rem;
-    }
-    .gallery-card-meta i,
-    .gallery-photo-meta i {
-      margin-right: 0.28rem;
-      color: #2962ff;
-    }
-    .gallery-card-description {
-      margin-bottom: 1rem;
-    }
-    .gallery-photo-info {
-      padding: 0.65rem 0.1rem 0;
-    }
-    .gallery-photo-description {
-      color: #444;
-      font-size: 0.9rem;
-      margin-bottom: 0;
-    }
-    .gallery-attendees {
-      color: #555;
-      font-size: 0.88rem;
-      margin: 0.7rem 0;
-    }
-    .gallery-attendees a { font-weight: 600; }
-    .gallery-like-button {
-      background: #fff;
-      border: 1px solid #e83e8c;
-      border-radius: 999px;
-      color: #c2185b;
-      cursor: pointer;
-      font-weight: 700;
-      margin-left: 0.45rem;
-      padding: 0.32rem 0.8rem;
-      transition: transform 120ms ease, background-color 120ms ease;
-    }
-    .gallery-like-button:hover,
-    .gallery-like-button:focus { background: #fff0f6; transform: translateY(-1px); }
-    .gallery-like-button:disabled { cursor: wait; opacity: 0.7; }
-    .gallery-like-button.is-popped { animation: gallery-heart-pop 240ms ease; }
-    @keyframes gallery-heart-pop {
-      50% { transform: scale(1.12); }
+    .gx-page { max-width: 1100px; }
+    .gx-header h1 { margin-bottom: .35rem; }
+    .gx-header > p { color: #555; margin-bottom: 1.1rem; }
+    .gx-tools { display: grid; gap: .6rem; margin-bottom: .4rem; }
+    .gx-search { display: flex; align-items: center; gap: .55rem; border: 1px solid #d7dbe0; border-radius: 10px; padding: .55rem .8rem; margin: 0; background: #fff; }
+    .gx-search:focus-within { border-color: #2962ff; box-shadow: 0 0 0 3px rgba(41,98,255,.12); }
+    .gx-search i { color: #8a929c; }
+    .gx-search input { border: 0; outline: 0; flex: 1; font-size: .98rem; background: transparent; }
+    .gx-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+    .gx-chip { border: 1px solid #d7dbe0; background: #fff; color: #333; border-radius: 999px; padding: .22rem .8rem; font-size: .85rem; cursor: pointer; }
+    .gx-chip:hover { border-color: #2962ff; color: #2962ff; }
+    .gx-chip.is-on { background: #1b2a4a; border-color: #1b2a4a; color: #fff; }
+    .gx-status { color: #777; font-size: .85rem; min-height: 1.2em; margin: .3rem 0 0; }
+    .gx-year { margin-top: 2.2rem; }
+    .gx-year > h2 { font-size: 1.5rem; border-bottom: 2px solid #1b2a4a; padding-bottom: .35rem; margin-bottom: 1.2rem; }
+    .gx-event { display: grid; grid-template-columns: 380px 1fr; gap: 1.4rem; padding: 1.1rem 0 1.5rem; border-bottom: 1px solid #eceef1; scroll-margin-top: 90px; }
+    .gx-event:last-child { border-bottom: 0; }
+    .gx-cover { position: relative; display: block; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; background: #eef1f4; }
+    .gx-cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+    .gx-cover:hover img { transform: scale(1.03); }
+    .gx-count { position: absolute; right: .55rem; bottom: .55rem; background: rgba(0,0,0,.62); color: #fff; font-size: .78rem; border-radius: 999px; padding: .15rem .6rem; }
+    .gx-count i { margin-right: .25rem; }
+    .gx-kicker { display: flex; flex-wrap: wrap; gap: .25rem .9rem; color: #666; font-size: .82rem; margin-bottom: .35rem; }
+    .gx-kicker i { color: #2962ff; margin-right: .3rem; }
+    .gx-cat { color: #1b2a4a; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+    .gx-body h3 { font-size: 1.22rem; margin: 0; line-height: 1.35; }
+    .gx-ko { color: #888; font-size: .88rem; margin: .1rem 0 .5rem; }
+    .gx-summary { color: #333; font-size: .95rem; margin-bottom: .55rem; }
+    .gx-people { color: #555; font-size: .85rem; margin-bottom: .55rem; }
+    .gx-people a { font-weight: 600; }
+    .gx-thumbs { display: flex; gap: .4rem; flex-wrap: wrap; margin: .3rem 0 .6rem; }
+    .gx-thumb { position: relative; display: block; width: 92px; height: 69px; border-radius: 7px; overflow: hidden; background: #eef1f4; }
+    .gx-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .gx-thumb:hover img { opacity: .85; }
+    .gx-more { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(27,42,74,.62); color: #fff; font-weight: 700; }
+    .gx-hidden { display: none; }
+    .gx-foot { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+    .gx-tag { background: #f1f4f8; color: #4a5563; border-radius: 6px; font-size: .75rem; padding: .1rem .5rem; }
+    .gx-like { margin-left: auto; background: #fff; border: 1px solid #e83e8c; border-radius: 999px; color: #c2185b; cursor: pointer; font-weight: 700; padding: .22rem .75rem; font-size: .85rem; }
+    .gx-like:hover { background: #fff0f6; }
+    .gx-like.is-popped { animation: gx-pop 240ms ease; }
+    @keyframes gx-pop { 50% { transform: scale(1.12); } }
+    .gx-empty { color: #777; padding: 2rem 0; text-align: center; }
+    .gx-identity { margin-top: 3rem; padding-top: 1.5rem; border-top: 2px solid #1b2a4a; }
+    .gx-identity > p { color: #666; font-size: .9rem; }
+    .gx-logos { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+    .gx-logos figure { width: 220px; margin: 0; text-align: center; }
+    .gx-logos img { width: 100%; height: 150px; object-fit: contain; background: #f7f8fa; border-radius: 10px; padding: .8rem; }
+    .gx-logos figcaption { font-size: .82rem; color: #555; margin-top: .4rem; }
+    @media (max-width: 767px) {
+      .gx-event { grid-template-columns: 1fr; gap: .8rem; }
+      .gx-thumb { width: 64px; height: 48px; }
     }
   </style>
 
@@ -154,324 +158,201 @@
   </div>
 </nav>
 
-<div class="universal-wrapper">
-  <div class="row">
-    <div class="col-12 col-lg-4 section-heading">
-      <h1>Gallery</h1>
-      <p>Browse through our lab activities, events, and memorable moments</p>
+<!-- GALLERY:START -->
+<div class="universal-wrapper gx-page">
+  <header class="gx-header">
+    <h1>Gallery</h1>
+    <p>Conferences, office tours and everyday lab life at IMSI Lab: 14 events and 92 photos.</p>
+    <div class="gx-tools">
+      <label class="gx-search"><i class="fas fa-search" aria-hidden="true"></i>
+        <input type="search" id="gx-q" placeholder="Search events, places, people (e.g. NeurIPS, 하롱베이, Canva)" aria-label="Search the gallery"></label>
+      <div class="gx-chips" role="group" aria-label="Year"><button type="button" class="gx-chip is-on" data-year="">All years</button><button type="button" class="gx-chip" data-year="2026">2026</button><button type="button" class="gx-chip" data-year="2025">2025</button></div>
+      <div class="gx-chips" role="group" aria-label="Category"><button type="button" class="gx-chip is-on" data-cat="">All</button><button type="button" class="gx-chip" data-cat="Conferences">Conferences</button><button type="button" class="gx-chip" data-cat="Office Tours">Office Tours</button><button type="button" class="gx-chip" data-cat="Lab Life">Lab Life</button></div>
     </div>
-    <div class="col-12 col-lg-8" id="gallery-content">
-
-      <!-- 2026 Section -->
-      <div class="row mb-5">
-        <div class="col-12">
-          <h2>2026</h2>
-          <div class="row">
-            <div class="col-lg-6 mb-4" id="bdot-yului-5000">
-              <div class="card">
-                <div class="card-header">
-                  <img src="/imsi/static/images/gallery/2026/bdot-yului-5000/yule_01.jpg" alt="Yului Jeong celebrating 5,000 Instagram followers at a Team BDOT meeting"
-                       style="width: 100%; height: 200px; object-fit: cover;" class="img-responsive">
-                </div>
-                <div class="card-body">
-                  <h5>BDOT Meeting: Celebrating 5,000 Followers</h5>
-                  <div class="gallery-card-meta">
-                    <span><i class="far fa-calendar-alt"></i>August 20, 2026 · 8:30 p.m.</span>
-                    <span><i class="fas fa-map-marker-alt"></i>Online Team BDOT Meeting</span>
-                  </div>
-                  <p>During Team BDOT’s Thursday evening meeting, ONE HERO surprised Yului Jeong with a cake to celebrate Yulgongii—the creator and influencer behind @growth_yule—reaching 5,000 Instagram followers.</p>
-                  <p class="gallery-attendees"><strong>Attendees:</strong>
-                    <a href="/imsi/authors/research_assistants/kyeonghun-kim/">Kyeonghun Kim</a>,
-                    <a href="/imsi/authors/undergraduate_interns/yului-jeong/">Yului Jeong</a>,
-                    <a href="/imsi/authors/research_assistants/youngung-han/">Youngung Han</a>, Yunjin Seo, and Heegun Yoon.
-                  </p>
-                  <button class="btn btn-primary btn-sm" data-toggle="modal" data-target="#gallery-bdot-yului-5000-modal">
-                    <i class="fas fa-images"></i> View Photos
-                  </button>
-                  <button class="gallery-like-button" type="button" data-gallery-like aria-label="Like this gallery event">
-                    ❤️ Likes <span data-gallery-like-count>5,073</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-6 mb-4">
-              <div class="card">
-                <div class="card-header">
-                  <img src="/imsi/static/images/gallery/2026/singapore/singapore_1.jpg" alt="Singapore 2026"
-                       style="width: 100%; height: 200px; object-fit: cover;" class="img-responsive">
-                </div>
-                <div class="card-body">
-                  <h5>Singapore Visit</h5>
-                  <p>Research collaboration and academic exchange in Singapore</p>
-                  <button class="btn btn-primary btn-sm" data-toggle="modal" data-target="#singaporeModal">
-                    <i class="fas fa-images"></i> View Photos
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-6 mb-4">
-              <div class="card">
-                <div class="card-header">
-                  <img src="/imsi/static/images/gallery/2026/usa/usa_1.jpg" alt="USA 2026"
-                       style="width: 100%; height: 200px; object-fit: cover;" class="img-responsive">
-                </div>
-                <div class="card-body">
-                  <h5>USA Visit</h5>
-                  <p>GTC Poster presentations and NVIDIA, Salesforce, and Google Cloud meetings in the United States</p>
-                  <button class="btn btn-primary btn-sm" data-toggle="modal" data-target="#usaModal">
-                    <i class="fas fa-images"></i> View Photos
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-6 mb-4">
-              <div class="card">
-                <div class="card-header">
-                  <img src="/imsi/static/images/gallery/2026/ieie/ieie_01.jpg" alt="Jeju IEIE 2026"
-                       style="width: 100%; height: 200px; object-fit: cover;" class="img-responsive">
-                </div>
-                <div class="card-body">
-                  <h5>Jeju IEIE 2026</h5>
-                  <p>Summer Annual Conference of IEIE in Jeju</p>
-                  <button class="btn btn-primary btn-sm" data-toggle="modal" data-target="#ieieModal">
-                    <i class="fas fa-images"></i> View Photos
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-6 mb-4">
-              <div class="card">
-                <div class="card-header">
-                  <img src="/imsi/static/images/gallery/2026/pni/team-pni-2026-07-27.png" alt="Team PNI, July 27, 2026"
-                       style="width: 100%; height: 200px; object-fit: cover;" class="img-responsive">
-                </div>
-                <div class="card-body">
-                  <h5>Team PNI</h5>
-                  <p>Team PNI photo after Professor Nam-Joon Kim’s Introduction to AI final exam. From the top, clockwise: Yului Jeong, Hyunsu Go, and Jinyong Jun.</p>
-                </div>
-              </div>
-            </div>
-          </div>
+    <p class="gx-status" id="gx-status" aria-live="polite"></p>
+  </header>
+  <section class="gx-year" data-year="2026"><h2>2026</h2>
+      <article class="gx-event" id="2026-12-neurips-sydney" data-year="2026" data-cat="Conferences" data-search="neurips 2026, sydney neurips 2026 (시드니) presented cofailmed and reuscope at neurips 2026. neurips 2026에서 cofailmed·reuscope 2편을 발표했습니다. sydney, australia 호주 시드니 conferences 2026-12 neurips poster cofailmed reuscope  cofailmed poster cofailmed 포스터 poster session 포스터 세션 team at neurips neurips 단체사진">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-12-neurips-sydney/01.webp" data-fancybox="gx-2026-12-neurips-sydney" data-caption="CoFailMed poster · CoFailMed 포스터"><img src="/imsi/static/gallery/2026/2026-12-neurips-sydney/01_t.webp" srcset="/imsi/static/gallery/2026/2026-12-neurips-sydney/01_t.webp 560w, /imsi/static/gallery/2026/2026-12-neurips-sydney/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="NeurIPS 2026, Sydney" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 3</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Conferences</span><span><i class="far fa-calendar-alt"></i>Dec 10, 2026</span><span><i class="fas fa-map-marker-alt"></i>Sydney, Australia</span></div>
+          <h3>NeurIPS 2026, Sydney</h3>
+          <p class="gx-ko">NeurIPS 2026 (시드니)</p>
+          <p class="gx-summary">Presented CoFailMed and ReuScope at NeurIPS 2026.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-12-neurips-sydney/02.webp" data-fancybox="gx-2026-12-neurips-sydney" data-caption="Poster session · 포스터 세션"><img src="/imsi/static/gallery/2026/2026-12-neurips-sydney/02_t.webp" alt="Poster session" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-12-neurips-sydney/03.webp" data-fancybox="gx-2026-12-neurips-sydney" data-caption="Team at NeurIPS · NeurIPS 단체사진"><img src="/imsi/static/gallery/2026/2026-12-neurips-sydney/03_t.webp" alt="Team at NeurIPS" loading="lazy" width="120" height="90"></a></div>
+          <div class="gx-foot"><span class="gx-tag">NeurIPS</span><span class="gx-tag">poster</span><span class="gx-tag">CoFailMed</span><span class="gx-tag">ReuScope</span></div>
         </div>
-      </div>
-
-      <!-- 2025 Section -->
-      <div class="row mb-5">
-        <div class="col-12">
-          <h2>2025</h2>
-          <div class="row">
-            <div class="col-lg-6 mb-4">
-              <div class="card">
-                <div class="card-header">
-                  <img src="/imsi/static/images/gallery/2025/gonjiam/gonjiam_01.jpg" alt="Gonjiam 2025"
-                       style="width: 100%; height: 200px; object-fit: cover;" class="img-responsive">
-                </div>
-                <div class="card-body">
-                  <h5>Gonjiam Retreat</h5>
-                  <p>Annual lab retreat and team building activities</p>
-                  <button class="btn btn-primary btn-sm" data-toggle="modal" data-target="#gonjiamModal">
-                    <i class="fas fa-images"></i> View Photos
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-6 mb-4">
-              <div class="card">
-                <div class="card-header">
-                  <img src="/imsi/static/images/gallery/2025/busan/busan_01.jpg" alt="Busan APCCAS 2025"
-                       style="width: 100%; height: 200px; object-fit: cover;" class="img-responsive">
-                </div>
-                <div class="card-body">
-                  <h5>Busan APCCAS 2025</h5>
-                  <p>IEEE Asia Pacific Conference on Circuits and Systems in Busan</p>
-                  <button class="btn btn-primary btn-sm" data-toggle="modal" data-target="#busanModal">
-                    <i class="fas fa-images"></i> View Photos
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
+      </article>
+      <article class="gx-event" id="2026-12-sydney-office-tour" data-year="2026" data-cat="Office Tours" data-search="sydney office tour: canva, cisco &amp; atlassian 시드니 오피스 투어 (canva·cisco·atlassian) office visits to canva, cisco and atlassian during neurips week. neurips 기간에 canva, cisco, atlassian 시드니 오피스를 방문했습니다. sydney, australia 호주 시드니 office tours 2026-12 canva cisco atlassian office tour neurips  canva hq canva 본사 canva studio canva 스튜디오     fresh-squeezed oj 직접 짜는 오렌지 주스   cisco sydney cisco sydney atlassian sydney atlassian sydney     atlassian stickers atlassian 스티커">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/01.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Canva HQ · Canva 본사"><img src="/imsi/static/gallery/2026/2026-12-sydney-office-tour/01_t.webp" srcset="/imsi/static/gallery/2026/2026-12-sydney-office-tour/01_t.webp 560w, /imsi/static/gallery/2026/2026-12-sydney-office-tour/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="Sydney Office Tour: Canva, Cisco &amp; Atlassian" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 11</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Office Tours</span><span><i class="far fa-calendar-alt"></i>Dec 10–11, 2026</span><span><i class="fas fa-map-marker-alt"></i>Sydney, Australia</span></div>
+          <h3>Sydney Office Tour: Canva, Cisco &amp; Atlassian</h3>
+          <p class="gx-ko">시드니 오피스 투어 (Canva·Cisco·Atlassian)</p>
+          <p class="gx-summary">Office visits to Canva, Cisco and Atlassian during NeurIPS week.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/02.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Canva studio · Canva 스튜디오"><img src="/imsi/static/gallery/2026/2026-12-sydney-office-tour/02_t.webp" alt="Canva studio" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/03.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Sydney Office Tour: Canva, Cisco &amp; Atlassian"><img src="/imsi/static/gallery/2026/2026-12-sydney-office-tour/03_t.webp" alt="Sydney Office Tour: Canva, Cisco &amp; Atlassian" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/04.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Sydney Office Tour: Canva, Cisco &amp; Atlassian"><img src="/imsi/static/gallery/2026/2026-12-sydney-office-tour/04_t.webp" alt="Sydney Office Tour: Canva, Cisco &amp; Atlassian" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/05.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Fresh-squeezed OJ · 직접 짜는 오렌지 주스"><img src="/imsi/static/gallery/2026/2026-12-sydney-office-tour/05_t.webp" alt="Fresh-squeezed OJ" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/06.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Sydney Office Tour: Canva, Cisco &amp; Atlassian"><img src="/imsi/static/gallery/2026/2026-12-sydney-office-tour/06_t.webp" alt="Sydney Office Tour: Canva, Cisco &amp; Atlassian" loading="lazy" width="120" height="90"><span class="gx-more">+5</span></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/07.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Cisco Sydney · Cisco Sydney"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/08.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Atlassian Sydney · Atlassian Sydney"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/09.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Sydney Office Tour: Canva, Cisco &amp; Atlassian"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/10.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Sydney Office Tour: Canva, Cisco &amp; Atlassian"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-12-sydney-office-tour/11.webp" data-fancybox="gx-2026-12-sydney-office-tour" data-caption="Atlassian stickers · Atlassian 스티커"></a></div>
+          <div class="gx-foot"><span class="gx-tag">Canva</span><span class="gx-tag">Cisco</span><span class="gx-tag">Atlassian</span><span class="gx-tag">office tour</span><span class="gx-tag">NeurIPS</span></div>
         </div>
-      </div>
-
+      </article>
+      <article class="gx-event" id="2026-11-ieie-autumn-gonjiam" data-year="2026" data-cat="Conferences" data-search="ieie 2026 autumn conference &amp; gonjiam retreat 2026 대한전자공학회 추계학술대회 · 곤지암 mt posters at the ieie autumn conference plus a lab retreat. 추계학술대회 포스터 발표와 연구실 소개 세션을 함께 진행했습니다. gonjiam, korea 곤지암 conferences 2026-11 ieie poster mt  group photo at the poster session 포스터 세션 단체사진          ">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/01.webp" data-fancybox="gx-2026-11-ieie-autumn-gonjiam" data-caption="Group photo at the poster session · 포스터 세션 단체사진"><img src="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/01_t.webp" srcset="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/01_t.webp 560w, /imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 6</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Conferences</span><span><i class="far fa-calendar-alt"></i>Nov 27–28, 2026</span><span><i class="fas fa-map-marker-alt"></i>Gonjiam, Korea</span></div>
+          <h3>IEIE 2026 Autumn Conference &amp; Gonjiam Retreat</h3>
+          <p class="gx-ko">2026 대한전자공학회 추계학술대회 · 곤지암 MT</p>
+          <p class="gx-summary">Posters at the IEIE autumn conference plus a lab retreat.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/02.webp" data-fancybox="gx-2026-11-ieie-autumn-gonjiam" data-caption="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat"><img src="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/02_t.webp" alt="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/03.webp" data-fancybox="gx-2026-11-ieie-autumn-gonjiam" data-caption="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat"><img src="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/03_t.webp" alt="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/04.webp" data-fancybox="gx-2026-11-ieie-autumn-gonjiam" data-caption="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat"><img src="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/04_t.webp" alt="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/05.webp" data-fancybox="gx-2026-11-ieie-autumn-gonjiam" data-caption="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat"><img src="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/05_t.webp" alt="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/06.webp" data-fancybox="gx-2026-11-ieie-autumn-gonjiam" data-caption="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat"><img src="/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/06_t.webp" alt="IEIE 2026 Autumn Conference &amp; Gonjiam Retreat" loading="lazy" width="120" height="90"></a></div>
+          <div class="gx-foot"><span class="gx-tag">IEIE</span><span class="gx-tag">poster</span><span class="gx-tag">MT</span></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2026-10-apccas-fukuoka" data-year="2026" data-cat="Conferences" data-search="ieee apccas 2026, fukuoka ieee apccas 2026 (후쿠오카) three papers at apccas 2026 and a trip around fukuoka. apccas 2026에서 3편을 발표하고 후쿠오카를 함께 여행했습니다. fukuoka, japan 일본 후쿠오카 conferences 2026-10 apccas ieee japan  talk at apccas apccas 발표         foot bath 족욕           our rental car (beginner mark!) 초보운전 렌터카">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/01.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="Talk at APCCAS · APCCAS 발표"><img src="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/01_t.webp" srcset="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/01_t.webp 560w, /imsi/static/gallery/2026/2026-10-apccas-fukuoka/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="IEEE APCCAS 2026, Fukuoka" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 12</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Conferences</span><span><i class="far fa-calendar-alt"></i>Oct 24–27, 2026</span><span><i class="fas fa-map-marker-alt"></i>Fukuoka, Japan</span></div>
+          <h3>IEEE APCCAS 2026, Fukuoka</h3>
+          <p class="gx-ko">IEEE APCCAS 2026 (후쿠오카)</p>
+          <p class="gx-summary">Three papers at APCCAS 2026 and a trip around Fukuoka.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/02.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="IEEE APCCAS 2026, Fukuoka"><img src="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/02_t.webp" alt="IEEE APCCAS 2026, Fukuoka" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/03.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="IEEE APCCAS 2026, Fukuoka"><img src="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/03_t.webp" alt="IEEE APCCAS 2026, Fukuoka" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/04.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="IEEE APCCAS 2026, Fukuoka"><img src="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/04_t.webp" alt="IEEE APCCAS 2026, Fukuoka" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/05.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="IEEE APCCAS 2026, Fukuoka"><img src="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/05_t.webp" alt="IEEE APCCAS 2026, Fukuoka" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/06.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="Foot bath · 족욕"><img src="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/06_t.webp" alt="Foot bath" loading="lazy" width="120" height="90"><span class="gx-more">+6</span></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/07.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="IEEE APCCAS 2026, Fukuoka"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/08.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="IEEE APCCAS 2026, Fukuoka"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/09.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="IEEE APCCAS 2026, Fukuoka"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/10.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="IEEE APCCAS 2026, Fukuoka"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/11.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="IEEE APCCAS 2026, Fukuoka"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-10-apccas-fukuoka/12.webp" data-fancybox="gx-2026-10-apccas-fukuoka" data-caption="Our rental car (beginner mark!) · 초보운전 렌터카"></a></div>
+          <div class="gx-foot"><span class="gx-tag">APCCAS</span><span class="gx-tag">IEEE</span><span class="gx-tag">Japan</span></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2026-09-aicas-halong" data-year="2026" data-cat="Conferences" data-search="ieee aicas 2026, ha long bay ieee aicas 2026 (베트남 하롱베이) three oral talks at aicas 2026, then exploring ha long bay together. aicas 2026에서 구두 발표 3편(spikeos, anatomy-privileged distillation 등)을 진행하고 하롱베이를 함께 둘러봤습니다. ha long bay, vietnam 베트남 하롱베이 conferences 2026-09 aicas oral ieee vietnam  oral presentation at aicas 2026 aicas 2026 구두 발표 spikeos talk spikeos 발표 anatomy-privileged distillation talk anatomy-privileged distillation 발표   arrival 베트남 도착   ha long bay 하롱베이 kayaking 카약 cave exploring 동굴 탐험 pool time 수영장 arcade night 오락실        ">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-09-aicas-halong/01.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="Oral presentation at AICAS 2026 · AICAS 2026 구두 발표"><img src="/imsi/static/gallery/2026/2026-09-aicas-halong/01_t.webp" srcset="/imsi/static/gallery/2026/2026-09-aicas-halong/01_t.webp 560w, /imsi/static/gallery/2026/2026-09-aicas-halong/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="IEEE AICAS 2026, Ha Long Bay" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 15</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Conferences</span><span><i class="far fa-calendar-alt"></i>Sep 16–19, 2026</span><span><i class="fas fa-map-marker-alt"></i>Ha Long Bay, Vietnam</span></div>
+          <h3>IEEE AICAS 2026, Ha Long Bay</h3>
+          <p class="gx-ko">IEEE AICAS 2026 (베트남 하롱베이)</p>
+          <p class="gx-summary">Three oral talks at AICAS 2026, then exploring Ha Long Bay together.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-09-aicas-halong/02.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="SpikeOS talk · SpikeOS 발표"><img src="/imsi/static/gallery/2026/2026-09-aicas-halong/02_t.webp" alt="SpikeOS talk" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-09-aicas-halong/03.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="Anatomy-Privileged Distillation talk · Anatomy-Privileged Distillation 발표"><img src="/imsi/static/gallery/2026/2026-09-aicas-halong/03_t.webp" alt="Anatomy-Privileged Distillation talk" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-09-aicas-halong/04.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="IEEE AICAS 2026, Ha Long Bay"><img src="/imsi/static/gallery/2026/2026-09-aicas-halong/04_t.webp" alt="IEEE AICAS 2026, Ha Long Bay" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-09-aicas-halong/05.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="Arrival · 베트남 도착"><img src="/imsi/static/gallery/2026/2026-09-aicas-halong/05_t.webp" alt="Arrival" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-09-aicas-halong/06.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="IEEE AICAS 2026, Ha Long Bay"><img src="/imsi/static/gallery/2026/2026-09-aicas-halong/06_t.webp" alt="IEEE AICAS 2026, Ha Long Bay" loading="lazy" width="120" height="90"><span class="gx-more">+9</span></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-09-aicas-halong/07.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="Ha Long Bay · 하롱베이"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-09-aicas-halong/08.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="Kayaking · 카약"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-09-aicas-halong/09.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="Cave exploring · 동굴 탐험"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-09-aicas-halong/10.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="Pool time · 수영장"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-09-aicas-halong/11.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="Arcade night · 오락실"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-09-aicas-halong/12.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="IEEE AICAS 2026, Ha Long Bay"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-09-aicas-halong/13.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="IEEE AICAS 2026, Ha Long Bay"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-09-aicas-halong/14.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="IEEE AICAS 2026, Ha Long Bay"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-09-aicas-halong/15.webp" data-fancybox="gx-2026-09-aicas-halong" data-caption="IEEE AICAS 2026, Ha Long Bay"></a></div>
+          <div class="gx-foot"><span class="gx-tag">AICAS</span><span class="gx-tag">oral</span><span class="gx-tag">IEEE</span><span class="gx-tag">Vietnam</span></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2026-08-kbs-office-tour" data-year="2026" data-cat="Office Tours" data-search="kbs office tour kbs 방문 a visit to kbs. kbs를 방문해 방송 현장을 둘러봤습니다. seoul, korea 서울 office tours 2026-08 kbs office tour         ">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-08-kbs-office-tour/01.webp" data-fancybox="gx-2026-08-kbs-office-tour" data-caption="KBS Office Tour"><img src="/imsi/static/gallery/2026/2026-08-kbs-office-tour/01_t.webp" srcset="/imsi/static/gallery/2026/2026-08-kbs-office-tour/01_t.webp 560w, /imsi/static/gallery/2026/2026-08-kbs-office-tour/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="KBS Office Tour" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 4</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Office Tours</span><span><i class="far fa-calendar-alt"></i>Aug 28, 2026</span><span><i class="fas fa-map-marker-alt"></i>Seoul, Korea</span></div>
+          <h3>KBS Office Tour</h3>
+          <p class="gx-ko">KBS 방문</p>
+          <p class="gx-summary">A visit to KBS.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-kbs-office-tour/02.webp" data-fancybox="gx-2026-08-kbs-office-tour" data-caption="KBS Office Tour"><img src="/imsi/static/gallery/2026/2026-08-kbs-office-tour/02_t.webp" alt="KBS Office Tour" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-kbs-office-tour/03.webp" data-fancybox="gx-2026-08-kbs-office-tour" data-caption="KBS Office Tour"><img src="/imsi/static/gallery/2026/2026-08-kbs-office-tour/03_t.webp" alt="KBS Office Tour" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-kbs-office-tour/04.webp" data-fancybox="gx-2026-08-kbs-office-tour" data-caption="KBS Office Tour"><img src="/imsi/static/gallery/2026/2026-08-kbs-office-tour/04_t.webp" alt="KBS Office Tour" loading="lazy" width="120" height="90"></a></div>
+          <div class="gx-foot"><span class="gx-tag">KBS</span><span class="gx-tag">office tour</span></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2026-08-bdot-yului-5000" data-year="2026" data-cat="Lab Life" data-search="bdot meeting: celebrating 5,000 followers bdot 미팅 · 5,000 팔로워 축하 during team bdot’s thursday evening meeting, one hero surprised yului jeong with a cake to celebrate yulgongii—the creator and influencer behind @growth_yule—reaching 5,000 instagram followers. 목요일 저녁 bdot 팀 미팅에서 one hero가 케이크로 정율이 연구원(@growth_yule)의 인스타그램 5,000 팔로워 달성을 축하했습니다. online team bdot meeting 온라인 bdot 팀 미팅 lab life 2026-08 bdot celebration kyeonghun kim yului jeong youngung han yunjin seo heegun yoon yului jeong with the 5,000-followers celebration cake. 5,000 팔로워 축하 케이크와 함께 the cake presented by one hero to celebrate the milestone. one hero가 준비한 케이크 team bdot celebrating together during the thursday evening meeting. 함께 축하하는 bdot 팀 a memorable moment from the august 20 team bdot meeting. 8월 20일 bdot 미팅의 한 장면">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-08-bdot-yului-5000/01.webp" data-fancybox="gx-2026-08-bdot-yului-5000" data-caption="Yului Jeong with the 5,000-followers celebration cake. · 5,000 팔로워 축하 케이크와 함께"><img src="/imsi/static/gallery/2026/2026-08-bdot-yului-5000/01_t.webp" srcset="/imsi/static/gallery/2026/2026-08-bdot-yului-5000/01_t.webp 560w, /imsi/static/gallery/2026/2026-08-bdot-yului-5000/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="BDOT Meeting: Celebrating 5,000 Followers" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 4</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Lab Life</span><span><i class="far fa-calendar-alt"></i>Aug 20, 2026</span><span><i class="fas fa-map-marker-alt"></i>Online Team BDOT Meeting</span></div>
+          <h3>BDOT Meeting: Celebrating 5,000 Followers</h3>
+          <p class="gx-ko">BDOT 미팅 · 5,000 팔로워 축하</p>
+          <p class="gx-summary">During Team BDOT’s Thursday evening meeting, ONE HERO surprised Yului Jeong with a cake to celebrate Yulgongii—the creator and influencer behind @growth_yule—reaching 5,000 Instagram followers.</p>
+          <p class="gx-people"><strong>With</strong> <a href="/imsi/authors/research_assistants/kyeonghun-kim/">Kyeonghun Kim</a>, <a href="/imsi/authors/undergraduate_interns/yului-jeong/">Yului Jeong</a>, <a href="/imsi/authors/research_assistants/youngung-han/">Youngung Han</a>, Yunjin Seo, Heegun Yoon</p>
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-bdot-yului-5000/02.webp" data-fancybox="gx-2026-08-bdot-yului-5000" data-caption="The cake presented by ONE HERO to celebrate the milestone. · ONE HERO가 준비한 케이크"><img src="/imsi/static/gallery/2026/2026-08-bdot-yului-5000/02_t.webp" alt="The cake presented by ONE HERO to celebrate the milestone." loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-bdot-yului-5000/03.webp" data-fancybox="gx-2026-08-bdot-yului-5000" data-caption="Team BDOT celebrating together during the Thursday evening meeting. · 함께 축하하는 BDOT 팀"><img src="/imsi/static/gallery/2026/2026-08-bdot-yului-5000/03_t.webp" alt="Team BDOT celebrating together during the Thursday evening meeting." loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-bdot-yului-5000/04.webp" data-fancybox="gx-2026-08-bdot-yului-5000" data-caption="A memorable moment from the August 20 Team BDOT meeting. · 8월 20일 BDOT 미팅의 한 장면"><img src="/imsi/static/gallery/2026/2026-08-bdot-yului-5000/04_t.webp" alt="A memorable moment from the August 20 Team BDOT meeting." loading="lazy" width="120" height="90"></a></div>
+          <div class="gx-foot"><span class="gx-tag">BDOT</span><span class="gx-tag">celebration</span><button class="gx-like" type="button" data-gallery-like data-like-api="https://my-own-counter-api-production.up.railway.app" data-like-ns="imsilab-github-io" data-like-key="yului-5000-followers-8f3c91a7" data-like-start="5073" aria-label="Like this gallery event">❤️ <span data-gallery-like-count>5,073</span></button></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2026-08-gangneung-outing" data-year="2026" data-cat="Lab Life" data-search="summer outing in gangneung 강릉 여름 야유회 three days by the sea in gangneung. 2박 3일 강릉 야유회. 바다, 밤 모래사장, 네컷사진까지. gangneung, korea 강릉 lab life 2026-08 mt outing fun  at the beach 경포 바다   hands in! 다같이 손 모아 night on the beach 밤 바닷가 photo booth 네컷사진   slide champion 미끄럼틀 정복          ">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/01.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="At the beach · 경포 바다"><img src="/imsi/static/gallery/2026/2026-08-gangneung-outing/01_t.webp" srcset="/imsi/static/gallery/2026/2026-08-gangneung-outing/01_t.webp 560w, /imsi/static/gallery/2026/2026-08-gangneung-outing/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="Summer Outing in Gangneung" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 12</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Lab Life</span><span><i class="far fa-calendar-alt"></i>Aug 7–9, 2026</span><span><i class="fas fa-map-marker-alt"></i>Gangneung, Korea</span></div>
+          <h3>Summer Outing in Gangneung</h3>
+          <p class="gx-ko">강릉 여름 야유회</p>
+          <p class="gx-summary">Three days by the sea in Gangneung.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/02.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Summer Outing in Gangneung"><img src="/imsi/static/gallery/2026/2026-08-gangneung-outing/02_t.webp" alt="Summer Outing in Gangneung" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/03.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Hands in! · 다같이 손 모아"><img src="/imsi/static/gallery/2026/2026-08-gangneung-outing/03_t.webp" alt="Hands in!" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/04.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Night on the beach · 밤 바닷가"><img src="/imsi/static/gallery/2026/2026-08-gangneung-outing/04_t.webp" alt="Night on the beach" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/05.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Photo booth · 네컷사진"><img src="/imsi/static/gallery/2026/2026-08-gangneung-outing/05_t.webp" alt="Photo booth" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/06.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Summer Outing in Gangneung"><img src="/imsi/static/gallery/2026/2026-08-gangneung-outing/06_t.webp" alt="Summer Outing in Gangneung" loading="lazy" width="120" height="90"><span class="gx-more">+6</span></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/07.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Slide champion · 미끄럼틀 정복"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/08.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Summer Outing in Gangneung"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/09.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Summer Outing in Gangneung"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/10.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Summer Outing in Gangneung"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/11.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Summer Outing in Gangneung"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-08-gangneung-outing/12.webp" data-fancybox="gx-2026-08-gangneung-outing" data-caption="Summer Outing in Gangneung"></a></div>
+          <div class="gx-foot"><span class="gx-tag">MT</span><span class="gx-tag">outing</span><span class="gx-tag">fun</span></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2026-07-team-pni" data-year="2026" data-cat="Lab Life" data-search="team pni 팀 pni team pni photo after professor nam-joon kim’s introduction to ai final exam. from the top, clockwise: yului jeong, hyunsu go, and jinyong jun. 김남준 교수님의 인공지능개론 기말고사를 마친 팀 pni. 위에서부터 시계방향으로 정율이, 고현수, 전진용. seoul, korea 서울 lab life 2026-07 pni team  yului jeong, hyunsu go, and jinyong jun (clockwise from the top). 팀 pni">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-07-team-pni/01.webp" data-fancybox="gx-2026-07-team-pni" data-caption="Yului Jeong, Hyunsu Go, and Jinyong Jun (clockwise from the top). · 팀 PNI"><img src="/imsi/static/gallery/2026/2026-07-team-pni/01_t.webp" srcset="/imsi/static/gallery/2026/2026-07-team-pni/01_t.webp 560w, /imsi/static/gallery/2026/2026-07-team-pni/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="Team PNI" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 1</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Lab Life</span><span><i class="far fa-calendar-alt"></i>Jul 27, 2026</span><span><i class="fas fa-map-marker-alt"></i>Seoul, Korea</span></div>
+          <h3>Team PNI</h3>
+          <p class="gx-ko">팀 PNI</p>
+          <p class="gx-summary">Team PNI photo after Professor Nam-Joon Kim’s Introduction to AI final exam. From the top, clockwise: Yului Jeong, Hyunsu Go, and Jinyong Jun.</p>
+          
+          <div class="gx-thumbs"></div>
+          <div class="gx-foot"><span class="gx-tag">PNI</span><span class="gx-tag">team</span></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2026-06-ieie-summer-jeju" data-year="2026" data-cat="Conferences" data-search="ieie 2026 summer conference, jeju 2026 대한전자공학회 하계학술대회 (제주) three posters at the ieie 80th-anniversary summer conference. 창립 80주년 하계학술대회에서 포스터 3편을 발표했습니다. jeju, korea 제주 conferences 2026-06 ieie poster  ieie 80th anniversary 하계학술대회 80주년 기념      ">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/01.webp" data-fancybox="gx-2026-06-ieie-summer-jeju" data-caption="IEIE 80th anniversary · 하계학술대회 80주년 기념"><img src="/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/01_t.webp" srcset="/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/01_t.webp 560w, /imsi/static/gallery/2026/2026-06-ieie-summer-jeju/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="IEIE 2026 Summer Conference, Jeju" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 4</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Conferences</span><span><i class="far fa-calendar-alt"></i>Jun 23–26, 2026</span><span><i class="fas fa-map-marker-alt"></i>Jeju, Korea</span></div>
+          <h3>IEIE 2026 Summer Conference, Jeju</h3>
+          <p class="gx-ko">2026 대한전자공학회 하계학술대회 (제주)</p>
+          <p class="gx-summary">Three posters at the IEIE 80th-anniversary summer conference.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/02.webp" data-fancybox="gx-2026-06-ieie-summer-jeju" data-caption="IEIE 2026 Summer Conference, Jeju"><img src="/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/02_t.webp" alt="IEIE 2026 Summer Conference, Jeju" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/03.webp" data-fancybox="gx-2026-06-ieie-summer-jeju" data-caption="IEIE 2026 Summer Conference, Jeju"><img src="/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/03_t.webp" alt="IEIE 2026 Summer Conference, Jeju" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/04.webp" data-fancybox="gx-2026-06-ieie-summer-jeju" data-caption="IEIE 2026 Summer Conference, Jeju"><img src="/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/04_t.webp" alt="IEIE 2026 Summer Conference, Jeju" loading="lazy" width="120" height="90"></a></div>
+          <div class="gx-foot"><span class="gx-tag">IEIE</span><span class="gx-tag">poster</span></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2026-03-gtc-san-jose" data-year="2026" data-cat="Conferences" data-search="nvidia gtc 2026 &amp; silicon valley nvidia gtc 2026 · 실리콘밸리 gtc 2026 poster presentations, plus meetings at nvidia, salesforce and google cloud. gtc 2026에서 포스터를 발표하고 nvidia·salesforce·google cloud 미팅을 가졌습니다. san jose, usa 미국 새너제이 conferences 2026-03 gtc nvidia google poster office tour  gtc poster presentation gtc 포스터 발표       nvidia hq nvidia 본사 google cloud google cloud   a break on the lawn 잔디밭 휴식  ">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-03-gtc-san-jose/01.webp" data-fancybox="gx-2026-03-gtc-san-jose" data-caption="GTC poster presentation · GTC 포스터 발표"><img src="/imsi/static/gallery/2026/2026-03-gtc-san-jose/01_t.webp" srcset="/imsi/static/gallery/2026/2026-03-gtc-san-jose/01_t.webp 560w, /imsi/static/gallery/2026/2026-03-gtc-san-jose/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="NVIDIA GTC 2026 &amp; Silicon Valley" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 9</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Conferences</span><span><i class="far fa-calendar-alt"></i>Mar 14–16, 2026</span><span><i class="fas fa-map-marker-alt"></i>San Jose, USA</span></div>
+          <h3>NVIDIA GTC 2026 &amp; Silicon Valley</h3>
+          <p class="gx-ko">NVIDIA GTC 2026 · 실리콘밸리</p>
+          <p class="gx-summary">GTC 2026 poster presentations, plus meetings at NVIDIA, Salesforce and Google Cloud.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-03-gtc-san-jose/02.webp" data-fancybox="gx-2026-03-gtc-san-jose" data-caption="NVIDIA GTC 2026 &amp; Silicon Valley"><img src="/imsi/static/gallery/2026/2026-03-gtc-san-jose/02_t.webp" alt="NVIDIA GTC 2026 &amp; Silicon Valley" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-03-gtc-san-jose/03.webp" data-fancybox="gx-2026-03-gtc-san-jose" data-caption="NVIDIA GTC 2026 &amp; Silicon Valley"><img src="/imsi/static/gallery/2026/2026-03-gtc-san-jose/03_t.webp" alt="NVIDIA GTC 2026 &amp; Silicon Valley" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-03-gtc-san-jose/04.webp" data-fancybox="gx-2026-03-gtc-san-jose" data-caption="NVIDIA GTC 2026 &amp; Silicon Valley"><img src="/imsi/static/gallery/2026/2026-03-gtc-san-jose/04_t.webp" alt="NVIDIA GTC 2026 &amp; Silicon Valley" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-03-gtc-san-jose/05.webp" data-fancybox="gx-2026-03-gtc-san-jose" data-caption="NVIDIA HQ · NVIDIA 본사"><img src="/imsi/static/gallery/2026/2026-03-gtc-san-jose/05_t.webp" alt="NVIDIA HQ" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-03-gtc-san-jose/06.webp" data-fancybox="gx-2026-03-gtc-san-jose" data-caption="Google Cloud · Google Cloud"><img src="/imsi/static/gallery/2026/2026-03-gtc-san-jose/06_t.webp" alt="Google Cloud" loading="lazy" width="120" height="90"><span class="gx-more">+3</span></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-03-gtc-san-jose/07.webp" data-fancybox="gx-2026-03-gtc-san-jose" data-caption="NVIDIA GTC 2026 &amp; Silicon Valley"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-03-gtc-san-jose/08.webp" data-fancybox="gx-2026-03-gtc-san-jose" data-caption="A break on the lawn · 잔디밭 휴식"></a><a class="gx-hidden" href="/imsi/static/gallery/2026/2026-03-gtc-san-jose/09.webp" data-fancybox="gx-2026-03-gtc-san-jose" data-caption="NVIDIA GTC 2026 &amp; Silicon Valley"></a></div>
+          <div class="gx-foot"><span class="gx-tag">GTC</span><span class="gx-tag">NVIDIA</span><span class="gx-tag">Google</span><span class="gx-tag">poster</span><span class="gx-tag">office tour</span></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2026-01-singapore-visit" data-year="2026" data-cat="Office Tours" data-search="singapore visit (nvidia &amp; google) 싱가포르 방문 (nvidia·google) research collaboration and academic exchange in singapore, including nvidia singapore. nvidia singapore와 google singapore를 방문해 연구·산업 현장을 둘러봤습니다. singapore 싱가포르 office tours 2026-01 nvidia google office tour  nvidia singapore nvidia singapore    ">
+        <a class="gx-cover" href="/imsi/static/gallery/2026/2026-01-singapore-visit/01.webp" data-fancybox="gx-2026-01-singapore-visit" data-caption="NVIDIA Singapore · NVIDIA Singapore"><img src="/imsi/static/gallery/2026/2026-01-singapore-visit/01_t.webp" srcset="/imsi/static/gallery/2026/2026-01-singapore-visit/01_t.webp 560w, /imsi/static/gallery/2026/2026-01-singapore-visit/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="Singapore Visit (NVIDIA &amp; Google)" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 3</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Office Tours</span><span><i class="far fa-calendar-alt"></i>Jan 23–25, 2026</span><span><i class="fas fa-map-marker-alt"></i>Singapore</span></div>
+          <h3>Singapore Visit (NVIDIA &amp; Google)</h3>
+          <p class="gx-ko">싱가포르 방문 (NVIDIA·Google)</p>
+          <p class="gx-summary">Research collaboration and academic exchange in Singapore, including NVIDIA Singapore.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-01-singapore-visit/02.webp" data-fancybox="gx-2026-01-singapore-visit" data-caption="Singapore Visit (NVIDIA &amp; Google)"><img src="/imsi/static/gallery/2026/2026-01-singapore-visit/02_t.webp" alt="Singapore Visit (NVIDIA &amp; Google)" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2026/2026-01-singapore-visit/03.webp" data-fancybox="gx-2026-01-singapore-visit" data-caption="Singapore Visit (NVIDIA &amp; Google)"><img src="/imsi/static/gallery/2026/2026-01-singapore-visit/03_t.webp" alt="Singapore Visit (NVIDIA &amp; Google)" loading="lazy" width="120" height="90"></a></div>
+          <div class="gx-foot"><span class="gx-tag">NVIDIA</span><span class="gx-tag">Google</span><span class="gx-tag">office tour</span></div>
+        </div>
+      </article>
+    </section><section class="gx-year" data-year="2025"><h2>2025</h2>
+      <article class="gx-event" id="2025-11-ieie-autumn-gonjiam" data-year="2025" data-cat="Conferences" data-search="ieie 2025 autumn conference &amp; gonjiam retreat 2025 대한전자공학회 추계학술대회 · 곤지암 mt conference presentations followed by the lab retreat. 추계학술대회 발표와 함께 연구실 mt를 다녀왔습니다. gonjiam, korea 곤지암 conferences 2025-11 ieie retreat mt  group photo at the poster session 포스터 세션 단체사진       late-night seminar 밤샘 세미나 midnight snacks 야식 타임">
+        <a class="gx-cover" href="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/01.webp" data-fancybox="gx-2025-11-ieie-autumn-gonjiam" data-caption="Group photo at the poster session · 포스터 세션 단체사진"><img src="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/01_t.webp" srcset="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/01_t.webp 560w, /imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="IEIE 2025 Autumn Conference &amp; Gonjiam Retreat" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 6</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Conferences</span><span><i class="far fa-calendar-alt"></i>Nov 28, 2025</span><span><i class="fas fa-map-marker-alt"></i>Gonjiam, Korea</span></div>
+          <h3>IEIE 2025 Autumn Conference &amp; Gonjiam Retreat</h3>
+          <p class="gx-ko">2025 대한전자공학회 추계학술대회 · 곤지암 MT</p>
+          <p class="gx-summary">Conference presentations followed by the lab retreat.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/02.webp" data-fancybox="gx-2025-11-ieie-autumn-gonjiam" data-caption="IEIE 2025 Autumn Conference &amp; Gonjiam Retreat"><img src="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/02_t.webp" alt="IEIE 2025 Autumn Conference &amp; Gonjiam Retreat" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/03.webp" data-fancybox="gx-2025-11-ieie-autumn-gonjiam" data-caption="IEIE 2025 Autumn Conference &amp; Gonjiam Retreat"><img src="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/03_t.webp" alt="IEIE 2025 Autumn Conference &amp; Gonjiam Retreat" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/04.webp" data-fancybox="gx-2025-11-ieie-autumn-gonjiam" data-caption="IEIE 2025 Autumn Conference &amp; Gonjiam Retreat"><img src="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/04_t.webp" alt="IEIE 2025 Autumn Conference &amp; Gonjiam Retreat" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/05.webp" data-fancybox="gx-2025-11-ieie-autumn-gonjiam" data-caption="Late-night seminar · 밤샘 세미나"><img src="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/05_t.webp" alt="Late-night seminar" loading="lazy" width="120" height="90"></a><a class="gx-thumb" href="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/06.webp" data-fancybox="gx-2025-11-ieie-autumn-gonjiam" data-caption="Midnight snacks · 야식 타임"><img src="/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/06_t.webp" alt="Midnight snacks" loading="lazy" width="120" height="90"></a></div>
+          <div class="gx-foot"><span class="gx-tag">IEIE</span><span class="gx-tag">retreat</span><span class="gx-tag">MT</span></div>
+        </div>
+      </article>
+      <article class="gx-event" id="2025-10-apccas-busan" data-year="2025" data-cat="Conferences" data-search="apccas 2025, busan apccas 2025 (부산) poster presentation at ieee apccas 2025. ieee apccas 2025에서 포스터 발표를 진행했습니다. busan, korea 부산 conferences 2025-10 apccas poster ieee  poster session 포스터 세션  ">
+        <a class="gx-cover" href="/imsi/static/gallery/2025/2025-10-apccas-busan/01.webp" data-fancybox="gx-2025-10-apccas-busan" data-caption="Poster session · 포스터 세션"><img src="/imsi/static/gallery/2025/2025-10-apccas-busan/01_t.webp" srcset="/imsi/static/gallery/2025/2025-10-apccas-busan/01_t.webp 560w, /imsi/static/gallery/2025/2025-10-apccas-busan/01.webp 1600w" sizes="(max-width: 767px) 100vw, 380px" alt="APCCAS 2025, Busan" loading="lazy"><span class="gx-count"><i class="fas fa-images"></i> 2</span></a>
+        <div class="gx-body">
+          <div class="gx-kicker"><span class="gx-cat">Conferences</span><span><i class="far fa-calendar-alt"></i>Oct 13, 2025</span><span><i class="fas fa-map-marker-alt"></i>Busan, Korea</span></div>
+          <h3>APCCAS 2025, Busan</h3>
+          <p class="gx-ko">APCCAS 2025 (부산)</p>
+          <p class="gx-summary">Poster presentation at IEEE APCCAS 2025.</p>
+          
+          <div class="gx-thumbs"><a class="gx-thumb" href="/imsi/static/gallery/2025/2025-10-apccas-busan/02.webp" data-fancybox="gx-2025-10-apccas-busan" data-caption="APCCAS 2025, Busan"><img src="/imsi/static/gallery/2025/2025-10-apccas-busan/02_t.webp" alt="APCCAS 2025, Busan" loading="lazy" width="120" height="90"></a></div>
+          <div class="gx-foot"><span class="gx-tag">APCCAS</span><span class="gx-tag">poster</span><span class="gx-tag">IEEE</span></div>
+        </div>
+      </article>
+    </section>
+  <p class="gx-empty" id="gx-empty" hidden>No events match your search.</p>
+  <section class="gx-identity" id="lab-identity">
+    <h2>Lab Identity</h2>
+    <p>Logos are kept apart from event photos. Use these files for slides and posters.</p>
+    <div class="gx-logos">
+      <figure><img src="/imsi/images/logo/main-logo.png" alt="IMSI Lab logo" loading="lazy"><figcaption>IMSI Lab logo · <a href="/imsi/images/logo/main-logo.png" download>PNG</a></figcaption></figure>
+      <figure><img src="/imsi/images/logo/imsi-executive-team.png" alt="SNU IMSI Lab Executive Team emblem" loading="lazy"><figcaption>Executive Team emblem · <a href="/imsi/images/logo/imsi-executive-team.png" download>PNG</a></figcaption></figure>
     </div>
-  </div>
+  </section>
 </div>
-
-<!-- Team BDOT celebration modal -->
-<div class="modal fade" id="gallery-bdot-yului-5000-modal" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">BDOT Meeting: Celebrating 5,000 Followers</h5>
-        <button type="button" class="close" data-dismiss="modal"><span>&times;</span></button>
-      </div>
-      <div class="modal-body">
-        <p>During Team BDOT’s meeting on Thursday, August 20, 2026, at 8:30 p.m., ONE HERO surprised Yului Jeong with a cake to celebrate Yulgongii—the creator and influencer behind <strong>@growth_yule</strong>—reaching 5,000 Instagram followers.</p>
-        <p class="gallery-attendees"><strong>Attendees:</strong>
-          <a href="/imsi/authors/research_assistants/kyeonghun-kim/">Kyeonghun Kim</a>,
-          <a href="/imsi/authors/undergraduate_interns/yului-jeong/">Yului Jeong</a>,
-          <a href="/imsi/authors/research_assistants/youngung-han/">Youngung Han</a>, Yunjin Seo, and Heegun Yoon.
-        </p>
-        <button class="gallery-like-button mb-3" type="button" data-gallery-like aria-label="Like this gallery event">
-          ❤️ Likes <span data-gallery-like-count>5,073</span>
-        </button>
-        <div class="row">
-          <div class="col-md-6 mb-3"><img src="/imsi/static/images/gallery/2026/bdot-yului-5000/yule_01.jpg" class="img-fluid" alt="Yului Jeong with the 5,000-followers celebration cake"></div>
-          <div class="col-md-6 mb-3"><img src="/imsi/static/images/gallery/2026/bdot-yului-5000/yule_02.jpg" class="img-fluid" alt="The Team BDOT celebration cake for Yulgongii"></div>
-          <div class="col-md-6 mb-3"><img src="/imsi/static/images/gallery/2026/bdot-yului-5000/yule_03.jpg" class="img-fluid" alt="Team BDOT celebrating Yului Jeong’s social-media milestone"></div>
-          <div class="col-md-6 mb-3"><img src="/imsi/static/images/gallery/2026/bdot-yului-5000/yule_04.jpg" class="img-fluid" alt="Yului Jeong and Team BDOT at the August 20 meeting"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Singapore Modal -->
-<div class="modal fade" id="singaporeModal" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Singapore Visit 2026</h5>
-        <button type="button" class="close" data-dismiss="modal">
-          <span>&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <div class="row">
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/singapore/singapore_1.jpg" class="img-fluid" alt="Singapore 1">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/singapore/singapore_2.jpg" class="img-fluid" alt="Singapore 2">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/singapore/singapore_3.jpg" class="img-fluid" alt="Singapore 3">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/singapore/singapore_3.jpg" class="img-fluid" alt="Singapore 4">
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- USA Modal -->
-<div class="modal fade" id="usaModal" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">USA Visit 2026</h5>
-        <button type="button" class="close" data-dismiss="modal">
-          <span>&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <div class="row">
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/usa/usa_1.jpg" class="img-fluid" alt="USA 1">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/usa/usa_2.jpg" class="img-fluid" alt="USA 2">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/usa/usa_3.jpg" class="img-fluid" alt="USA 3">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/usa/usa_4.jpg" class="img-fluid" alt="USA 4">
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- IEIE Modal -->
-<div class="modal fade" id="ieieModal" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Jeju IEIE 2026</h5>
-        <button type="button" class="close" data-dismiss="modal">
-          <span>&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <div class="row">
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/ieie/ieie_01.jpg" class="img-fluid" alt="Jeju IEIE 1">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/ieie/ieie_02.jpg" class="img-fluid" alt="Jeju IEIE 2">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/ieie/ieie_03.jpg" class="img-fluid" alt="Jeju IEIE 3">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2026/ieie/ieie_04.jpg" class="img-fluid" alt="Jeju IEIE 4">
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Gonjiam Modal -->
-<div class="modal fade" id="gonjiamModal" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Gonjiam Retreat 2025</h5>
-        <button type="button" class="close" data-dismiss="modal">
-          <span>&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <div class="row">
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2025/gonjiam/gonjiam_01.jpg" class="img-fluid" alt="Gonjiam 1">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2025/gonjiam/gonjiam_02.jpg" class="img-fluid" alt="Gonjiam 2">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2025/gonjiam/gonjiam_03.jpg" class="img-fluid" alt="Gonjiam 3">
-          </div>
-          <div class="col-md-6 mb-3">
-            <img src="/imsi/static/images/gallery/2025/gonjiam/gonjiam_04.jpg" class="img-fluid" alt="Gonjiam 4">
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Busan Modal -->
-<div class="modal fade" id="busanModal" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Busan APCCAS 2025</h5>
-        <button type="button" class="close" data-dismiss="modal">
-          <span>&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <div class="row">
-          <div class="col-12 mb-3">
-            <img src="/imsi/static/images/gallery/2025/busan/busan_01.jpg" class="img-fluid" alt="Busan 1">
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+<!-- GALLERY:END -->
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
@@ -479,386 +360,70 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js" integrity="sha256-yt2kYMy0w8AbtF89WXb2P1rfjcP/HTHLT7097U8Y5b8=" crossorigin="anonymous"></script>
 
   <script src="/imsi/js/academic.min.a0d331bcd05dbe8b31e244f796710f08.js"></script>
-  <script src="/imsi/js/publication-data.js"></script>
-  <script src="/imsi/js/SheetServices.js"></script>
   <script>
-    function escapeGalleryHtml(value) {
-      return String(value ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
-    }
+    // Gallery: markup is pre-rendered by .github/scripts/render_gallery.py; this only filters and counts likes.
+    (function () {
+      const q = document.getElementById('gx-q');
+      const status = document.getElementById('gx-status');
+      const empty = document.getElementById('gx-empty');
+      const events = Array.from(document.querySelectorAll('.gx-event'));
+      const state = { year: '', cat: '' };
 
-    function getGalleryValue(row, keys) {
-      for (const key of keys) {
-        const value = row[key];
-        if (value !== undefined && value !== null && String(value).trim() !== '') {
-          return String(value).trim();
-        }
-      }
-      return '';
-    }
-
-    function normalizeGalleryYear(value) {
-      const match = String(value || '').match(/\d{4}/);
-      return match ? match[0] : String(value || 'Other').trim();
-    }
-
-    function normalizeGalleryDate(value) {
-      const raw = String(value || '').trim();
-      const match = raw.match(/^Date\((\d{4}),(\d{1,2}),(\d{1,2})\)$/);
-      if (!match) return raw;
-      const year = match[1];
-      const month = String(Number(match[2]) + 1).padStart(2, '0');
-      const day = String(Number(match[3])).padStart(2, '0');
-      return `${year}-${month}-${day}`;
-    }
-
-    function normalizeGalleryImagePath(value) {
-      const path = String(value || '').trim().replace(/\\/g, '/');
-      if (!path) return '';
-      if (/^(https?:)?\/\//i.test(path) || path.startsWith('/')) return path;
-      if (path.startsWith('static/')) return `/imsi/${path}`;
-      return path;
-    }
-
-    function isFilledGalleryValue(value) {
-      const text = String(value || '').trim();
-      return text !== '' && !/^tbd$/i.test(text);
-    }
-
-    function gallerySlug(value) {
-      return String(value || 'gallery')
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, '-')
-        .replace(/^-+|-+$/g, '') || 'gallery';
-    }
-
-    function renderGalleryMeta(date, location, className) {
-      const parts = [];
-      if (isFilledGalleryValue(date)) {
-        parts.push(`<span><i class="far fa-calendar-alt"></i>${escapeGalleryHtml(date)}</span>`);
-      }
-      if (isFilledGalleryValue(location)) {
-        parts.push(`<span><i class="fas fa-map-marker-alt"></i>${escapeGalleryHtml(location)}</span>`);
-      }
-      return parts.length ? `<div class="${className}">${parts.join('')}</div>` : '';
-    }
-
-    const GALLERY_CARD_DESCRIPTIONS = {
-      'BDOT-YULUI-5000': 'During Team BDOT’s Thursday evening meeting, ONE HERO surprised Yului Jeong with a cake to celebrate Yulgongii—the creator and influencer behind @growth_yule—reaching 5,000 Instagram followers.',
-      'SINGAPORE-2026': 'Research collaboration and academic exchange in Singapore',
-      'USA-2026': 'GTC Poster presentations and NVIDIA, Salesforce, and Google Cloud meetings in the United States',
-      'IEIE-2026': 'Summer Annual Conference of IEIE in Jeju',
-      'TEAM-PNI-2026': 'Team PNI photo after Professor Nam-Joon Kim’s Introduction to AI final exam. From the top, clockwise: Yului Jeong, Hyunsu Go, and Jinyong Jun.',
-      'GONJIAM-2025': 'Annual lab retreat and team building activities',
-      'BUSAN-2025': 'IEEE Asia Pacific Conference on Circuits and Systems in Busan'
-    };
-
-    const GALLERY_ATTENDEES = {
-      'BDOT-YULUI-5000': [
-        { name: 'Kyeonghun Kim', url: '/imsi/authors/research_assistants/kyeonghun-kim/' },
-        { name: 'Yului Jeong', url: '/imsi/authors/undergraduate_interns/yului-jeong/' },
-        { name: 'Youngung Han', url: '/imsi/authors/research_assistants/youngung-han/' },
-        { name: 'Yunjin Seo' },
-        { name: 'Heegun Yoon' }
-      ]
-    };
-
-    function renderGalleryAttendees(album) {
-      const attendees = GALLERY_ATTENDEES[album.id] || [];
-      if (!attendees.length) return '';
-      const names = attendees.map(person => person.url
-        ? `<a href="${escapeGalleryHtml(person.url)}">${escapeGalleryHtml(person.name)}</a>`
-        : escapeGalleryHtml(person.name));
-      const last = names.pop();
-      const list = names.length ? `${names.join(', ')}, and ${last}` : last;
-      return `<p class="gallery-attendees"><strong>Attendees:</strong> ${list}.</p>`;
-    }
-
-    function renderGalleryLikeButton(album) {
-      if (album.id !== 'BDOT-YULUI-5000') return '';
-      return `<button class="gallery-like-button" type="button" data-gallery-like aria-label="Like this gallery event">
-        ❤️ Likes <span data-gallery-like-count>5,073</span>
-      </button>`;
-    }
-
-    function getGalleryCardDescription(album) {
-      const sheetDescription = album.images
-        .map(item => item.galleryDescription)
-        .find(isFilledGalleryValue);
-      if (sheetDescription) return sheetDescription;
-      const fallback = GALLERY_CARD_DESCRIPTIONS[album.id];
-      if (fallback) return fallback;
-      const firstDescription = album.images
-        .map(item => item.description)
-        .find(isFilledGalleryValue);
-      return firstDescription || '';
-    }
-
-    function buildGalleryAlbums(rows) {
-      const albums = [];
-      const byId = {};
-
-      rows.forEach((row, index) => {
-        const id = getGalleryValue(row, ['Gallery_ID', 'Gallery ID', 'gallery_id', 'Column_0']);
-        const imagePath = normalizeGalleryImagePath(getGalleryValue(row, ['Image_Path', 'Image Path', 'image_path', 'Column_3']));
-        if (!id || !imagePath) return;
-
-        if (!byId[id]) {
-          const year = normalizeGalleryYear(getGalleryValue(row, ['Year', 'year', 'Column_1']));
-          byId[id] = {
-            id,
-            year,
-            title: getGalleryValue(row, ['Title', 'title', 'Column_2']) || id,
-            order: index,
-            images: []
-          };
-          albums.push(byId[id]);
-        }
-
-        const album = byId[id];
-        const date = normalizeGalleryDate(getGalleryValue(row, ['Date', 'date', 'Column_4']));
-        const location = getGalleryValue(row, ['Location', 'location', 'Column_5']);
-        const galleryDescription = getGalleryValue(row, ['Gallery_Description', 'Gallery Description', 'gallery_description', 'Column_6']);
-        const description = getGalleryValue(row, ['Description', 'description', 'Column_7']);
-        album.images.push({ imagePath, date, location, galleryDescription, description });
-      });
-
-      albums.forEach(album => {
-        const first = album.images[0] || {};
-        album.date = first.date || '';
-        album.location = first.location || '';
-        album.description = getGalleryCardDescription(album);
-      });
-
-      return albums
-        .filter(album => album.images.length)
-        .sort((a, b) => {
-          const yearA = Number(a.year);
-          const yearB = Number(b.year);
-          if (Number.isFinite(yearA) && Number.isFinite(yearB) && yearA !== yearB) {
-            return yearB - yearA;
-          }
-          return a.order - b.order;
+      function apply() {
+        const terms = (q.value || '').toLowerCase().split(/\s+/).filter(Boolean);
+        let shown = 0;
+        events.forEach(ev => {
+          const ok = (!state.year || ev.dataset.year === state.year) && (!state.cat || ev.dataset.cat === state.cat)
+            && terms.every(t => ev.dataset.search.includes(t));
+          ev.hidden = !ok;
+          if (ok) shown += 1;
         });
-    }
-
-    function renderGalleryCard(album) {
-      const modalId = `gallery-${gallerySlug(album.id)}-modal`;
-      const cover = album.images[0].imagePath;
-      return `
-            <div class="col-lg-6 mb-4" id="${escapeGalleryHtml(gallerySlug(album.id))}">
-              <div class="card">
-                <div class="card-header">
-                  <img src="${escapeGalleryHtml(cover)}" alt="${escapeGalleryHtml(album.title)}"
-                       style="width: 100%; height: 200px; object-fit: cover;" class="img-responsive">
-                </div>
-                <div class="card-body">
-                  <h5>${escapeGalleryHtml(album.title)}</h5>
-                  ${renderGalleryMeta(album.date, album.location, 'gallery-card-meta')}
-                  <p class="gallery-card-description">${escapeGalleryHtml(album.description)}</p>
-                  ${renderGalleryAttendees(album)}
-                  <button class="btn btn-primary btn-sm" data-toggle="modal" data-target="#${modalId}">
-                    <i class="fas fa-images"></i> View Photos
-                  </button>
-                  ${renderGalleryLikeButton(album)}
-                </div>
-              </div>
-            </div>`;
-    }
-
-    function renderGallerySections(albums) {
-      const years = [];
-      const byYear = {};
-      albums.forEach(album => {
-        if (!byYear[album.year]) {
-          byYear[album.year] = [];
-          years.push(album.year);
-        }
-        byYear[album.year].push(album);
-      });
-
-      return years.map(year => `
-      <div class="row mb-5">
-        <div class="col-12">
-          <h2>${escapeGalleryHtml(year)}</h2>
-          <div class="row">
-${byYear[year].map(renderGalleryCard).join('\n')}
-          </div>
-        </div>
-      </div>`).join('\n');
-    }
-
-    function renderGalleryPhoto(item, album, index) {
-      const detailHtml = [
-        renderGalleryMeta(item.date, item.location, 'gallery-photo-meta'),
-        isFilledGalleryValue(item.description)
-          ? `<p class="gallery-photo-description">${escapeGalleryHtml(item.description)}</p>`
-          : ''
-      ].filter(Boolean).join('');
-
-      return `
-          <div class="col-md-6 mb-3">
-            <img src="${escapeGalleryHtml(item.imagePath)}" class="img-fluid" alt="${escapeGalleryHtml(`${album.title} ${index + 1}`)}">
-            ${detailHtml ? `<div class="gallery-photo-info">${detailHtml}</div>` : ''}
-          </div>`;
-    }
-
-    function renderGalleryModal(album) {
-      const modalId = `gallery-${gallerySlug(album.id)}-modal`;
-      return `
-<div class="modal fade" id="${modalId}" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">${escapeGalleryHtml(album.title)}</h5>
-        <button type="button" class="close" data-dismiss="modal">
-          <span>&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <p class="gallery-card-description">${escapeGalleryHtml(album.description)}</p>
-        ${renderGalleryAttendees(album)}
-        ${renderGalleryLikeButton(album)}
-        <div class="row">
-${album.images.map((item, index) => renderGalleryPhoto(item, album, index)).join('\n')}
-        </div>
-      </div>
-    </div>
-  </div>
-</div>`;
-    }
-
-    function getGalleryModalRoot() {
-      let root = document.getElementById('gallery-dynamic-modals');
-      if (!root) {
-        root = document.createElement('div');
-        root.id = 'gallery-dynamic-modals';
-        document.body.appendChild(root);
+        document.querySelectorAll('.gx-year').forEach(sec => {
+          sec.hidden = !sec.querySelector('.gx-event:not([hidden])');
+        });
+        const filtered = terms.length || state.year || state.cat;
+        status.textContent = filtered ? `${shown} of ${events.length} events` : '';
+        empty.hidden = shown !== 0;
+        const params = new URLSearchParams(window.location.search);
+        if (q.value) params.set('q', q.value); else params.delete('q');
+        const query = params.toString();
+        history.replaceState(null, '', window.location.pathname + (query ? `?${query}` : '') + window.location.hash);
       }
-      return root;
-    }
 
-    const GALLERY_LIKE_API = 'https://my-own-counter-api-production.up.railway.app';
-    const GALLERY_LIKE_NAMESPACE = 'imsilab-github-io';
-    const GALLERY_LIKE_KEY = 'yului-5000-followers-8f3c91a7';
-    const GALLERY_LIKE_START = 5073;
-    let galleryLikeValue = GALLERY_LIKE_START;
-    let galleryLikeBusy = false;
+      document.querySelectorAll('.gx-chip').forEach(chip => chip.addEventListener('click', () => {
+        const key = 'year' in chip.dataset ? 'year' : 'cat';
+        state[key] = chip.dataset[key];
+        document.querySelectorAll(`.gx-chip[data-${key}]`).forEach(c => c.classList.toggle('is-on', c === chip));
+        apply();
+      }));
+      q.addEventListener('input', apply);
+      const initial = new URLSearchParams(window.location.search).get('q');
+      if (initial) { q.value = initial; apply(); }
 
-    function updateGalleryLikeDisplays(value) {
-      galleryLikeValue = Math.max(GALLERY_LIKE_START, Number(value) || GALLERY_LIKE_START);
-      document.querySelectorAll('[data-gallery-like-count]').forEach(node => {
-        node.textContent = galleryLikeValue.toLocaleString('en-US');
-      });
-    }
-
-    async function requestGalleryLike(readOnly) {
-      const operation = readOnly ? 'get' : 'hit';
-      const url = `${GALLERY_LIKE_API}/${operation}/${GALLERY_LIKE_NAMESPACE}/${GALLERY_LIKE_KEY}?_=${Date.now()}`;
-      const response = await fetch(url, {
-        method: readOnly ? 'GET' : 'POST',
-        cache: 'no-store'
-      });
-      if (!response.ok) throw new Error(`Like counter HTTP ${response.status}`);
-      const payload = await response.json();
-      if (!Number.isFinite(Number(payload.count))) throw new Error('Invalid like counter response');
-      return Number(payload.count);
-    }
-
-    function bindGalleryLikeButtons() {
+      // Shared like counter (Team BDOT event); falls back to a local count when the API is down.
       document.querySelectorAll('[data-gallery-like]').forEach(button => {
-        if (button.dataset.likeBound === 'true') return;
-        button.dataset.likeBound = 'true';
+        const start = Number(button.dataset.likeStart) || 0;
+        const base = `${button.dataset.likeApi}/%s/${button.dataset.likeNs}/${button.dataset.likeKey}`;
+        const show = value => {
+          button.querySelector('[data-gallery-like-count]').textContent = Math.max(start, value).toLocaleString('en-US');
+        };
+        const call = async op => {
+          const response = await fetch(`${base.replace('%s', op)}?_=${Date.now()}`, { method: op === 'get' ? 'GET' : 'POST', cache: 'no-store' });
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return Number((await response.json()).count);
+        };
+        let value = start;
+        call('get').then(v => { if (Number.isFinite(v)) { value = v; show(v); } }).catch(() => {});
         button.addEventListener('click', async () => {
-          if (galleryLikeBusy) return;
-          galleryLikeBusy = true;
-          document.querySelectorAll('[data-gallery-like]').forEach(item => { item.disabled = true; });
-          try {
-            updateGalleryLikeDisplays(await requestGalleryLike(false));
-          } catch (error) {
-            console.warn('Shared like counter unavailable; using this browser’s count.', error);
-            updateGalleryLikeDisplays(galleryLikeValue + 1);
-          } finally {
-            document.querySelectorAll('[data-gallery-like]').forEach(item => {
-              item.disabled = false;
-              item.classList.add('is-popped');
-              window.setTimeout(() => item.classList.remove('is-popped'), 260);
-            });
-            galleryLikeBusy = false;
-          }
+          button.disabled = true;
+          try { value = await call('hit'); } catch (error) { value += 1; }
+          show(value);
+          button.disabled = false;
+          button.classList.add('is-popped');
+          setTimeout(() => button.classList.remove('is-popped'), 260);
         });
       });
-      updateGalleryLikeDisplays(galleryLikeValue);
-    }
-
-    async function initializeGalleryLikes() {
-      bindGalleryLikeButtons();
-      try {
-        updateGalleryLikeDisplays(await requestGalleryLike(true));
-      } catch (error) {
-        console.warn('Shared like count unavailable; showing the initial count.', error);
-      }
-    }
-
-    async function renderGalleryFromSheet() {
-      try {
-        if (typeof getGallery !== 'function') return;
-        const rows = await getGallery();
-        if (!rows.some(row => getGalleryValue(row, ['Gallery_ID', 'Column_0']) === 'TEAM-PNI-2026')) {
-          rows.push({
-            Gallery_ID: 'TEAM-PNI-2026',
-            Year: '2026',
-            Title: 'Team PNI',
-            Image_Path: '/imsi/static/images/gallery/2026/pni/team-pni-2026-07-27.png',
-            Date: '2026-07-27',
-            Location: 'Seoul, Korea',
-            Gallery_Description: 'Team PNI photo after Professor Nam-Joon Kim’s Introduction to AI final exam. From the top, clockwise: Yului Jeong, Hyunsu Go, and Jinyong Jun.',
-            Description: 'Yului Jeong, Hyunsu Go, and Jinyong Jun (clockwise from the top).'
-          });
-        }
-        if (!rows.some(row => getGalleryValue(row, ['Gallery_ID', 'Column_0']) === 'BDOT-YULUI-5000')) {
-          const common = {
-            Gallery_ID: 'BDOT-YULUI-5000',
-            Year: '2026',
-            Title: 'BDOT Meeting: Celebrating 5,000 Followers',
-            Date: '2026-08-20 8:30 p.m.',
-            Location: 'Online Team BDOT Meeting',
-            Gallery_Description: GALLERY_CARD_DESCRIPTIONS['BDOT-YULUI-5000']
-          };
-          [
-            ['yule_01.jpg', 'Yului Jeong with the 5,000-followers celebration cake.'],
-            ['yule_02.jpg', 'The cake presented by ONE HERO to celebrate the milestone.'],
-            ['yule_03.jpg', 'Team BDOT celebrating together during the Thursday evening meeting.'],
-            ['yule_04.jpg', 'A memorable moment from the August 20 Team BDOT meeting.']
-          ].forEach(([file, description]) => rows.push({
-            ...common,
-            Image_Path: `/imsi/static/images/gallery/2026/bdot-yului-5000/${file}`,
-            Description: description
-          }));
-        }
-        const albums = buildGalleryAlbums(rows);
-        if (!albums.length) return;
-
-        const content = document.getElementById('gallery-content');
-        if (!content) return;
-
-        content.innerHTML = renderGallerySections(albums);
-        getGalleryModalRoot().innerHTML = albums.map(renderGalleryModal).join('\n');
-        bindGalleryLikeButtons();
-        if (window.location.hash === '#bdot-yului-5000' && window.jQuery) {
-          window.setTimeout(() => window.jQuery('#gallery-bdot-yului-5000-modal').modal('show'), 100);
-        }
-      } catch (err) {
-        console.error('Failed to render gallery from sheet:', err);
-      }
-    }
-
-    initializeGalleryLikes();
-    renderGalleryFromSheet();
+    })();
   </script>
 
   <div class="container">

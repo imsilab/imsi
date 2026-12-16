@@ -1,0 +1,1141 @@
+{
+ "lab": "imsi",
+ "source": "curation",
+ "events": [
+  {
+   "slug": "2026-12-neurips-sydney",
+   "title_ko": "NeurIPS 2026 (시드니)",
+   "title_en": "NeurIPS 2026, Sydney",
+   "date_start": "2026-12-10",
+   "date_end": "2026-12-10",
+   "location_ko": "호주 시드니",
+   "location_en": "Sydney, Australia",
+   "category": "conference",
+   "tags": [
+    "NeurIPS",
+    "poster",
+    "CoFailMed",
+    "ReuScope"
+   ],
+   "summary_ko": "NeurIPS 2026에서 CoFailMed·ReuScope 2편을 발표했습니다.",
+   "summary_en": "Presented CoFailMed and ReuScope at NeurIPS 2026.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/01_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "CoFailMed 포스터",
+     "caption_en": "CoFailMed poster",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/02_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "포스터 세션",
+     "caption_en": "Poster session",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-neurips-sydney/03_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "NeurIPS 단체사진",
+     "caption_en": "Team at NeurIPS",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-sydney-office-tour",
+   "title_ko": "시드니 오피스 투어 (Canva·Cisco·Atlassian)",
+   "title_en": "Sydney Office Tour: Canva, Cisco & Atlassian",
+   "date_start": "2026-12-10",
+   "date_end": "2026-12-11",
+   "location_ko": "호주 시드니",
+   "location_en": "Sydney, Australia",
+   "category": "office_tour",
+   "tags": [
+    "Canva",
+    "Cisco",
+    "Atlassian",
+    "office tour",
+    "NeurIPS"
+   ],
+   "summary_ko": "NeurIPS 기간에 Canva, Cisco, Atlassian 시드니 오피스를 방문했습니다.",
+   "summary_en": "Office visits to Canva, Cisco and Atlassian during NeurIPS week.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/01_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "Canva 본사",
+     "caption_en": "Canva HQ",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/02_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "Canva 스튜디오",
+     "caption_en": "Canva studio",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/03_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/04_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/05_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "직접 짜는 오렌지 주스",
+     "caption_en": "Fresh-squeezed OJ",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/06_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/07_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "Cisco Sydney",
+     "caption_en": "Cisco Sydney",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/08.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/08_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "Atlassian Sydney",
+     "caption_en": "Atlassian Sydney",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/09.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/09_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/10.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/10_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/11.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-12-sydney-office-tour/11_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "Atlassian 스티커",
+     "caption_en": "Atlassian stickers",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-11-ieie-autumn-gonjiam",
+   "title_ko": "2026 대한전자공학회 추계학술대회 · 곤지암 MT",
+   "title_en": "IEIE 2026 Autumn Conference & Gonjiam Retreat",
+   "date_start": "2026-11-27",
+   "date_end": "2026-11-28",
+   "location_ko": "곤지암",
+   "location_en": "Gonjiam, Korea",
+   "category": "conference",
+   "tags": [
+    "IEIE",
+    "poster",
+    "MT"
+   ],
+   "summary_ko": "추계학술대회 포스터 발표와 연구실 소개 세션을 함께 진행했습니다.",
+   "summary_en": "Posters at the IEIE autumn conference plus a lab retreat.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/01_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "포스터 세션 단체사진",
+     "caption_en": "Group photo at the poster session",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/02_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/03_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/04_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/05_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-11-ieie-autumn-gonjiam/06_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-10-apccas-fukuoka",
+   "title_ko": "IEEE APCCAS 2026 (후쿠오카)",
+   "title_en": "IEEE APCCAS 2026, Fukuoka",
+   "date_start": "2026-10-24",
+   "date_end": "2026-10-27",
+   "location_ko": "일본 후쿠오카",
+   "location_en": "Fukuoka, Japan",
+   "category": "conference",
+   "tags": [
+    "APCCAS",
+    "IEEE",
+    "Japan"
+   ],
+   "summary_ko": "APCCAS 2026에서 3편을 발표하고 후쿠오카를 함께 여행했습니다.",
+   "summary_en": "Three papers at APCCAS 2026 and a trip around Fukuoka.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/01_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "APCCAS 발표",
+     "caption_en": "Talk at APCCAS",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/02_t.webp",
+     "width": 900,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/03_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/04_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/05_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/06_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "족욕",
+     "caption_en": "Foot bath",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/07_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/08.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/08_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/09.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/09_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/10.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/10_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/11.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/11_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/12.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/12_t.webp",
+     "width": 960,
+     "height": 1280,
+     "caption_ko": "초보운전 렌터카",
+     "caption_en": "Our rental car (beginner mark!)",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-09-aicas-halong",
+   "title_ko": "IEEE AICAS 2026 (베트남 하롱베이)",
+   "title_en": "IEEE AICAS 2026, Ha Long Bay",
+   "date_start": "2026-09-16",
+   "date_end": "2026-09-19",
+   "location_ko": "베트남 하롱베이",
+   "location_en": "Ha Long Bay, Vietnam",
+   "category": "conference",
+   "tags": [
+    "AICAS",
+    "oral",
+    "IEEE",
+    "Vietnam"
+   ],
+   "summary_ko": "AICAS 2026에서 구두 발표 3편(SpikeOS, Anatomy-Privileged Distillation 등)을 진행하고 하롱베이를 함께 둘러봤습니다.",
+   "summary_en": "Three oral talks at AICAS 2026, then exploring Ha Long Bay together.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/01_t.webp",
+     "width": 1600,
+     "height": 900,
+     "caption_ko": "AICAS 2026 구두 발표",
+     "caption_en": "Oral presentation at AICAS 2026",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/02_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "SpikeOS 발표",
+     "caption_en": "SpikeOS talk",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/03_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "Anatomy-Privileged Distillation 발표",
+     "caption_en": "Anatomy-Privileged Distillation talk",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/04_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/05_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "베트남 도착",
+     "caption_en": "Arrival",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/06_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/07_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "하롱베이",
+     "caption_en": "Ha Long Bay",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/08.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/08_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "카약",
+     "caption_en": "Kayaking",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/09.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/09_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "동굴 탐험",
+     "caption_en": "Cave exploring",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/10.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/10_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "수영장",
+     "caption_en": "Pool time",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/11.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/11_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "오락실",
+     "caption_en": "Arcade night",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/12.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/12_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/13.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/13_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/14.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/14_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/15.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-09-aicas-halong/15_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-08-kbs-office-tour",
+   "title_ko": "KBS 방문",
+   "title_en": "KBS Office Tour",
+   "date_start": "2026-08-28",
+   "date_end": "2026-08-28",
+   "location_ko": "서울",
+   "location_en": "Seoul, Korea",
+   "category": "office_tour",
+   "tags": [
+    "KBS",
+    "office tour"
+   ],
+   "summary_ko": "KBS를 방문해 방송 현장을 둘러봤습니다.",
+   "summary_en": "A visit to KBS.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-kbs-office-tour/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-kbs-office-tour/01_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-kbs-office-tour/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-kbs-office-tour/02_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-kbs-office-tour/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-kbs-office-tour/03_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-kbs-office-tour/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-kbs-office-tour/04_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-08-bdot-yului-5000",
+   "title_ko": "BDOT 미팅 · 5,000 팔로워 축하",
+   "title_en": "BDOT Meeting: Celebrating 5,000 Followers",
+   "date_start": "2026-08-20",
+   "date_end": null,
+   "location_ko": "온라인 BDOT 팀 미팅",
+   "location_en": "Online Team BDOT Meeting",
+   "category": "other",
+   "tags": [
+    "BDOT",
+    "celebration"
+   ],
+   "summary_ko": "목요일 저녁 BDOT 팀 미팅에서 ONE HERO가 케이크로 정율이 연구원(@growth_yule)의 인스타그램 5,000 팔로워 달성을 축하했습니다.",
+   "summary_en": "During Team BDOT’s Thursday evening meeting, ONE HERO surprised Yului Jeong with a cake to celebrate Yulgongii—the creator and influencer behind @growth_yule—reaching 5,000 Instagram followers.",
+   "attendees": [
+    {
+     "name": "Kyeonghun Kim",
+     "url": "/imsi/authors/research_assistants/kyeonghun-kim/"
+    },
+    {
+     "name": "Yului Jeong",
+     "url": "/imsi/authors/undergraduate_interns/yului-jeong/"
+    },
+    {
+     "name": "Youngung Han",
+     "url": "/imsi/authors/research_assistants/youngung-han/"
+    },
+    {
+     "name": "Yunjin Seo"
+    },
+    {
+     "name": "Heegun Yoon"
+    }
+   ],
+   "likes": {
+    "start": 5073,
+    "api": "https://my-own-counter-api-production.up.railway.app",
+    "namespace": "imsilab-github-io",
+    "key": "yului-5000-followers-8f3c91a7"
+   },
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-bdot-yului-5000/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-bdot-yului-5000/01_t.webp",
+     "width": 938,
+     "height": 1600,
+     "caption_ko": "5,000 팔로워 축하 케이크와 함께",
+     "caption_en": "Yului Jeong with the 5,000-followers celebration cake.",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-bdot-yului-5000/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-bdot-yului-5000/02_t.webp",
+     "width": 940,
+     "height": 1600,
+     "caption_ko": "ONE HERO가 준비한 케이크",
+     "caption_en": "The cake presented by ONE HERO to celebrate the milestone.",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-bdot-yului-5000/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-bdot-yului-5000/03_t.webp",
+     "width": 1600,
+     "height": 900,
+     "caption_ko": "함께 축하하는 BDOT 팀",
+     "caption_en": "Team BDOT celebrating together during the Thursday evening meeting.",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-bdot-yului-5000/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-bdot-yului-5000/04_t.webp",
+     "width": 1600,
+     "height": 900,
+     "caption_ko": "8월 20일 BDOT 미팅의 한 장면",
+     "caption_en": "A memorable moment from the August 20 Team BDOT meeting.",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-08-gangneung-outing",
+   "title_ko": "강릉 여름 야유회",
+   "title_en": "Summer Outing in Gangneung",
+   "date_start": "2026-08-07",
+   "date_end": "2026-08-09",
+   "location_ko": "강릉",
+   "location_en": "Gangneung, Korea",
+   "category": "mt",
+   "tags": [
+    "MT",
+    "outing",
+    "fun"
+   ],
+   "summary_ko": "2박 3일 강릉 야유회. 바다, 밤 모래사장, 네컷사진까지.",
+   "summary_en": "Three days by the sea in Gangneung.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/01_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "경포 바다",
+     "caption_en": "At the beach",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/02_t.webp",
+     "width": 1600,
+     "height": 900,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/03_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "다같이 손 모아",
+     "caption_en": "Hands in!",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/04_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "밤 바닷가",
+     "caption_en": "Night on the beach",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/05_t.webp",
+     "width": 1600,
+     "height": 1074,
+     "caption_ko": "네컷사진",
+     "caption_en": "Photo booth",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/06_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/07_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "미끄럼틀 정복",
+     "caption_en": "Slide champion",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/08.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/08_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/09.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/09_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/10.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/10_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/11.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/11_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/12.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-08-gangneung-outing/12_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-07-team-pni",
+   "title_ko": "팀 PNI",
+   "title_en": "Team PNI",
+   "date_start": "2026-07-27",
+   "date_end": null,
+   "location_ko": "서울",
+   "location_en": "Seoul, Korea",
+   "category": "mt",
+   "tags": [
+    "PNI",
+    "team"
+   ],
+   "summary_ko": "김남준 교수님의 인공지능개론 기말고사를 마친 팀 PNI. 위에서부터 시계방향으로 정율이, 고현수, 전진용.",
+   "summary_en": "Team PNI photo after Professor Nam-Joon Kim’s Introduction to AI final exam. From the top, clockwise: Yului Jeong, Hyunsu Go, and Jinyong Jun.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-07-team-pni/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-07-team-pni/01_t.webp",
+     "width": 1448,
+     "height": 1086,
+     "caption_ko": "팀 PNI",
+     "caption_en": "Yului Jeong, Hyunsu Go, and Jinyong Jun (clockwise from the top).",
+     "is_highlight": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-06-ieie-summer-jeju",
+   "title_ko": "2026 대한전자공학회 하계학술대회 (제주)",
+   "title_en": "IEIE 2026 Summer Conference, Jeju",
+   "date_start": "2026-06-23",
+   "date_end": "2026-06-26",
+   "location_ko": "제주",
+   "location_en": "Jeju, Korea",
+   "category": "conference",
+   "tags": [
+    "IEIE",
+    "poster"
+   ],
+   "summary_ko": "창립 80주년 하계학술대회에서 포스터 3편을 발표했습니다.",
+   "summary_en": "Three posters at the IEIE 80th-anniversary summer conference.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/01_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "하계학술대회 80주년 기념",
+     "caption_en": "IEIE 80th anniversary",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/02_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/03_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-06-ieie-summer-jeju/04_t.webp",
+     "width": 1464,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-03-gtc-san-jose",
+   "title_ko": "NVIDIA GTC 2026 · 실리콘밸리",
+   "title_en": "NVIDIA GTC 2026 & Silicon Valley",
+   "date_start": "2026-03-14",
+   "date_end": "2026-03-16",
+   "location_ko": "미국 새너제이",
+   "location_en": "San Jose, USA",
+   "category": "conference",
+   "tags": [
+    "GTC",
+    "NVIDIA",
+    "Google",
+    "poster",
+    "office tour"
+   ],
+   "summary_ko": "GTC 2026에서 포스터를 발표하고 NVIDIA·Salesforce·Google Cloud 미팅을 가졌습니다.",
+   "summary_en": "GTC 2026 poster presentations, plus meetings at NVIDIA, Salesforce and Google Cloud.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/01_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "GTC 포스터 발표",
+     "caption_en": "GTC poster presentation",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/02_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/03_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/04.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/04_t.webp",
+     "width": 1024,
+     "height": 768,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/05.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/05_t.webp",
+     "width": 1024,
+     "height": 576,
+     "caption_ko": "NVIDIA 본사",
+     "caption_en": "NVIDIA HQ",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/06.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/06_t.webp",
+     "width": 576,
+     "height": 1024,
+     "caption_ko": "Google Cloud",
+     "caption_en": "Google Cloud",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/07.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/07_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/08.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/08_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "잔디밭 휴식",
+     "caption_en": "A break on the lawn",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/09.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-03-gtc-san-jose/09_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2026-01-singapore-visit",
+   "title_ko": "싱가포르 방문 (NVIDIA·Google)",
+   "title_en": "Singapore Visit (NVIDIA & Google)",
+   "date_start": "2026-01-23",
+   "date_end": "2026-01-25",
+   "location_ko": "싱가포르",
+   "location_en": "Singapore",
+   "category": "office_tour",
+   "tags": [
+    "NVIDIA",
+    "Google",
+    "office tour"
+   ],
+   "summary_ko": "NVIDIA Singapore와 Google Singapore를 방문해 연구·산업 현장을 둘러봤습니다.",
+   "summary_en": "Research collaboration and academic exchange in Singapore, including NVIDIA Singapore.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/01.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/01_t.webp",
+     "width": 1280,
+     "height": 960,
+     "caption_ko": "NVIDIA Singapore",
+     "caption_en": "NVIDIA Singapore",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/02.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/02_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/03.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-01-singapore-visit/03_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2025-11-ieie-autumn-gonjiam",
+   "title_ko": "2025 대한전자공학회 추계학술대회 · 곤지암 MT",
+   "title_en": "IEIE 2025 Autumn Conference & Gonjiam Retreat",
+   "date_start": "2025-11-28",
+   "date_end": "2025-11-28",
+   "location_ko": "곤지암",
+   "location_en": "Gonjiam, Korea",
+   "category": "conference",
+   "tags": [
+    "IEIE",
+    "retreat",
+    "MT"
+   ],
+   "summary_ko": "추계학술대회 발표와 함께 연구실 MT를 다녀왔습니다.",
+   "summary_en": "Conference presentations followed by the lab retreat.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/01.webp",
+     "thumb_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/01_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "포스터 세션 단체사진",
+     "caption_en": "Group photo at the poster session",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/02.webp",
+     "thumb_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/02_t.webp",
+     "width": 1200,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/03.webp",
+     "thumb_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/03_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/04.webp",
+     "thumb_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/04_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/05.webp",
+     "thumb_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/05_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "밤샘 세미나",
+     "caption_en": "Late-night seminar",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/06.webp",
+     "thumb_path": "/imsi/static/gallery/2025/2025-11-ieie-autumn-gonjiam/06_t.webp",
+     "width": 1600,
+     "height": 901,
+     "caption_ko": "야식 타임",
+     "caption_en": "Midnight snacks",
+     "is_highlight": false
+    }
+   ]
+  },
+  {
+   "slug": "2025-10-apccas-busan",
+   "title_ko": "APCCAS 2025 (부산)",
+   "title_en": "APCCAS 2025, Busan",
+   "date_start": "2025-10-13",
+   "date_end": "2025-10-13",
+   "location_ko": "부산",
+   "location_en": "Busan, Korea",
+   "category": "conference",
+   "tags": [
+    "APCCAS",
+    "poster",
+    "IEEE"
+   ],
+   "summary_ko": "IEEE APCCAS 2025에서 포스터 발표를 진행했습니다.",
+   "summary_en": "Poster presentation at IEEE APCCAS 2025.",
+   "attendees": [],
+   "photos": [
+    {
+     "image_path": "/imsi/static/gallery/2025/2025-10-apccas-busan/01.webp",
+     "thumb_path": "/imsi/static/gallery/2025/2025-10-apccas-busan/01_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "포스터 세션",
+     "caption_en": "Poster session",
+     "is_highlight": true
+    },
+    {
+     "image_path": "/imsi/static/gallery/2025/2025-10-apccas-busan/02.webp",
+     "thumb_path": "/imsi/static/gallery/2025/2025-10-apccas-busan/02_t.webp",
+     "width": 901,
+     "height": 1600,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    }
+   ]
+  }
+ ]
+}
