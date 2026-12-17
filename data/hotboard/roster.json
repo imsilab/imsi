@@ -225,6 +225,30 @@
    "profile_url": "/imsi/authors/undergraduate_interns/giseong-hwang/"
   },
   {
+   "id": "140266a5",
+   "name_en": "Haram Park",
+   "name_ko": "박하람",
+   "position": "undergrad_intern",
+   "status": "active",
+   "joined_on": "2026-09-01",
+   "org": "Seoul National University",
+   "github": "https://github.com/haram2775-code",
+   "teams": [
+    {
+     "team": "BDOT",
+     "role": "member",
+     "current": true
+    },
+    {
+     "team": "HAEDAL",
+     "role": "member",
+     "current": true
+    }
+   ],
+   "photos": [],
+   "profile_url": ""
+  },
+  {
    "id": "74b0ee34",
    "name_en": "Jongwon Park",
    "name_ko": "박종원",
@@ -361,25 +385,6 @@
    "org": "",
    "github": "",
    "teams": [],
-   "photos": [],
-   "profile_url": ""
-  },
-  {
-   "id": "140266a5",
-   "name_en": "Haram Park",
-   "name_ko": "박하람",
-   "position": "undergrad_intern",
-   "status": "active",
-   "joined_on": null,
-   "org": "Seoul National University",
-   "github": "https://github.com/haram2775-code",
-   "teams": [
-    {
-     "team": "BDOT",
-     "role": "member",
-     "current": true
-    }
-   ],
    "photos": [],
    "profile_url": ""
   },
