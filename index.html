@@ -473,6 +473,7 @@
 
 
 
+  <link rel="stylesheet" href="/imsi/css/hero-slider.css?v=1">
   <link rel="alternate" href="/imsi/index.xml" type="application/rss+xml" title="IMSI Research Lab">
 
 
@@ -737,57 +738,69 @@
 
 
 
-  <section id="hero" class="home-section wg-hero dark bg-image"
-    style="background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('/imsi/img/nvidia.jpg'); padding: 120px 0; background-size: contain !important; background-repeat: no-repeat !important; background-position: center !important; background-attachment: scroll !important;">
-    <div class="container">
-
-
-
-
-
-
+  <section id="hero" class="home-section wg-hero dark hs-hero">
+    <div class="hs-text">
       <span class="hero-label">IMSI LAB</span>
       <h1 class="hero-title">
         Accelerating Medical<br>SuperIntelligence
       </h1>
-
-
       <div class="hero-lead">
-        <p><br>
+        <p>
           At <strong>IMSI (Imaging-driven Medical SuperIntelligence) Lab</strong>, we accelerate scientific discovery
           through medical artificial intelligence. Our mission is to scale the expertise of leading medical
           professionals through innovations that deliver clinical impact, transforming ultrasound analysis, medical
           image synthesis, and perineural invasion detection, and beyond.</p>
       </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
       <p class="cta-btns">
         <a href="/imsi/publication" class="btn btn-light btn-lg"
           style="border-radius: 4px; padding: 12px 30px; font-weight: 600;"><i class="fa fa-book pr-2"
             aria-hidden="true"></i>Publications</a>
-
-
-
       </p>
-
-
-
-
-
-
-
-
+    </div>
+    <div class="hs-media" id="hero-slider" role="region" aria-roledescription="carousel" aria-label="IMSI Lab photos">
+      <div class="hs-slides">
+        <figure class="hs-slide is-active">
+          <img src="/imsi/static/hero/neurips-2026.webp" srcset="/imsi/static/hero/neurips-2026-800.webp 800w, /imsi/static/hero/neurips-2026.webp 1600w"
+            sizes="(min-width: 1200px) 64vw, 100vw" width="1600" height="1000" alt="IMSI Lab co-authors at the CoFailMed poster at NeurIPS 2026">
+          <figcaption><a href="/imsi/images/gallery/#2026-12-neurips-sydney">NeurIPS 2026, Sydney</a></figcaption>
+        </figure>
+        <figure class="hs-slide" aria-hidden="true">
+          <img data-src="/imsi/static/hero/ieie-autumn-2026.webp" data-srcset="/imsi/static/hero/ieie-autumn-2026-800.webp 800w, /imsi/static/hero/ieie-autumn-2026.webp 1600w"
+            sizes="(min-width: 1200px) 64vw, 100vw" width="1600" height="1000" alt="IMSI Lab members at the IEIE 2026 autumn conference poster session">
+          <figcaption><a href="/imsi/images/gallery/#2026-11-ieie-autumn-gonjiam" tabindex="-1">IEIE 2026 Autumn Conference, Gonjiam</a></figcaption>
+        </figure>
+        <figure class="hs-slide" aria-hidden="true">
+          <img data-src="/imsi/static/hero/apccas-2026.webp" data-srcset="/imsi/static/hero/apccas-2026-800.webp 800w, /imsi/static/hero/apccas-2026.webp 1240w"
+            sizes="(min-width: 1200px) 64vw, 100vw" width="1240" height="775" alt="Oral presentation on energy-efficient spiking networks at IEEE APCCAS 2026">
+          <figcaption><a href="/imsi/images/gallery/#2026-10-apccas-fukuoka" tabindex="-1">IEEE APCCAS 2026, Fukuoka</a></figcaption>
+        </figure>
+        <figure class="hs-slide" aria-hidden="true">
+          <img data-src="/imsi/static/hero/google-singapore.webp" data-srcset="/imsi/static/hero/google-singapore-800.webp 800w, /imsi/static/hero/google-singapore.webp 1344w"
+            sizes="(min-width: 1200px) 64vw, 100vw" width="1344" height="840" alt="IMSI Lab members in the Google Singapore lobby">
+          <figcaption><a href="/imsi/images/gallery/#2026-01-singapore-visit" tabindex="-1">Google Singapore Office Tour</a></figcaption>
+        </figure>
+        <figure class="hs-slide" aria-hidden="true">
+          <img data-src="/imsi/static/hero/nvidia-san-jose.webp" data-srcset="/imsi/static/hero/nvidia-san-jose-800.webp 800w, /imsi/static/hero/nvidia-san-jose.webp 1600w"
+            sizes="(min-width: 1200px) 64vw, 100vw" width="1600" height="1000" alt="IMSI Lab members in the lobby of NVIDIA headquarters">
+          <figcaption><a href="/imsi/images/gallery/#2026-03-silicon-valley-tour" tabindex="-1">NVIDIA Headquarters, San Jose</a></figcaption>
+        </figure>
+        <figure class="hs-slide" aria-hidden="true">
+          <img data-src="/imsi/static/hero/aaai-26.webp" data-srcset="/imsi/static/hero/aaai-26-800.webp 800w, /imsi/static/hero/aaai-26.webp 1280w"
+            sizes="(min-width: 1200px) 64vw, 100vw" width="1280" height="800" alt="IMSI Lab members at the AAAI-26 photo wall">
+          <figcaption><a href="/imsi/images/gallery/#2026-01-aaai26-singapore" tabindex="-1">AAAI-26, Singapore</a></figcaption>
+        </figure>
+      </div>
+      <button type="button" class="hs-arrow hs-prev" aria-label="Previous photo"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+      <button type="button" class="hs-arrow hs-next" aria-label="Next photo"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+      <div class="hs-controls">
+        <button type="button" class="hs-dot" aria-label="Show photo 1: NeurIPS 2026, Sydney" aria-current="true"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 2: IEIE 2026 Autumn Conference, Gonjiam"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 3: IEEE APCCAS 2026, Fukuoka"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 4: Google Singapore Office Tour"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 5: NVIDIA Headquarters, San Jose"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 6: AAAI-26, Singapore"></button>
+        <button type="button" class="hs-pause" aria-label="Pause slideshow"><i class="fas fa-pause" aria-hidden="true"></i></button>
+      </div>
     </div>
   </section>
 
@@ -3059,6 +3072,7 @@
 
 
   <script src="/imsi/js/academic.min.a0d331bcd05dbe8b31e244f796710f08.js"></script>
+  <script src="/imsi/js/hero-slider.js?v=1"></script>
   <script src="/imsi/js/publication-data.js"></script>
   <script src="/imsi/js/SheetServices.js"></script>
   <script>

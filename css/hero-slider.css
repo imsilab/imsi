@@ -1,0 +1,42 @@
+/* Home hero: text panel beside an auto-advancing photo slider (js/hero-slider.js) */
+#hero.hs-hero { display: flex; flex-direction: column-reverse; padding: 0; background: #14264f; animation: none; }
+.hs-text { padding: 2.25rem 1.5rem 2.5rem; }
+.hs-hero .hero-label { margin-bottom: 1rem; text-shadow: none !important; }
+.hs-hero .hero-title { margin-bottom: 1.25rem; font-size: 2.1rem !important; text-shadow: none !important; }
+.hs-hero .hero-lead { text-shadow: none !important; }
+.hs-hero .cta-btns { margin: 1.5rem 0 0; }
+
+.hs-media { position: relative; width: 100%; aspect-ratio: 8 / 5; overflow: hidden; background: #0d1a38; touch-action: pan-y; }
+.hs-slide { position: absolute; top: 0; right: 0; bottom: 0; left: 0; margin: 0; opacity: 0; visibility: hidden; transition: opacity .9s ease, visibility 0s .9s; }
+.hs-slide.is-active { opacity: 1; visibility: visible; transition: opacity .9s ease; }
+.hs-slide img { display: block; width: 100%; height: 100%; margin: 0; object-fit: cover; }
+.hs-slide figcaption { position: absolute; right: 0; bottom: 0; left: 0; margin: 0; padding: 3rem 1.25rem 46px; background: linear-gradient(transparent, rgba(0, 0, 0, .7)); font-size: 1rem; line-height: 1.3; text-align: left; pointer-events: none; }
+.hs-hero .hs-slide figcaption a { color: #fff; font-weight: 600; text-decoration: none !important; pointer-events: auto; }
+.hs-hero .hs-slide figcaption a:hover { text-decoration: underline !important; }
+
+.hs-arrow, .hs-dot, .hs-pause { padding: 0; border: 0; background: none; color: #fff; cursor: pointer; }
+.hs-arrow { position: absolute; z-index: 1; bottom: 8px; width: 40px; height: 40px; font-size: .9rem; border-radius: 50%; background: rgba(0, 0, 0, .4); }
+.hs-arrow:hover { background: rgba(0, 0, 0, .7); }
+/* bottom right, so the arrows never cover a face */
+.hs-prev { right: 60px; }
+.hs-next { right: 12px; }
+.hs-controls { position: absolute; right: 0; bottom: 6px; left: 0; display: flex; align-items: center; padding: 0 .8rem; }
+.hs-dot { display: flex; align-items: center; justify-content: center; width: 24px; height: 32px; }
+.hs-dot::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: rgba(255, 255, 255, .5); }
+.hs-dot[aria-current]::before { background: #fff; transform: scale(1.25); }
+.hs-pause { width: 32px; height: 32px; font-size: .8rem; }
+.hs-arrow:focus-visible, .hs-dot:focus-visible, .hs-pause:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+
+@media (min-width: 1200px) {
+  #hero.hs-hero { flex-direction: row; align-items: stretch; height: 40vw; min-height: 540px; max-height: 860px; }
+  .hs-text { display: flex; flex: 0 0 36%; flex-direction: column; justify-content: center; padding: 1.5rem 2.5rem 1.5rem 3rem; }
+  .hs-media { flex: 1 1 64%; width: auto; aspect-ratio: auto; }
+  .hs-hero .hero-title { font-size: clamp(28px, 2.45vw, 60px) !important; }
+  .hs-hero .hero-lead { font-size: clamp(17px, 1.2vw, 25px) !important; }
+  .hs-hero .hero-lead p { margin-bottom: 0; }
+  .hs-slide figcaption { padding-left: 1.5rem; font-size: 1.1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hs-slide, .hs-slide.is-active { transition: none; }
+}
