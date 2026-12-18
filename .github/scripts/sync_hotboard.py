@@ -20,6 +20,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 
 HOTBOARD_URL = os.environ.get("HOTBOARD_URL", "https://wkmbimmrkmeavmzpbmrx.supabase.co")
@@ -36,8 +37,10 @@ LINK_FIELDS = {
     "paper": "Paper_Link",
     "venue_url": "Venue_Link",
     "video": "Presentation_Video",
-    "slides": "Slides_link",  # used once the RPC returns it
+    "slides": "Slides_link",
+    "poster": "Poster_Link",  # from `materials`, see poster_of
 }
+CHECKED_FIELDS = {"Slides_link", "Poster_Link"}  # Drive files that must open without signing in
 NEW_ROW_STATUS = {"published", "accepted"}  # only these may add a new paper
 
 
@@ -57,6 +60,27 @@ def find_row(by_title, title):
         if len(other) >= 25 and (key in other or other in key):
             return row
     return None
+
+
+def poster_of(item):
+    """The public poster PDF of a paper: the conference poster, else the GTC one."""
+    posters = {m.get("kind"): m.get("url") for m in item.get("materials") or []
+               if m.get("file_kind") == "pdf" and str(m.get("url") or "").startswith("https://")}
+    return posters.get("poster") or posters.get("gtc")
+
+
+def opens_for_everyone(url):
+    """False for a Google Drive file that is missing or asks visitors to sign in.
+    It is tried again on the next run, so fixing the sharing is enough."""
+    if not url.startswith("https://drive.google.com/"):
+        return True
+    try:
+        with urllib.request.urlopen(url, timeout=20) as response:
+            return "accounts.google.com" not in response.geturl()
+    except urllib.error.HTTPError as error:
+        return error.code not in (401, 403, 404)
+    except OSError:
+        return False
 
 
 def fetch_publications():
@@ -128,7 +152,7 @@ def main():
             added += 1
         skipped = set(ignore.get(str(cell(row, "Pub_ID")), []))
         for source, field in LINK_FIELDS.items():
-            value = item.get(source)
+            value = poster_of(item) if source == "poster" else item.get(source)
             if source == "paper" and not value and item.get("doi"):
                 value = f"https://doi.org/{item['doi']}"
             if not value or field in skipped or cell(row, field):
@@ -138,6 +162,9 @@ def main():
             if value.split("?")[0].rstrip("/") in existing:
                 continue
             if field == "Paper_Link" and (cell(row, "arXiv_Link") or cell(row, "GDrive_Link")):
+                continue
+            if field in CHECKED_FIELDS and not opens_for_everyone(value):
+                print(f"Skipped {cell(row, 'Pub_ID')} {field}: the Drive file is not shared with everyone.")
                 continue
             set_cell(row, field, value)
             filled += 1
