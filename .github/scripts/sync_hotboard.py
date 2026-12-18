@@ -36,6 +36,7 @@ LINK_FIELDS = {
     "paper": "Paper_Link",
     "venue_url": "Venue_Link",
     "video": "Presentation_Video",
+    "slides": "Slides_link",  # used once the RPC returns it
 }
 NEW_ROW_STATUS = {"published", "accepted"}  # only these may add a new paper
 
