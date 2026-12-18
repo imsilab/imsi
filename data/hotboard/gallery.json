@@ -361,16 +361,16 @@
      "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/03.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/03_t.webp",
      "width": 1600,
-     "height": 901,
-     "caption_ko": "",
-     "caption_en": "",
+     "height": 1200,
+     "caption_ko": "ProsMAE(왼쪽)와 Order-Aware 2.5D MIL(오른쪽) 포스터 앞에서, 사진 오른쪽이 김남준 교수님",
+     "caption_en": "At our ProsMAE (left) and Order-Aware 2.5D MIL (right) posters, with Prof. Nam-Joon Kim on the right",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/04.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/04_t.webp",
      "width": 1600,
-     "height": 1200,
+     "height": 901,
      "caption_ko": "",
      "caption_en": "",
      "is_highlight": false
@@ -389,24 +389,24 @@
      "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/06_t.webp",
      "width": 1600,
      "height": 1200,
-     "caption_ko": "족욕",
-     "caption_en": "Foot bath",
+     "caption_ko": "",
+     "caption_en": "",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/07.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/07_t.webp",
      "width": 1600,
-     "height": 901,
-     "caption_ko": "",
-     "caption_en": "",
+     "height": 1200,
+     "caption_ko": "족욕",
+     "caption_en": "Foot bath",
      "is_highlight": false
     },
     {
      "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/08.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/08_t.webp",
      "width": 1600,
-     "height": 1200,
+     "height": 901,
      "caption_ko": "",
      "caption_en": "",
      "is_highlight": false
@@ -415,7 +415,7 @@
      "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/09.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/09_t.webp",
      "width": 1600,
-     "height": 901,
+     "height": 1200,
      "caption_ko": "",
      "caption_en": "",
      "is_highlight": false
@@ -433,7 +433,7 @@
      "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/11.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/11_t.webp",
      "width": 1600,
-     "height": 1200,
+     "height": 901,
      "caption_ko": "",
      "caption_en": "",
      "is_highlight": false
@@ -441,6 +441,15 @@
     {
      "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/12.webp",
      "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/12_t.webp",
+     "width": 1600,
+     "height": 1200,
+     "caption_ko": "",
+     "caption_en": "",
+     "is_highlight": false
+    },
+    {
+     "image_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/13.webp",
+     "thumb_path": "/imsi/static/gallery/2026/2026-10-apccas-fukuoka/13_t.webp",
      "width": 960,
      "height": 1280,
      "caption_ko": "초보운전 렌터카",
